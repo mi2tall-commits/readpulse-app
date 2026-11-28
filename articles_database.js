@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_1140687627364662948",
+    "title": "Pensions and benefits services still down after 'cyber incident'",
+    "subtitle": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the governmen...",
+    "speaker": "BBC Technology",
+    "date": "2026-11-28",
+    "addedAt": "2026-11-28T19:27:55Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 104,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Is DWP outage linked to cyber hack? Tech experts tell the BBC what they think",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Is DWP outage linked to cyber hack?",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Online benefits and pensions services were still down on Saturday morning following a \"cyber incident\" which forced the government to take them offline.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Online benefits and pensions services were still down on Saturday morning following a \"cyber incident\" which forced the government to take them offline.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Department for Work and Pensions (DWP) has not specified what triggered it to shut down access late on Thursday but has not ruled out that it was hit by hackers.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Department for Work and Pensions (DWP) has not specified what triggered it to shut down access late on Thursday but has not ruled out that it was hit by hackers.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The government has assured benefits recipients and pensioners that usual payments will continue to be made after some claimants reported delays. It is understood the department believes delays were not linked to the cyber incident.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The government has assured benefits recipients and pensioners that usual payments will continue to be made after some claimants reported delays.",
+            "ko": ""
+          },
+          {
+            "en": "It is understood the department believes delays were not linked to the cyber incident.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Pensions and benefits services still down after 'cyber incident'",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Pensions and benefits services still down after 'cyber incident'",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_157293003060791205",
     "title": "Why is there a shortage of 'wizard' elevator mechanics?",
     "subtitle": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?...",
@@ -773,91 +854,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Can AI really help spot Black Friday deals? We put it to the test",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_7220651011353912",
-    "title": "Anthropic shares fall after blockbuster opening as wider tech sell-off continues",
-    "subtitle": "Other tech companies have also taken a hit as share markets broadly slump....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-20",
-    "addedAt": "2026-11-20T19:31:40Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 90,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "Anthropic's shares have dropped back towards their initial price after a soaring first day on the stock market, as a wider tech sell-off deepens.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Anthropic's shares have dropped back towards their initial price after a soaring first day on the stock market, as a wider tech sell-off deepens.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The fall in tech stocks continued to weigh on markets, with the S&P 500 down more than 2% and the Dow Jones Industrial Average down 0.7% by lunchtime.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The fall in tech stocks continued to weigh on markets, with the S&P 500 down more than 2% and the Dow Jones Industrial Average down 0.",
-            "ko": ""
-          },
-          {
-            "en": "7% by lunchtime.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Both US indexes touched correction territory, a point where they are trading at 10% or more down from a recent high.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Both US indexes touched correction territory, a point where they are trading at 10% or more down from a recent high.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The tech-heavy Nasdaq Composite Index also fell more than 3.4% by the middle of trading on Friday.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The tech-heavy Nasdaq Composite Index also fell more than 3.",
-            "ko": ""
-          },
-          {
-            "en": "4% by the middle of trading on Friday.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Anthropic shares fall after blockbuster opening as wider tech sell-off continues",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Anthropic shares fall after blockbuster opening as wider tech sell-off continues",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3087,85 +3083,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_966053695107537291",
-    "title": "Alcaraz puts aside injury concerns to take apart Cobolli",
-    "subtitle": "A ruthless Carlos Alcaraz puts aside his injury concerns to dismantle Flavio Cobolli and ensure a perfect record in the ATP Finals...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-20",
-    "addedAt": "2026-11-20T19:31:41Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 95,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Carlos Alcaraz has never won the season-ending ATP Finals title",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz has never won the season-ending ATP Finals title",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "A ruthless Carlos Alcaraz put aside his injury concerns to dismantle Flavio Cobolli and ensure a perfect record in the ATP Finals group stages.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "A ruthless Carlos Alcaraz put aside his injury concerns to dismantle Flavio Cobolli and ensure a perfect record in the ATP Finals group stages.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Spain's Alcaraz hurt his left hamstring in his previous match against Daniil Medvedev and had a scan on the injury on Thursday.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Spain's Alcaraz hurt his left hamstring in his previous match against Daniil Medvedev and had a scan on the injury on Thursday.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "He arrived for his match against Cobolli with strapping on his upper-left leg - as well as tape on his right knee and a sleeve on his right arm - but was brutally efficient in a 6-4 6-1 win.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "He arrived for his match against Cobolli with strapping on his upper-left leg - as well as tape on his right knee and a sleeve on his right arm - but was brutally efficient in a 6-4 6-1 win.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Alcaraz puts aside injury concerns to take apart Cobolli",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Alcaraz puts aside injury concerns to take apart Cobolli",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -3271,6 +3188,170 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "mlb",
     "sportPriority": 2
+  },
+  {
+    "id": "auto_sports_323098575550097495",
+    "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+    "subtitle": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Le...",
+    "speaker": "BBC Premier League",
+    "date": "2026-11-28",
+    "addedAt": "2026-11-28T19:27:58Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 135,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Cole Palmer left the City Ground without having a shot or a touch in the opposition box as Chelsea lost 3-2 at Nottingham Forest on Friday night.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Cole Palmer left the City Ground without having a shot or a touch in the opposition box as Chelsea lost 3-2 at Nottingham Forest on Friday night.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The 24-year-old forward started the season by registering six goal involvements in his first six league games (two goals and four assists), but his penalty against Manchester United is now his only goal contribution in the past six matches.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The 24-year-old forward started the season by registering six goal involvements in his first six league games (two goals and four assists), but his penalty against Manchester United is now his only goal contribution in the past six matches.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Last weekend, after his side were booed off following the 4-1 defeat by Leeds United, Palmer appeared reluctant to take part in the customary post-match acknowledgement of the supporters.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Last weekend, after his side were booed off following the 4-1 defeat by Leeds United, Palmer appeared reluctant to take part in the customary post-match acknowledgement of the supporters.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "On his way off the pitch, he appeared to ignore the club's player support and development officer Willie Isa, a former Wigan Warriors rugby league player, whose role includes helping to ensure that acknowledgement takes place regardless of the result.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "On his way off the pitch, he appeared to ignore the club's player support and development officer Willie Isa, a former Wigan Warriors rugby league player, whose role includes helping to ensure that acknowledgement takes place regardless of the result.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
+    "id": "auto_culture_463417882696909908",
+    "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
+    "subtitle": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost....",
+    "speaker": "BBC Arts",
+    "date": "2026-11-28",
+    "addedAt": "2026-11-28T19:27:58Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 107,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Carly Rae Jepsen first found fame on Canadian Idol before launching her international career with the single Call Me Maybe",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Carly Rae Jepsen first found fame on Canadian Idol before launching her international career with the single Call Me Maybe",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "For years, Carly Rae Jepsen's fans have been telling anyone, external who'll listen, external that she wrote the perfect pop song... and they don't mean Call Me Maybe.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "For years, Carly Rae Jepsen's fans have been telling anyone, external who'll listen, external that she wrote the perfect pop song...",
+            "ko": ""
+          },
+          {
+            "en": "and they don't mean Call Me Maybe.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "No, it's Run Away With Me – three minutes of pure euphoria that captures the moment a crush snowballs into a full-blown love affair.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "No, it's Run Away With Me – three minutes of pure euphoria that captures the moment a crush snowballs into a full-blown love affair.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Released in 2015, it stalled at number 58 in the charts, but it has long been a highlight of Jepsen’s live shows. Then, last week, it made a surprise appearance in Grand Theft Auto VI.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Released in 2015, it stalled at number 58 in the charts, but it has long been a highlight of Jepsen’s live shows.",
+            "ko": ""
+          },
+          {
+            "en": "Then, last week, it made a surprise appearance in Grand Theft Auto VI.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Carly Rae Jepsen's viral hit proves what fans knew all along",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Carly Rae Jepsen's viral hit proves what fans knew all along",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_500145274193337753",
@@ -3961,87 +4042,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Russell Brand accusers 'haunted' for years by alleged crimes, court hears",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_2654049747710061558",
-    "title": "BBC Three, BBC Scotland and Radio 4 Extra broadcast channels to close",
-    "subtitle": "The closures are announced as the corporation continues to try to save £500m over two years....",
-    "speaker": "BBC Arts",
-    "date": "2026-10-20",
-    "addedAt": "2026-10-20T16:14:11Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 151,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "BBC HomepageSkip to contentAccessibility HelpYour accountHomeNewsSportEarthReelWorklifeTravelCultureFutureMusicTVWeatherSoundsMore menuMore menuSearch BBCHomeNewsSportEarthReelWorklifeTravelCultureFutureMusicTVWeatherSoundsClose menuBBC NewsMenuHomeClimateWorldUS &amp; CanadaUKBusinessTechScienceEntertainment &amp; ArtsHealthMoreIn PicturesBBC VerifyNewsbeatEntertainment &amp; ArtsBBC Three, BBC Scotland and Radio 4 Extra broadcast channels to closeBySteven McIntoshEntertainment reporter Published3 hours agoThe BBC is to close its BBC Three and BBC Scotland television channels in the spring, as the corporation continues to make £500m of savings over two years.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "BBC HomepageSkip to contentAccessibility HelpYour accountHomeNewsSportEarthReelWorklifeTravelCultureFutureMusicTVWeatherSoundsMore menuMore menuSearch BBCHomeNewsSportEarthReelWorklifeTravelCultureFutureMusicTVWeatherSoundsClose menuBBC NewsMenuHomeClimateWorldUS &amp; CanadaUKBusinessTechScienceEntertainment &amp; ArtsHealthMoreIn PicturesBBC VerifyNewsbeatEntertainment &amp; ArtsBBC Three, BBC Scotland and Radio 4 Extra broadcast channels to closeBySteven McIntoshEntertainment reporter Published3 hours agoThe BBC is to close its BBC Three and BBC Scotland television channels in the spring, as the corporation continues to make £500m of savings over two years.",
-            "ko": "실시간 보도 번역: BBC HomepageSkip to contentAccessibility HelpYour accountHomeNewsSportEarthReelWorklifeTravelCultureFutureMusicTVWeatherSoundsMore menuMore menuSearch BBCHomeNewsSportEarthReelWorklifeTravelCultureFutureMusicTVWeatherSoundsClose menuBBC NewsMenuHomeClimateWorldUS &amp; CanadaUKBusinessTechScienceEntertainment &amp; ArtsHealthMoreIn PicturesBBC VerifyNewsbeatEntertainment &amp; ArtsBBC Three, BBC Scotland and Radio 4 Extra broadcast channels to closeBySteven McIntoshEntertainment reporter Published3 hours agoThe BBC is to close its BBC Three and BBC Scotland television channels in the spring, as the corporation continues to make £500m of savings over two years."
-          }
-        ]
-      },
-      {
-        "en": "Both services will become online-only, meaning they will continue to produce and host some content on iPlayer, without the need to fill a terrestrial TV schedule.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Both services will become online-only, meaning they will continue to produce and host some content on iPlayer, without the need to fill a terrestrial TV schedule.",
-            "ko": "실시간 보도 번역: Both services will become online-only, meaning they will continue to produce and host some content on iPlayer, without the need to fill a terrestrial TV schedule."
-          }
-        ]
-      },
-      {
-        "en": "The BBC has also announced the closure of Radio 4 Extra, which largely airs speech programmes from the BBC&#x27;s archive, including comedy, drama and documentaries.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "The BBC has also announced the closure of Radio 4 Extra, which largely airs speech programmes from the BBC&#x27;s archive, including comedy, drama and documentaries.",
-            "ko": "실시간 보도 번역: The BBC has also announced the closure of Radio 4 Extra, which largely airs speech programmes from the BBC&#x27;s archive, including comedy, drama and documentaries."
-          }
-        ]
-      },
-      {
-        "en": "BBC director-general Matt Brittin said: &quot;We need to make every pound work harder for audiences as we respond to the immediate cost pressures and reinvent the BBC for a changing world. We all know that means tough choices.&quot;",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "BBC director-general Matt Brittin said: &quot;We need to make every pound work harder for audiences as we respond to the immediate cost pressures and reinvent the BBC for a changing world.",
-            "ko": "실시간 보도 번역: BBC director-general Matt Brittin said: &quot;We need to make every pound work harder for audiences as we respond to the immediate cost pressures and reinvent the BBC for a changing world."
-          },
-          {
-            "en": "We all know that means tough choices.",
-            "ko": "실시간 보도 번역: We all know that means tough choices."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: BBC Three, BBC Scotland and Radio 4 Extra broadcast channels to close",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "BBC Three, BBC Scotland and Radio 4 Extra broadcast channels to close",
           "Historical retrospective",
           "Unrelated general weather"
         ],
