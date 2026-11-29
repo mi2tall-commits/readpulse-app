@@ -1661,6 +1661,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_economy_1151038045499849553",
+    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "subtitle": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre...",
+    "speaker": "BBC Business",
+    "date": "2026-11-29",
+    "addedAt": "2026-11-29T19:51:09Z",
+    "category": "economy",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 116,
+    "keywords": [
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
+    ],
+    "paragraphs": [
+      {
+        "en": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_economy_545625247906487122",
     "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
     "subtitle": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure....",
@@ -2370,66 +2447,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_199117270424479563",
-    "title": "Tech stock sell-off drags markets down as Anthropic shares slide",
-    "subtitle": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory....",
-    "speaker": "BBC Business",
-    "date": "2026-11-20",
-    "addedAt": "2026-11-21T05:18:09Z",
-    "category": "economy",
+    "id": "auto_sports_608615402305284534",
+    "title": "GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement",
+    "subtitle": "Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph....",
+    "speaker": "BBC Tennis",
+    "date": "2026-11-29",
+    "addedAt": "2026-11-29T19:51:10Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 113,
+    "wordCount": 102,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "Anthropic's shares have dropped back towards their initial price after a soaring first day on the stock market, as a wider tech sell-off dragged markets down.",
+        "en": "Leon Smith guided Great Britain to their first Davis Cup title in 79 years",
         "ko": "",
         "sentences": [
           {
-            "en": "Anthropic's shares have dropped back towards their initial price after a soaring first day on the stock market, as a wider tech sell-off dragged markets down.",
+            "en": "Leon Smith guided Great Britain to their first Davis Cup title in 79 years",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The sell-off comes as concerns remain over the speed and size of artificial intelligence investment, but also as some large companies including Nvidia and SpaceX faced specific issues that worried investors.",
+        "en": "Leon Smith's 16-year reign as Britain's Davis Cup captain began with Jamie Baker playing singles in Eastbourne, and ended with Carlos Alcaraz securing Spain a semi-final victory in Bologna.",
         "ko": "",
         "sentences": [
           {
-            "en": "The sell-off comes as concerns remain over the speed and size of artificial intelligence investment, but also as some large companies including Nvidia and SpaceX faced specific issues that worried investors.",
+            "en": "Leon Smith's 16-year reign as Britain's Davis Cup captain began with Jamie Baker playing singles in Eastbourne, and ended with Carlos Alcaraz securing Spain a semi-final victory in Bologna.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Those pressures combined to weigh on US markets through Friday, with all key US indexes closing sharply down on the day, furthering earlier falls over the week.",
+        "en": "He will be remembered as the captain who ended Britain's 79-year wait to regain the Davis Cup title. That triumph of 2015 - secured with victory over Belgium - was one of the best British sporting stories of the decade.",
         "ko": "",
         "sentences": [
           {
-            "en": "Those pressures combined to weigh on US markets through Friday, with all key US indexes closing sharply down on the day, furthering earlier falls over the week.",
+            "en": "He will be remembered as the captain who ended Britain's 79-year wait to regain the Davis Cup title.",
+            "ko": ""
+          },
+          {
+            "en": "That triumph of 2015 - secured with victory over Belgium - was one of the best British sporting stories of the decade.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The S&P 500 and the Dow Jones Industrial Average were pushed into correction territory, a point where they are trading at 10% or more down from a recent high.",
+        "en": "Speaking after his 45th and final tie in charge, Smith told BBC Sport it had been \"an amazing journey\".",
         "ko": "",
         "sentences": [
           {
-            "en": "The S&P 500 and the Dow Jones Industrial Average were pushed into correction territory, a point where they are trading at 10% or more down from a recent high.",
+            "en": "Speaking after his 45th and final tie in charge, Smith told BBC Sport it had been \"an amazing journey\".",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Tech stock sell-off drags markets down as Anthropic shares slide",
+      "글로벌 최신 소식: GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2437,14 +2518,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Tech stock sell-off drags markets down as Anthropic shares slide",
+          "GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_1046919035984794553",
@@ -2925,85 +3008,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_343305143053806830",
-    "title": "Alcaraz to face Zverev in ATP Finals title decider",
-    "subtitle": "Carlos Alcaraz will face world number one Alexander Zverev for the ATP Finals title after completing a superb comeback victory aga...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-21",
-    "addedAt": "2026-11-22T18:57:14Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 89,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Carlos Alcaraz is through to the 39th tour-level final of his career",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz is through to the 39th tour-level final of his career",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Carlos Alcaraz will face world number one Alexander Zverev for the ATP Finals title after completing a superb comeback victory against Ben Shelton.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz will face world number one Alexander Zverev for the ATP Finals title after completing a superb comeback victory against Ben Shelton.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The indomitable Spaniard recovered from a flat start to outlast Shelton 3-6 6-3 7-6 (7-1) and secure a return to the showpiece, 12 months after losing to Jannik Sinner.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The indomitable Spaniard recovered from a flat start to outlast Shelton 3-6 6-3 7-6 (7-1) and secure a return to the showpiece, 12 months after losing to Jannik Sinner.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Alcaraz again competed with strapping around his upper-left leg having injured his hamstring earlier this week, but produced his best tennis when it mattered most.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Alcaraz again competed with strapping around his upper-left leg having injured his hamstring earlier this week, but produced his best tennis when it mattered most.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Alcaraz to face Zverev in ATP Finals title decider",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Alcaraz to face Zverev in ATP Finals title decider",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -3271,6 +3275,91 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "premier_league",
     "sportPriority": 3
+  },
+  {
+    "id": "auto_culture_374781650293725712",
+    "title": "The Beach Boys co-founder Mike Love dies aged 85",
+    "subtitle": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around....",
+    "speaker": "BBC Arts",
+    "date": "2026-11-29",
+    "addedAt": "2026-11-29T19:51:11Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 91,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Watch: Mike Love reflects on how music shaped his early years in 2024 interview",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: Mike Love reflects on how music shaped his early years in 2024 interview",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Beach Boys co-founder and singer Mike Love has died at the age of 85, his publicist has confirmed.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Beach Boys co-founder and singer Mike Love has died at the age of 85, his publicist has confirmed.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "He died on Saturday evening surrounded by family, according to a statement. No cause of death was given, but Love was known to have been facing health issues in recent months.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "He died on Saturday evening surrounded by family, according to a statement.",
+            "ko": ""
+          },
+          {
+            "en": "No cause of death was given, but Love was known to have been facing health issues in recent months.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Love formed the band in 1961 in California alongside his cousins, which included Brian Wilson, and a friend. He remained the only constant member of the band.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Love formed the band in 1961 in California alongside his cousins, which included Brian Wilson, and a friend.",
+            "ko": ""
+          },
+          {
+            "en": "He remained the only constant member of the band.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: The Beach Boys co-founder Mike Love dies aged 85",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "The Beach Boys co-founder Mike Love dies aged 85",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_463417882696909908",
@@ -3965,87 +4054,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Celebrity Traitors comes to a climax in nail-biting final",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_379468106687188553",
-    "title": "Russell Brand accusers 'haunted' for years by alleged crimes, court hears",
-    "subtitle": "The women involved in the case had \"nothing to gain\" apart from \"some closure\", the prosecutor says....",
-    "speaker": "BBC Arts",
-    "date": "2026-10-30",
-    "addedAt": "2026-10-30T17:38:12Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 116,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Some of the women in Russell Brand's rape and sexual assault case have been \"haunted\" for years by what they allege he did to them, jurors have been told.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Some of the women in Russell Brand's rape and sexual assault case have been \"haunted\" for years by what they allege he did to them, jurors have been told.",
-            "ko": "실시간 보도 번역: Some of the women in Russell Brand's rape and sexual assault case have been \"haunted\" for years by what they allege he did to them, jurors have been told."
-          }
-        ]
-      },
-      {
-        "en": "In her closing speech at London's Southwark Crown Court on Friday, prosecutor Reil Karmy-Jones KC said the women had \"nothing to gain\" from coming forward apart from \"some closure\".",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "In her closing speech at London's Southwark Crown Court on Friday, prosecutor Reil Karmy-Jones KC said the women had \"nothing to gain\" from coming forward apart from \"some closure\".",
-            "ko": "실시간 보도 번역: In her closing speech at London's Southwark Crown Court on Friday, prosecutor Reil Karmy-Jones KC said the women had \"nothing to gain\" from coming forward apart from \"some closure\"."
-          }
-        ]
-      },
-      {
-        "en": "Speaking for the defence, Polly Dyer told jurors Brand had pleaded guilty and been fined over possession of cannabis in 1995, but had no other \"convictions, cautions, reprimands or warnings\".",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Speaking for the defence, Polly Dyer told jurors Brand had pleaded guilty and been fined over possession of cannabis in 1995, but had no other \"convictions, cautions, reprimands or warnings\".",
-            "ko": "실시간 보도 번역: Speaking for the defence, Polly Dyer told jurors Brand had pleaded guilty and been fined over possession of cannabis in 1995, but had no other \"convictions, cautions, reprimands or warnings\"."
-          }
-        ]
-      },
-      {
-        "en": "Brand, 51, is on trial facing seven charges; three counts of rape, three charges of sexual assault and one allegation of attempted indecent assault. He denies the charges.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Brand, 51, is on trial facing seven charges; three counts of rape, three charges of sexual assault and one allegation of attempted indecent assault.",
-            "ko": "실시간 보도 번역: Brand, 51, is on trial facing seven charges; three counts of rape, three charges of sexual assault and one allegation of attempted indecent assault."
-          },
-          {
-            "en": "He denies the charges.",
-            "ko": "실시간 보도 번역: He denies the charges."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Russell Brand accusers 'haunted' for years by alleged crimes, court hears",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Russell Brand accusers 'haunted' for years by alleged crimes, court hears",
           "Historical retrospective",
           "Unrelated general weather"
         ],
