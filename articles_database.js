@@ -863,6 +863,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_182659273796229307",
+    "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+    "subtitle": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and envi...",
+    "speaker": "BBC Science",
+    "date": "2026-11-28",
+    "addedAt": "2026-11-29T05:12:51Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 102,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Smoke appears after explosion heard in Iowa near Army detonation site",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Smoke appears after explosion heard in Iowa near Army detonation site",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Days after the US military detonated nearly five tonnes of toxic explosives in Iowa, there were no indications of elevated lead levels in local drinking water, the Environmental Protection Agency (EPA) said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Days after the US military detonated nearly five tonnes of toxic explosives in Iowa, there were no indications of elevated lead levels in local drinking water, the Environmental Protection Agency (EPA) said.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The military's plan to blow up lead azide, a volatile compound reportedly at risk of exploding on its own, was met with public concern across the country about potentially dangerous levels of pollution in the air and water.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The military's plan to blow up lead azide, a volatile compound reportedly at risk of exploding on its own, was met with public concern across the country about potentially dangerous levels of pollution in the air and water.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But the EPA said it found no lead in 38 samples taken from public water supplies after the 25 November detonation.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But the EPA said it found no lead in 38 samples taken from public water supplies after the 25 November detonation.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_375340422089734743",
     "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
     "subtitle": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain....",
@@ -1575,83 +1652,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "COP31 fails to reach major climate deal as talks expose deep divisions",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_208142292298953855",
-    "title": "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
-    "subtitle": "The mission is set to give us our best ever view of Mercury - the closest planet to the Sun....",
-    "speaker": "BBC Science",
-    "date": "2026-11-22",
-    "addedAt": "2026-11-22T18:57:14Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 113,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "After an eight-year journey travelling almost six billion miles (10bn km), a spacecraft called BepiColombo has arrived at its final destination and is now in orbit around Mercury.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "After an eight-year journey travelling almost six billion miles (10bn km), a spacecraft called BepiColombo has arrived at its final destination and is now in orbit around Mercury.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It‘s operating in an extremely hostile environment: Mercury is the closest planet to the Sun and temperatures can reach a fierce 430C and then plunge to -180C, and it is constantly blasted with intense solar radiation.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It‘s operating in an extremely hostile environment: Mercury is the closest planet to the Sun and temperatures can reach a fierce 430C and then plunge to -180C, and it is constantly blasted with intense solar radiation.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Until now, the planet has been little explored but the hope is this mission will solve some of Mercury's major mysteries.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Until now, the planet has been little explored but the hope is this mission will solve some of Mercury's major mysteries.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "These include uncovering why there is ice in its craters despite its proximity to the Sun, and understanding the mysterious hollows that are dotted all over its surface.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "These include uncovering why there is ice in its craters despite its proximity to the Sun, and understanding the mysterious hollows that are dotted all over its surface.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Mysterious Mercury gets a visitor - after spacecraft's eight-year epic voyage",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2447,6 +2447,85 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_sports_1046919035984794553",
+    "title": "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
+    "subtitle": "Carlos Alcaraz says playing in the Davis Cup final will be \"one of the most important days in my life\" after Spain beat Great Brit...",
+    "speaker": "BBC Tennis",
+    "date": "2026-11-28",
+    "addedAt": "2026-11-29T05:12:53Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 109,
+    "keywords": [
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Alcaraz sends Spain to the final with dominant win against Fery",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Alcaraz sends Spain to the final with dominant win against Fery",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Carlos Alcaraz said playing in the Davis Cup final will be \"one of the most important days in my life\" after he played a starring role in Spain's 2-0 victory over Great Britain in the semi-finals.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Carlos Alcaraz said playing in the Davis Cup final will be \"one of the most important days in my life\" after he played a starring role in Spain's 2-0 victory over Great Britain in the semi-finals.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Competing in their first Davis Cup semi-final since 2019, Britain fell short as Arthur Fery was unable to match the dazzling brilliance of Alcaraz, with the seven-time major winner surging to an emphatic 6-2 6-1 win.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Competing in their first Davis Cup semi-final since 2019, Britain fell short as Arthur Fery was unable to match the dazzling brilliance of Alcaraz, with the seven-time major winner surging to an emphatic 6-2 6-1 win.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "That was after rising star Rafael Jodar defeated Cameron Norrie 6-2 7-5 in the opening singles match to put Spain in the driving seat in Bologna.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "That was after rising star Rafael Jodar defeated Cameron Norrie 6-2 7-5 in the opening singles match to put Spain in the driving seat in Bologna.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: 'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
+  },
+  {
     "id": "auto_sports_97462915351566863",
     "title": "GB win doubles decider to reach Davis Cup semi-finals for first time since 2019",
     "subtitle": "Great Britain advance to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski win a dec...",
@@ -2925,164 +3004,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_831932161684208164",
-    "title": "Alcaraz battles back against Shelton to reach final",
-    "subtitle": "Carlos Alcaraz will have the chance to end his wait for a first ATP Finals title after completing a superb comeback victory over B...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-21",
-    "addedAt": "2026-11-22T04:44:23Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 89,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Carlos Alcaraz is through to the 39th tour-level final of his career",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz is through to the 39th tour-level final of his career",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Carlos Alcaraz will face world number one Alexander Zverev for the ATP Finals title after completing a superb comeback victory against Ben Shelton.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz will face world number one Alexander Zverev for the ATP Finals title after completing a superb comeback victory against Ben Shelton.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The indomitable Spaniard recovered from a flat start to outlast Shelton 3-6 6-3 7-6 (7-1) and secure a return to the showpiece, 12 months after losing to Jannik Sinner.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The indomitable Spaniard recovered from a flat start to outlast Shelton 3-6 6-3 7-6 (7-1) and secure a return to the showpiece, 12 months after losing to Jannik Sinner.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Alcaraz again competed with strapping around his upper-left leg having injured his hamstring earlier this week, but produced his best tennis when it mattered most.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Alcaraz again competed with strapping around his upper-left leg having injured his hamstring earlier this week, but produced his best tennis when it mattered most.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Alcaraz battles back against Shelton to reach final",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Alcaraz battles back against Shelton to reach final",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
-    "id": "auto_sports_316171726147238470",
-    "title": "'Right time' for Smith exit - but Murray not ready for role",
-    "subtitle": "Leon Smith steps down as Britain's Davis Cup captain after almost 17 years, but \"standout candidate\" Andy Murray is unlikely to re...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-20",
-    "addedAt": "2026-11-21T05:18:09Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 106,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Leon Smith was Andy Murray's childhood coach before taking over as Britain's Davis Cup captain in 2010",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Leon Smith was Andy Murray's childhood coach before taking over as Britain's Davis Cup captain in 2010",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Great Britain's Davis Cup-winning captain Leon Smith says it is the \"right time\" to leave the role after almost 17 years - although Andy Murray is not ready to replace him.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Great Britain's Davis Cup-winning captain Leon Smith says it is the \"right time\" to leave the role after almost 17 years - although Andy Murray is not ready to replace him.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Smith was appointed in 2010 and guided the British men's team to Davis Cup victory in 2015 - the nation's first win in the event since 1936.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Smith was appointed in 2010 and guided the British men's team to Davis Cup victory in 2015 - the nation's first win in the event since 1936.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 50-year-old Scot's successor has not yet been appointed, but the Lawn Tennis Association (LTA) has spoken to potential candidates and hopes to announce the new captain as soon as possible.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 50-year-old Scot's successor has not yet been appointed, but the Lawn Tennis Association (LTA) has spoken to potential candidates and hopes to announce the new captain as soon as possible.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'Right time' for Smith exit - but Murray not ready for role",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'Right time' for Smith exit - but Murray not ready for role",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -3188,6 +3109,89 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "mlb",
     "sportPriority": 2
+  },
+  {
+    "id": "auto_sports_574726556014919728",
+    "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+    "subtitle": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a w...",
+    "speaker": "BBC Premier League",
+    "date": "2026-11-28",
+    "addedAt": "2026-11-29T05:12:53Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 86,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "When he spoke to the media after Manchester United's four-goal defeat at Liverpool, Mauricio Pochettino was asked about his side's woeful defensive record.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "When he spoke to the media after Manchester United's four-goal defeat at Liverpool, Mauricio Pochettino was asked about his side's woeful defensive record.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The United head coach dismissed the question. \"I can only talk about what has happened since I have been here,\" he argued.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The United head coach dismissed the question.",
+            "ko": ""
+          },
+          {
+            "en": "\"I can only talk about what has happened since I have been here,\" he argued.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Seven days on, the goals conceded is now up 10 in three games after a 4-0 humiliation at home to Brentford, the subject was raised again.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Seven days on, the goals conceded is now up 10 in three games after a 4-0 humiliation at home to Brentford, the subject was raised again.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"Well, I think it's by improving,\" said the former Tottenham, Paris St-Germain and Chelsea manager.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"Well, I think it's by improving,\" said the former Tottenham, Paris St-Germain and Chelsea manager.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
   },
   {
     "id": "auto_sports_323098575550097495",
