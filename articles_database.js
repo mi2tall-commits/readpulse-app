@@ -863,6 +863,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_661468874820215098",
+    "title": "Flights delayed across US on one of busiest travel days of the year",
+    "subtitle": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers le...",
+    "speaker": "BBC Science",
+    "date": "2026-11-30",
+    "addedAt": "2026-11-30T05:49:31Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 109,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Flights were delayed across the US on Sunday, expected to be the busiest travel day of the year, as grim weather and crowds of passengers created challenges for those flying back from Thanksgiving trips.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Flights were delayed across the US on Sunday, expected to be the busiest travel day of the year, as grim weather and crowds of passengers created challenges for those flying back from Thanksgiving trips.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Strong winds caused flight delays in San Francisco, California, and Austin, Texas, and planes were ordered to stay on the ground for about an hour at each airport.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Strong winds caused flight delays in San Francisco, California, and Austin, Texas, and planes were ordered to stay on the ground for about an hour at each airport.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "High volumes of air travel caused delays in departures from Newark Liberty International Airport of more than 70 minutes, as well as other delays at airports across Florida.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "High volumes of air travel caused delays in departures from Newark Liberty International Airport of more than 70 minutes, as well as other delays at airports across Florida.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Three million people were expected to pass through US airports on Sunday, according to the Transportation Security Administration (TSA).",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Three million people were expected to pass through US airports on Sunday, according to the Transportation Security Administration (TSA).",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Flights delayed across US on one of busiest travel days of the year",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Flights delayed across US on one of busiest travel days of the year",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_182659273796229307",
     "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
     "subtitle": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and envi...",
@@ -1584,66 +1661,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_830980536422433355",
-    "title": "COP31 fails to reach major climate deal as talks expose deep divisions",
-    "subtitle": "Hopes for an agreement on tackling climate change collapsed after a row about mentioning fossil fuels...",
-    "speaker": "BBC Science",
-    "date": "2026-11-23",
-    "addedAt": "2026-11-23T05:21:54Z",
-    "category": "science",
+    "id": "auto_economy_447039782991801433",
+    "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+    "subtitle": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found....",
+    "speaker": "BBC Business",
+    "date": "2026-11-30",
+    "addedAt": "2026-11-30T05:49:31Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 97,
+    "wordCount": 104,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Australia's Chris Bowen sits at the top table at the summit surrounded by other delegates",
+        "en": "People from poorer backgrounds earn around £6,000-a-year less than their more privileged peers a decade after graduating even when they have identical degrees, a new study has found.",
         "ko": "",
         "sentences": [
           {
-            "en": "Australia's Chris Bowen sits at the top table at the summit surrounded by other delegates",
+            "en": "People from poorer backgrounds earn around £6,000-a-year less than their more privileged peers a decade after graduating even when they have identical degrees, a new study has found.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Countries have failed to reach a major new deal to tackle climate change after deep divisions over fossil fuels and money emerged at the UN COP31 talks in Turkey.",
+        "en": "Graduates from the least advantaged fifth of backgrounds earn 13% less than those in the most advantaged fifth, which is as large a divide as the UK hourly gender pay gap, research from the Resolution Foundation shows.",
         "ko": "",
         "sentences": [
           {
-            "en": "Countries have failed to reach a major new deal to tackle climate change after deep divisions over fossil fuels and money emerged at the UN COP31 talks in Turkey.",
+            "en": "Graduates from the least advantaged fifth of backgrounds earn 13% less than those in the most advantaged fifth, which is as large a divide as the UK hourly gender pay gap, research from the Resolution Foundation shows.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Negotiations were due to finish on Friday but ran late into Sunday in search of common ground, becoming the longest UN climate conference in history.",
+        "en": "The gap starts small but then widens in the decade post-graduation, the researchers from the think tank found.",
         "ko": "",
         "sentences": [
           {
-            "en": "Negotiations were due to finish on Friday but ran late into Sunday in search of common ground, becoming the longest UN climate conference in history.",
+            "en": "The gap starts small but then widens in the decade post-graduation, the researchers from the think tank found.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But the final deal proved unacceptable to the EU, Pacific island nations and others because it failed to directly mention fossil fuels, the main cause of global warming.",
+        "en": "\"Social and cultural capital\" as well as \"outright class discrimination\" probably played a role in this \"privilege premium\", it also said.",
         "ko": "",
         "sentences": [
           {
-            "en": "But the final deal proved unacceptable to the EU, Pacific island nations and others because it failed to directly mention fossil fuels, the main cause of global warming.",
+            "en": "\"Social and cultural capital\" as well as \"outright class discrimination\" probably played a role in this \"privilege premium\", it also said.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: COP31 fails to reach major climate deal as talks expose deep divisions",
+      "글로벌 최신 소식: Graduates from poor backgrounds earn thousands less over their careers, think tank says",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1651,7 +1728,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "COP31 fails to reach major climate deal as talks expose deep divisions",
+          "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2370,66 +2447,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_304314785358564771",
-    "title": "Centrica boss says he is 'hugely concerned' over impact of soaring energy bills",
-    "subtitle": "Chris O'Shea says the number of people unable or unwilling to pay their energy bills will increase when prices jump in the new yea...",
-    "speaker": "BBC Business",
-    "date": "2026-11-22",
-    "addedAt": "2026-11-22T18:57:14Z",
-    "category": "economy",
+    "id": "auto_sports_77299684291370455",
+    "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+    "subtitle": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a...",
+    "speaker": "BBC Tennis",
+    "date": "2026-11-29",
+    "addedAt": "2026-11-30T05:49:32Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 125,
+    "wordCount": 101,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "The boss of British Gas owner Centrica says he is \"hugely concerned\" about the impact the expected jump in energy bills in January will have on consumers.",
+        "en": "Musetto and Vavassori win doubles decider for another Italian Davis Cup triumph",
         "ko": "",
         "sentences": [
           {
-            "en": "The boss of British Gas owner Centrica says he is \"hugely concerned\" about the impact the expected jump in energy bills in January will have on consumers.",
+            "en": "Musetto and Vavassori win doubles decider for another Italian Davis Cup triumph",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Chris O'Shea told the BBC he thought the number of people unable or unwilling to pay their energy bills would rise when prices go up in the new year.",
+        "en": "An inspired Lorenzo Musetti said he \"gave it all for my nation and my friends\" as he helped Italy beat Spain and extend their extraordinary recent Davis Cup dominance with a fourth consecutive title.",
         "ko": "",
         "sentences": [
           {
-            "en": "Chris O'Shea told the BBC he thought the number of people unable or unwilling to pay their energy bills would rise when prices go up in the new year.",
+            "en": "An inspired Lorenzo Musetti said he \"gave it all for my nation and my friends\" as he helped Italy beat Spain and extend their extraordinary recent Davis Cup dominance with a fourth consecutive title.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The new energy price cap to take effect from January will be announced on Wednesday and consultancy Cornwall Insight has forecast it will jump by £443 a year for a typical household.",
+        "en": "In front of a vocal home crowd, Musetti led Italy to a 2-1 victory over a Spanish team that included world number three Carlos Alcaraz.",
         "ko": "",
         "sentences": [
           {
-            "en": "The new energy price cap to take effect from January will be announced on Wednesday and consultancy Cornwall Insight has forecast it will jump by £443 a year for a typical household.",
+            "en": "In front of a vocal home crowd, Musetti led Italy to a 2-1 victory over a Spanish team that included world number three Carlos Alcaraz.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The government has said some households will get £100 to help with energy bills, but Citizens Advice said it was a \"drop in the ocean\" while one pressure group called for action on \"inflated energy firm profits\".",
+        "en": "The 24-year-old was able to put a challenging, injury-disrupted year behind him to win all five matches he contested in Bologna - including in singles and doubles in Sunday's final.",
         "ko": "",
         "sentences": [
           {
-            "en": "The government has said some households will get £100 to help with energy bills, but Citizens Advice said it was a \"drop in the ocean\" while one pressure group called for action on \"inflated energy firm profits\".",
+            "en": "The 24-year-old was able to put a challenging, injury-disrupted year behind him to win all five matches he contested in Bologna - including in singles and doubles in Sunday's final.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Centrica boss says he is 'hugely concerned' over impact of soaring energy bills",
+      "글로벌 최신 소식: 'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2437,14 +2514,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Centrica boss says he is 'hugely concerned' over impact of soaring energy bills",
+          "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_608615402305284534",
@@ -2929,85 +3008,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_457966061072515099",
-    "title": "Alcaraz outplays Zverev for first ATP Finals triumph",
-    "subtitle": "Carlos Alcaraz ends his wait for a first ATP Finals title as he outplays world number one Alexander Zverev in Turin....",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-22",
-    "addedAt": "2026-11-23T05:21:54Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 122,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Carlos Alcaraz won the ATP Finals for the first time on his fourth appearance at the season-ending tournament",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz won the ATP Finals for the first time on his fourth appearance at the season-ending tournament",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Carlos Alcaraz outplayed world number one Alexander Zverev to end his wait for a first ATP Finals title and complete a remarkable post-injury return to the sport.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz outplayed world number one Alexander Zverev to end his wait for a first ATP Finals title and complete a remarkable post-injury return to the sport.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "A season which began with Alcaraz becoming the youngest man to complete the career Grand Slam, before he was ruled out for more than four months with a wrist issue, ended with the Spaniard holding aloft another of the sport's biggest trophies.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "A season which began with Alcaraz becoming the youngest man to complete the career Grand Slam, before he was ruled out for more than four months with a wrist issue, ended with the Spaniard holding aloft another of the sport's biggest trophies.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Alcaraz, still wearing heavy strapping around his upper-left leg following his injury scare earlier in the week, collapsed to the ground in celebration after sealing a 6-2 7-6 (9-7) win in a dramatic second-set tie-break.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Alcaraz, still wearing heavy strapping around his upper-left leg following his injury scare earlier in the week, collapsed to the ground in celebration after sealing a 6-2 7-6 (9-7) win in a dramatic second-set tie-break.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Alcaraz outplays Zverev for first ATP Finals triumph",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Alcaraz outplays Zverev for first ATP Finals triumph",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -3275,6 +3275,87 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "premier_league",
     "sportPriority": 3
+  },
+  {
+    "id": "auto_culture_1017581520363315018",
+    "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+    "subtitle": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter....",
+    "speaker": "BBC Arts",
+    "date": "2026-11-29",
+    "addedAt": "2026-11-30T05:49:33Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 123,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Huw Edwards used to be one of the BBC's most recognisable faces, whose measured delivery of the news so often perfectly matched the mood of the nation.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Huw Edwards used to be one of the BBC's most recognisable faces, whose measured delivery of the news so often perfectly matched the mood of the nation.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Now, in a Channel 4 documentary to be aired on Tuesday, the disgraced presenter comes across as angry, self-absorbed, vain - and even, at times, delusional.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Now, in a Channel 4 documentary to be aired on Tuesday, the disgraced presenter comes across as angry, self-absorbed, vain - and even, at times, delusional.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Since it was announced, Huw Edwards - Guilty has been at the centre of controversy, with sexual abuse survivors, charities and politicians criticising Channel 4's decision to give a platform to a convicted sex offender.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Since it was announced, Huw Edwards - Guilty has been at the centre of controversy, with sexual abuse survivors, charities and politicians criticising Channel 4's decision to give a platform to a convicted sex offender.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "He says he's done the documentary \"because I feel I owe it to people to explain why things went as catastrophically wrong as they did. I feel I owe people an apology, a profound apology\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "He says he's done the documentary \"because I feel I owe it to people to explain why things went as catastrophically wrong as they did.",
+            "ko": ""
+          },
+          {
+            "en": "I feel I owe people an apology, a profound apology\".",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_374781650293725712",
@@ -3977,83 +4058,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "'It's been killing me!' Celebrity Traitors winners relieved the secret is out",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_116930124527095880",
-    "title": "Celebrity Traitors comes to a climax in nail-biting final",
-    "subtitle": "The second series of the hit show reached its climax on Friday after attracting 15 million viewers....",
-    "speaker": "BBC Arts",
-    "date": "2026-10-31",
-    "addedAt": "2026-10-31T03:47:07Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 94,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Spoiler warning: This story reveals details of The Celebrity Traitors final",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Spoiler warning: This story reveals details of The Celebrity Traitors final",
-            "ko": "실시간 보도 번역: Spoiler warning: This story reveals details of The Celebrity Traitors final"
-          }
-        ]
-      },
-      {
-        "en": "We've had four weeks of suspense, suspicion and very suspect tactics, as some of Britain's biggest stars engaged in a battle of wits to win the most popular show on TV.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "We've had four weeks of suspense, suspicion and very suspect tactics, as some of Britain's biggest stars engaged in a battle of wits to win the most popular show on TV.",
-            "ko": "실시간 보도 번역: We've had four weeks of suspense, suspicion and very suspect tactics, as some of Britain's biggest stars engaged in a battle of wits to win the most popular show on TV."
-          }
-        ]
-      },
-      {
-        "en": "The second series of BBC One's The Celebrity Traitors reached its climax on Friday, with the 21 original contestants having been reduced to seven before the final.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "The second series of BBC One's The Celebrity Traitors reached its climax on Friday, with the 21 original contestants having been reduced to seven before the final.",
-            "ko": "실시간 보도 번역: The second series of BBC One's The Celebrity Traitors reached its climax on Friday, with the 21 original contestants having been reduced to seven before the final."
-          }
-        ]
-      },
-      {
-        "en": "They were then whittled down to two winners - with the faithful duo of comedian Romesh Ranganathan and Heartstopper actor Sebastian \"Bash\" Croft emerging victorious.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "They were then whittled down to two winners - with the faithful duo of comedian Romesh Ranganathan and Heartstopper actor Sebastian \"Bash\" Croft emerging victorious.",
-            "ko": "실시간 보도 번역: They were then whittled down to two winners - with the faithful duo of comedian Romesh Ranganathan and Heartstopper actor Sebastian \"Bash\" Croft emerging victorious."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Celebrity Traitors comes to a climax in nail-biting final",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Celebrity Traitors comes to a climax in nail-biting final",
           "Historical retrospective",
           "Unrelated general weather"
         ],
