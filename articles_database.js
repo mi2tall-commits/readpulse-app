@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_496623893800124950",
+    "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+    "subtitle": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-01",
+    "addedAt": "2026-12-01T00:52:05Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 94,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_1140687627364662948",
     "title": "Pensions and benefits services still down after 'cyber incident'",
     "subtitle": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the governmen...",
@@ -782,70 +859,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_654685532738875035",
-    "title": "Can AI really help spot Black Friday deals? We put it to the test",
-    "subtitle": "We put four AI models to the test to see if they could save us money on a new TV....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-21",
-    "addedAt": "2026-11-21T05:18:08Z",
-    "category": "tech",
+    "id": "auto_science_581259507165122611",
+    "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+    "subtitle": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor....",
+    "speaker": "BBC Science",
+    "date": "2026-11-30",
+    "addedAt": "2026-12-01T00:52:06Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 89,
+    "wordCount": 109,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Whether it's scrolling through endless choice, spotting fake reviews, or working out if a \"deal\" is a deal at all, Black Friday sums up a lot of online woes.",
+        "en": "Video from the US state of Colorado shows a jack-knifed lorry hurtling forward and colliding with an SUV. The 47-year-old lorry driver was cited for careless driving after state troopers said speed played a factor in the crash.",
         "ko": "",
         "sentences": [
           {
-            "en": "Whether it's scrolling through endless choice, spotting fake reviews, or working out if a \"deal\" is a deal at all, Black Friday sums up a lot of online woes.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Retailers promise bargains - but the sheer number of offers can leave us feeling no closer to finding the best deal.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Retailers promise bargains - but the sheer number of offers can leave us feeling no closer to finding the best deal.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It's an area where generative AI products, such as ChatGPT, Claude and Gemini, have promised to help.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It's an area where generative AI products, such as ChatGPT, Claude and Gemini, have promised to help.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "But are they any good at finding Black Friday deals? We had a go ourselves a week ahead of the big day.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "But are they any good at finding Black Friday deals?",
+            "en": "Video from the US state of Colorado shows a jack-knifed lorry hurtling forward and colliding with an SUV.",
             "ko": ""
           },
           {
-            "en": "We had a go ourselves a week ahead of the big day.",
+            "en": "The 47-year-old lorry driver was cited for careless driving after state troopers said speed played a factor in the crash.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The crash remains under investigation, but the truck did have chains on in accordance with state law. There were no reported injuries during this incident.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The crash remains under investigation, but the truck did have chains on in accordance with state law.",
+            "ko": ""
+          },
+          {
+            "en": "There were no reported injuries during this incident.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Frozen temperatures and new snowfall caused conditions along I-70 to become icy and slippery through most of the weekend, according to the BBC's reporting partner, CBS News.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Frozen temperatures and new snowfall caused conditions along I-70 to become icy and slippery through most of the weekend, according to the BBC's reporting partner, CBS News.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado. Video, 00:00:37Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Can AI really help spot Black Friday deals? We put it to the test",
+      "글로벌 최신 소식: Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -853,7 +934,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Can AI really help spot Black Friday deals? We put it to the test",
+          "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1576,74 +1657,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_935133421893622499",
-    "title": "What failure of COP31 reveals about a divided world",
-    "subtitle": "Interests of oil-producing countries, a US boycott and a dispute over finance may have torpedoed climate talks....",
-    "speaker": "BBC Science",
-    "date": "2026-11-23",
-    "addedAt": "2026-11-23T23:16:13Z",
-    "category": "science",
+    "id": "auto_economy_496623893800124950",
+    "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+    "subtitle": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down...",
+    "speaker": "BBC Business",
+    "date": "2026-12-01",
+    "addedAt": "2026-12-01T00:52:06Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 112,
+    "wordCount": 94,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Some have hailed the lack of consensus as a sign of a positive shift, despite the Turkey summit failure",
+        "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
         "ko": "",
         "sentences": [
           {
-            "en": "Some have hailed the lack of consensus as a sign of a positive shift, despite the Turkey summit failure",
+            "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Some may have found it ironic that the world's biggest conference on climate change should collapse over the very mention of fossil fuels - the main cause of global warming.",
+        "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
         "ko": "",
         "sentences": [
           {
-            "en": "Some may have found it ironic that the world's biggest conference on climate change should collapse over the very mention of fossil fuels - the main cause of global warming.",
+            "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The failure tells us something about the state of climate diplomacy. But it may tell us even more about the increasingly divided world in which the negotiations take place.",
+        "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
         "ko": "",
         "sentences": [
           {
-            "en": "The failure tells us something about the state of climate diplomacy.",
-            "ko": ""
-          },
-          {
-            "en": "But it may tell us even more about the increasingly divided world in which the negotiations take place.",
+            "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Chris Bowen, the Australian minister who led the negotiations, spoke of a backdrop constituting \"the most complicated and fraught geopolitical environment in living memory\". The competing demands, he said, had become \"unbridgeable red lines\".",
+        "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
         "ko": "",
         "sentences": [
           {
-            "en": "Chris Bowen, the Australian minister who led the negotiations, spoke of a backdrop constituting \"the most complicated and fraught geopolitical environment in living memory\".",
-            "ko": ""
-          },
-          {
-            "en": "The competing demands, he said, had become \"unbridgeable red lines\".",
+            "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: What failure of COP31 reveals about a divided world",
+      "글로벌 최신 소식: How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1651,7 +1724,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "What failure of COP31 reveals about a divided world",
+          "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2370,83 +2443,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_57093920394392769",
-    "title": "Faisal Islam: Why Jensen Huang proved too big to fire",
-    "subtitle": "Huang's role at the centre of his company's journey to lynchpin of AI proved crucial....",
-    "speaker": "BBC Business",
-    "date": "2026-11-23",
-    "addedAt": "2026-11-23T23:16:14Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 97,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "'Biggest U-turn in economic history': Experts react to Jensen Huang's return to Nvidia",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "'Biggest U-turn in economic history': Experts react to Jensen Huang's return to Nvidia",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "There have been three jaw-dropping moments in the past few hours around Jensen Huang's reinstatement as Nvidia chief executive after he admitted an affair with a woman who was alleged to be a Chinese spy.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "There have been three jaw-dropping moments in the past few hours around Jensen Huang's reinstatement as Nvidia chief executive after he admitted an affair with a woman who was alleged to be a Chinese spy.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The shock announcement of his return to the chipmaker was followed by the addition of one trillion dollars of stock market value to Nvidia.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The shock announcement of his return to the chipmaker was followed by the addition of one trillion dollars of stock market value to Nvidia.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Then it was the moment President Trump admitted the obvious: that it was his \"You're unfired\" message direct to the board that changed the decision.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Then it was the moment President Trump admitted the obvious: that it was his \"You're unfired\" message direct to the board that changed the decision.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Faisal Islam: Why Jensen Huang proved too big to fire",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Faisal Islam: Why Jensen Huang proved too big to fire",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_77299684291370455",
     "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
     "subtitle": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a...",
@@ -2925,89 +2921,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_531813287123489074",
-    "title": "84 days, four titles, one historic feat - Alcaraz's remarkable return",
-    "subtitle": "Over the past 84 days, Carlos Alcaraz has won four titles, and he beat world number one Alexander Zverev to make history at the AT...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-23",
-    "addedAt": "2026-11-23T23:16:15Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 96,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Carlos Alcaraz is the fourth man to win all four Grand Slams and the season-ending ATP Finals",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz is the fourth man to win all four Grand Slams and the season-ending ATP Finals",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The men's tennis season ended as it began, with a beaming Carlos Alcaraz holding aloft one of the sport's biggest trophies.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The men's tennis season ended as it began, with a beaming Carlos Alcaraz holding aloft one of the sport's biggest trophies.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In January, he won the Australian Open to complete the career Grand Slam. Ten months later, he stood as the victor in Turin, having ended his wait for a first ATP Finals title.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In January, he won the Australian Open to complete the career Grand Slam.",
-            "ko": ""
-          },
-          {
-            "en": "Ten months later, he stood as the victor in Turin, having ended his wait for a first ATP Finals title.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Watching Alcaraz over recent weeks, it would be easy to forget that for a four-month period this year, the 23-year-old barely picked up a racquet.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Watching Alcaraz over recent weeks, it would be easy to forget that for a four-month period this year, the 23-year-old barely picked up a racquet.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 84 days, four titles, one historic feat - Alcaraz's remarkable return",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "84 days, four titles, one historic feat - Alcaraz's remarkable return",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -3275,6 +3188,165 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "premier_league",
     "sportPriority": 3
+  },
+  {
+    "id": "auto_sports_335415084164771079",
+    "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
+    "subtitle": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League ref...",
+    "speaker": "BBC Sports",
+    "date": "2026-11-30",
+    "addedAt": "2026-12-01T00:52:08Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 142,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Manchester City have asked for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester City have asked for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "They also questioned why there has not been an immediate statement like the apology given by Pro Ref to Manchester United after Erling Haaland's controversial winning goal in the Manchester derby in September.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "They also questioned why there has not been an immediate statement like the apology given by Pro Ref to Manchester United after Erling Haaland's controversial winning goal in the Manchester derby in September.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "City officials were in touch with Pro Ref on Sunday and had assurances the matter would be treated with seriousness, but were said to be frustrated with what they regarded as the subsequent lack of a response.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "City officials were in touch with Pro Ref on Sunday and had assurances the matter would be treated with seriousness, but were said to be frustrated with what they regarded as the subsequent lack of a response.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "However, according to Pro Ref sources, they entered into engagement with City on Sunday evening, and acknowledged receipt of the club's letter on Monday afternoon, with both responses said to be in \"a timely manner\". BBC Sport has been told it will now \"privately engage\" with the club.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "However, according to Pro Ref sources, they entered into engagement with City on Sunday evening, and acknowledged receipt of the club's letter on Monday afternoon, with both responses said to be in \"a timely manner\".",
+            "ko": ""
+          },
+          {
+            "en": "BBC Sport has been told it will now \"privately engage\" with the club.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Man City contact Pro Ref over five incidents in Arsenal draw",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Man City contact Pro Ref over five incidents in Arsenal draw",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
+    "id": "auto_culture_868200581843670000",
+    "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+    "subtitle": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix....",
+    "speaker": "BBC Arts",
+    "date": "2026-11-30",
+    "addedAt": "2026-12-01T00:52:09Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 122,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "The system of funding the BBC in the future must be \"fair to everyone\", the prime minister has said, as the government considers how to overhaul the TV licence fee.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The system of funding the BBC in the future must be \"fair to everyone\", the prime minister has said, as the government considers how to overhaul the TV licence fee.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "There has been speculation in recent days that viewers may be required to have a TV licence if they watch streaming services like Netflix, even if they don't watch BBC programmes.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "There has been speculation in recent days that viewers may be required to have a TV licence if they watch streaming services like Netflix, even if they don't watch BBC programmes.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But that idea has sparked strong opposition, with more than 600,000 people signing a petition calling it \"a wholly unacceptable proposal\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But that idea has sparked strong opposition, with more than 600,000 people signing a petition calling it \"a wholly unacceptable proposal\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "PM Andy Burnham said \"we haven't made a decision\" about how to update the licence fee, the BBC's main source of income, but said a new system should \"protect a critical national resource, which I believe the BBC to be\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "PM Andy Burnham said \"we haven't made a decision\" about how to update the licence fee, the BBC's main source of income, but said a new system should \"protect a critical national resource, which I believe the BBC to be\".",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_1017581520363315018",
@@ -3981,83 +4053,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Who are the real winners of Celebrity Traitors?",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_598345750955643757",
-    "title": "'It's been killing me!' Celebrity Traitors winners relieved the secret is out",
-    "subtitle": "The second series of the hit show reached its finale on Friday, attracting a whopping 11.2 million live viewers....",
-    "speaker": "BBC Arts",
-    "date": "2026-10-31",
-    "addedAt": "2026-11-01T03:55:45Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 81,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "This year's Celebrity Traitors series saw 21 contestants slowly cut down to a final six",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "This year's Celebrity Traitors series saw 21 contestants slowly cut down to a final six",
-            "ko": "실시간 보도 번역: This year's Celebrity Traitors series saw 21 contestants slowly cut down to a final six"
-          }
-        ]
-      },
-      {
-        "en": "Spoiler warning: This story reveals details of The Celebrity Traitors final",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Spoiler warning: This story reveals details of The Celebrity Traitors final",
-            "ko": "실시간 보도 번역: Spoiler warning: This story reveals details of The Celebrity Traitors final"
-          }
-        ]
-      },
-      {
-        "en": "The winners of Celebrity Traitors have said they are relieved that they no longer need to keep the biggest secret in British TV, as they reunited to celebrate their victory.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "The winners of Celebrity Traitors have said they are relieved that they no longer need to keep the biggest secret in British TV, as they reunited to celebrate their victory.",
-            "ko": "실시간 보도 번역: The winners of Celebrity Traitors have said they are relieved that they no longer need to keep the biggest secret in British TV, as they reunited to celebrate their victory."
-          }
-        ]
-      },
-      {
-        "en": "Actor Sebastian Croft and comedian Romesh Ranganathan were the last ones standing, with the two faithfuls splitting the £83,000 prize pot between their chosen charities.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Actor Sebastian Croft and comedian Romesh Ranganathan were the last ones standing, with the two faithfuls splitting the £83,000 prize pot between their chosen charities.",
-            "ko": "실시간 보도 번역: Actor Sebastian Croft and comedian Romesh Ranganathan were the last ones standing, with the two faithfuls splitting the £83,000 prize pot between their chosen charities."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'It's been killing me!' Celebrity Traitors winners relieved the secret is out",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'It's been killing me!' Celebrity Traitors winners relieved the secret is out",
           "Historical retrospective",
           "Unrelated general weather"
         ],
