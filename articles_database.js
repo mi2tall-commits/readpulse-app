@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_657340815103241937",
+    "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+    "subtitle": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the compa...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-02T09:59:20Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 111,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet members of the US Congress.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet members of the US Congress.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Republicans who questioned Nvidia chief executive Jensen Huang in an all-day hearing have said he was evasive and did not come across as credible at times.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Republicans who questioned Nvidia chief executive Jensen Huang in an all-day hearing have said he was evasive and did not come across as credible at times.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"I think there is a wilful blindness, based upon all of the testimonies today,\" Republican Congressman Brian Mast, who heads the House Foreign Affairs Committee, said after the hearing.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"I think there is a wilful blindness, based upon all of the testimonies today,\" Republican Congressman Brian Mast, who heads the House Foreign Affairs Committee, said after the hearing.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Huang was questioned for nearly 12 hours behind closed doors by US lawmakers and told them that he did not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Huang was questioned for nearly 12 hours behind closed doors by US lawmakers and told them that he did not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_496623893800124950",
     "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
     "subtitle": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down...",
@@ -778,70 +855,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_287350084864388334",
-    "title": "San Francisco is enjoying an AI boom, but worries about a crash are growing",
-    "subtitle": "AI employees in the industry's epicentre - San Francisco - worry that the sector is overheated....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-23",
-    "addedAt": "2026-11-23T05:21:54Z",
-    "category": "tech",
+    "id": "auto_science_1022231149941784425",
+    "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
+    "subtitle": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead....",
+    "speaker": "BBC Science",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-02T09:59:20Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 86,
+    "wordCount": 91,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Lauren Goldboss is busy. The owner of a small San Francisco dog-walking company, she has been hiring staff and buying vans.",
+        "en": "Watch: Storm brings torrential rain and flash flooding to southern California",
         "ko": "",
         "sentences": [
           {
-            "en": "Lauren Goldboss is busy.",
+            "en": "Watch: Storm brings torrential rain and flash flooding to southern California",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm. Some residents were forced to evacuate and others were rescued from floodwaters by crews in boats and helicopters.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm.",
             "ko": ""
           },
           {
-            "en": "The owner of a small San Francisco dog-walking company, she has been hiring staff and buying vans.",
+            "en": "Some residents were forced to evacuate and others were rescued from floodwaters by crews in boats and helicopters.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Fuelling the growth is her new office dog-walking service Paw Perk, popular with some local AI start-ups.",
+        "en": "A 72-year-old man was feared dead after he was swept from his Ventura County home in powerful flash floods.",
         "ko": "",
         "sentences": [
           {
-            "en": "Fuelling the growth is her new office dog-walking service Paw Perk, popular with some local AI start-ups.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Her business is an example of how the AI boom in San Francisco is benefiting other sectors.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Her business is an example of how the AI boom in San Francisco is benefiting other sectors.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The city saw an exodus of residents during the pandemic and its downtown was weakened by remote work, but it s now enjoying a rejuvenation, with AI being the major driver.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The city saw an exodus of residents during the pandemic and its downtown was weakened by remote work, but it s now enjoying a rejuvenation, with AI being the major driver.",
+            "en": "A 72-year-old man was feared dead after he was swept from his Ventura County home in powerful flash floods.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: San Francisco is enjoying an AI boom, but worries about a crash are growing",
+      "글로벌 최신 소식: 'Gnarly' storm causes flash flooding and rescues across southern California",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -849,7 +926,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "San Francisco is enjoying an AI boom, but worries about a crash are growing",
+          "'Gnarly' storm causes flash flooding and rescues across southern California",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1580,66 +1657,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_355660794301541419",
-    "title": "Badger cull ruled out by Welsh government after speculation",
-    "subtitle": "Plaid Cymru ministers rule out mass badger cull as part of new plans to tackle bovine tuberculosis....",
-    "speaker": "BBC Science",
-    "date": "2026-11-24",
-    "addedAt": "2026-11-24T21:51:25Z",
-    "category": "science",
+    "id": "auto_economy_157997460305590592",
+    "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+    "subtitle": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth....",
+    "speaker": "BBC Business",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-02T09:59:21Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 94,
+    "wordCount": 86,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Between 2013 and 2026, almost 250,000 badgers were killed in England as part of widespread culling to tackle bovine tuberculosis (TB)",
+        "en": "Warren Buffett: Key milestones in the life of the billionaire investor",
         "ko": "",
         "sentences": [
           {
-            "en": "Between 2013 and 2026, almost 250,000 badgers were killed in England as part of widespread culling to tackle bovine tuberculosis (TB)",
+            "en": "Warren Buffett: Key milestones in the life of the billionaire investor",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Plaid Cymru ministers have ruled out a mass badger cull as part of updated plans to tackle bovine tuberculosis (TB).",
+        "en": "The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.",
         "ko": "",
         "sentences": [
           {
-            "en": "Plaid Cymru ministers have ruled out a mass badger cull as part of updated plans to tackle bovine tuberculosis (TB).",
+            "en": "The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It follows months of speculation over the Welsh government's intentions, after an expert group warned \"a step change\" was needed in efforts to eradicate the disease.",
+        "en": "He was certainly one of the most successful investors of all time and one of the planet's richest people.",
         "ko": "",
         "sentences": [
           {
-            "en": "It follows months of speculation over the Welsh government's intentions, after an expert group warned \"a step change\" was needed in efforts to eradicate the disease.",
+            "en": "He was certainly one of the most successful investors of all time and one of the planet's richest people.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "While farming leaders have long called for tougher badger controls, a petition against culling has attracted more than 28,000 signatures on the Senedd website in recent weeks.",
+        "en": "Born in 1930, he started his investment career at an early age, buying his first shares aged just 11 and filing his first tax return aged 13. He never looked back.",
         "ko": "",
         "sentences": [
           {
-            "en": "While farming leaders have long called for tougher badger controls, a petition against culling has attracted more than 28,000 signatures on the Senedd website in recent weeks.",
+            "en": "Born in 1930, he started his investment career at an early age, buying his first shares aged just 11 and filing his first tax return aged 13.",
+            "ko": ""
+          },
+          {
+            "en": "He never looked back.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Badger cull ruled out by Welsh government after speculation",
+      "글로벌 최신 소식: Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1647,7 +1728,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Badger cull ruled out by Welsh government after speculation",
+          "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2366,66 +2447,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_673052086822157578",
-    "title": "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
-    "subtitle": "Nvidia had come under pressure from President Trump to reappoint Huang, whose comeback helped add $1tn to the company's stock valu...",
-    "speaker": "BBC Business",
-    "date": "2026-11-24",
-    "addedAt": "2026-11-24T08:01:24Z",
-    "category": "economy",
+    "id": "auto_sports_186592665415337298",
+    "title": "Shuker 'at ease' after calling time on career",
+    "subtitle": "Three-time Paralympic medallist Lucy Shuker says she feels \"at ease\" over her decision to retire from wheelchair tennis....",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-01",
+    "addedAt": "2026-12-02T09:59:21Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 107,
+    "wordCount": 85,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "A comeback for the ages: Trump's influence on Huang's return to Nvidia",
+        "en": "Three-time Paralympic medallist Lucy Shuker has said that she feels \"at ease\" over her decision to retire from wheelchair tennis.",
         "ko": "",
         "sentences": [
           {
-            "en": "A comeback for the ages: Trump's influence on Huang's return to Nvidia",
+            "en": "Three-time Paralympic medallist Lucy Shuker has said that she feels \"at ease\" over her decision to retire from wheelchair tennis.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia has reinstated CEO Jensen Huang just days after rejecting his offer to return to the AI chipmaker - and less than two weeks after he was forced to resign over a reported affair with a suspected Chinese spy.",
+        "en": "The 46-year-old last month called time on a 24-year-long career where she represented Great Britain at five consecutive Paralympics and won one silver and two bronze medals.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia has reinstated CEO Jensen Huang just days after rejecting his offer to return to the AI chipmaker - and less than two weeks after he was forced to resign over a reported affair with a suspected Chinese spy.",
+            "en": "The 46-year-old last month called time on a 24-year-long career where she represented Great Britain at five consecutive Paralympics and won one silver and two bronze medals.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The company came under pressure by Donald Trump to reappoint Huang - and on Monday, the US president said he \"made the deal\" to \"convince\" the tech giant's board to bring him back.",
+        "en": "She announced her retirement at Wimbledon in the summer, saying that she would not continue beyond the current season.",
         "ko": "",
         "sentences": [
           {
-            "en": "The company came under pressure by Donald Trump to reappoint Huang - and on Monday, the US president said he \"made the deal\" to \"convince\" the tech giant's board to bring him back.",
+            "en": "She announced her retirement at Wimbledon in the summer, saying that she would not continue beyond the current season.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But now both Trump and Nvidia are facing bipartisan backlash from lawmakers, just as Huang is due to testify before Congress next week.",
+        "en": "\"I think I started thinking about it (retirement) at the start of the year,\" Shuker told BBC South Today.",
         "ko": "",
         "sentences": [
           {
-            "en": "But now both Trump and Nvidia are facing bipartisan backlash from lawmakers, just as Huang is due to testify before Congress next week.",
+            "en": "\"I think I started thinking about it (retirement) at the start of the year,\" Shuker told BBC South Today.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
+      "글로벌 최신 소식: Shuker 'at ease' after calling time on career",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2433,14 +2514,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Trump faces backlash after saying he 'convinced' Nvidia to reinstate CEO Jensen Huang",
+          "Shuker 'at ease' after calling time on career",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_77299684291370455",
@@ -2763,164 +2846,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_28168078873272230",
-    "title": "'It was ruthless'- GB's Patten on ending top-ranked partnership with Heliovaara",
-    "subtitle": "Britain's Henry Patten agrees he was \"ruthless\" in splitting with doubles partner and close friend Harri Heliovaara, just days aft...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-25",
-    "addedAt": "2026-11-25T20:58:00Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 83,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Henry Patten (right) will pair up with Neal Skupski for the 2027 season",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Henry Patten (right) will pair up with Neal Skupski for the 2027 season",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Britain's Henry Patten agrees he was \"ruthless\" in splitting with his doubles partner and close friend Harri Heliovaara, just days after they received the year-end world number one trophy.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Britain's Henry Patten agrees he was \"ruthless\" in splitting with his doubles partner and close friend Harri Heliovaara, just days after they received the year-end world number one trophy.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Heliovaara and Patten joined forces in 2024 and won Wimbledon together for the second time in July.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Heliovaara and Patten joined forces in 2024 and won Wimbledon together for the second time in July.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In a post on his blog, the Finnish player detailed the disappointment, shock and anger he felt when Patten phoned him with the news.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In a post on his blog, the Finnish player detailed the disappointment, shock and anger he felt when Patten phoned him with the news.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'It was ruthless'- GB's Patten on ending top-ranked partnership with Heliovaara",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'It was ruthless'- GB's Patten on ending top-ranked partnership with Heliovaara",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
-    "id": "auto_sports_920284892224183118",
-    "title": "'I miss being on court' - Sinner has 'minor surgery' on knee",
-    "subtitle": "World number two Jannik Sinner says he has had \"minor surgery\" on his knee, just seven weeks before January's Australian Open begi...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-24",
-    "addedAt": "2026-11-24T21:51:26Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 89,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Jannik Sinner attended a ceremony for players who had become world number one at the ATP Finals in Turin",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Jannik Sinner attended a ceremony for players who had become world number one at the ATP Finals in Turin",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "World number two Jannik Sinner says he has had \"minor surgery\" on his knee, just seven weeks before January's Australian Open begins.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "World number two Jannik Sinner says he has had \"minor surgery\" on his knee, just seven weeks before January's Australian Open begins.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The five-time Grand Slam champion has not played competitively since winning Wimbledon on 12 July.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The five-time Grand Slam champion has not played competitively since winning Wimbledon on 12 July.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In a post on Instagram, Sinner said he had undergone surgery to \"improve the condition of my iliotibial band\" - a thick band of tissue that runs along the outside of the knee.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In a post on Instagram, Sinner said he had undergone surgery to \"improve the condition of my iliotibial band\" - a thick band of tissue that runs along the outside of the knee.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'I miss being on court' - Sinner has 'minor surgery' on knee",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'I miss being on court' - Sinner has 'minor surgery' on knee",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -3028,6 +2953,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_924191680595590056",
+    "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+    "subtitle": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from ...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-01",
+    "addedAt": "2026-12-02T09:59:22Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 81,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Brandon Thomas-Asante scored 13 goals as Coventry won the Championship last season",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Brandon Thomas-Asante scored 13 goals as Coventry won the Championship last season",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Exactly eight years ago Brandon Thomas-Asante was substituted without scoring for Sutton in the National League.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Exactly eight years ago Brandon Thomas-Asante was substituted without scoring for Sutton in the National League.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Having been loaned out by MK Dons, the striker was withdrawn late in a 2-2 draw against Fylde on 1 December 2018.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Having been loaned out by MK Dons, the striker was withdrawn late in a 2-2 draw against Fylde on 1 December 2018.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Thomas-Asante, then aged 19, failed to score in eight appearances for Sutton and further spells in non-league followed at Oxford City and Ebbsfleet United as he struggled to make an impact.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Thomas-Asante, then aged 19, failed to score in eight appearances for Sutton and further spells in non-league followed at Oxford City and Ebbsfleet United as he struggled to make an impact.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_574726556014919728",
     "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
     "subtitle": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a w...",
@@ -3111,66 +3115,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_323098575550097495",
-    "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-    "subtitle": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Le...",
-    "speaker": "BBC Premier League",
-    "date": "2026-11-28",
-    "addedAt": "2026-11-28T19:27:58Z",
+    "id": "auto_sports_1135118460846152474",
+    "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+    "subtitle": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to ...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-02T09:59:22Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 135,
+    "wordCount": 131,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "Cole Palmer left the City Ground without having a shot or a touch in the opposition box as Chelsea lost 3-2 at Nottingham Forest on Friday night.",
+        "en": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
         "ko": "",
         "sentences": [
           {
-            "en": "Cole Palmer left the City Ground without having a shot or a touch in the opposition box as Chelsea lost 3-2 at Nottingham Forest on Friday night.",
+            "en": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The 24-year-old forward started the season by registering six goal involvements in his first six league games (two goals and four assists), but his penalty against Manchester United is now his only goal contribution in the past six matches.",
+        "en": "The pair were City team-mates at Etihad Stadium last season with Trafford joining from Burnley in the summer of 2025 with the expectation of becoming the club's long-term number one.",
         "ko": "",
         "sentences": [
           {
-            "en": "The 24-year-old forward started the season by registering six goal involvements in his first six league games (two goals and four assists), but his penalty against Manchester United is now his only goal contribution in the past six matches.",
+            "en": "The pair were City team-mates at Etihad Stadium last season with Trafford joining from Burnley in the summer of 2025 with the expectation of becoming the club's long-term number one.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Last weekend, after his side were booed off following the 4-1 defeat by Leeds United, Palmer appeared reluctant to take part in the customary post-match acknowledgement of the supporters.",
+        "en": "But the dream move turned into a nightmare less than six weeks later as Pep Guardiola decided to sign Donnarumma from Paris St-Germain on deadline day, consigning the England international to the substitute's bench for much of the campaign.",
         "ko": "",
         "sentences": [
           {
-            "en": "Last weekend, after his side were booed off following the 4-1 defeat by Leeds United, Palmer appeared reluctant to take part in the customary post-match acknowledgement of the supporters.",
+            "en": "But the dream move turned into a nightmare less than six weeks later as Pep Guardiola decided to sign Donnarumma from Paris St-Germain on deadline day, consigning the England international to the substitute's bench for much of the campaign.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "On his way off the pitch, he appeared to ignore the club's player support and development officer Willie Isa, a former Wigan Warriors rugby league player, whose role includes helping to ensure that acknowledgement takes place regardless of the result.",
+        "en": "Trafford was clearly unhappy and told BBC Sport last month that not playing for City last season was \"horrendous\" and he moved to Elland Road this summer in search of first-team football for his own \"mental wellbeing\".",
         "ko": "",
         "sentences": [
           {
-            "en": "On his way off the pitch, he appeared to ignore the club's player support and development officer Willie Isa, a former Wigan Warriors rugby league player, whose role includes helping to ensure that acknowledgement takes place regardless of the result.",
+            "en": "Trafford was clearly unhappy and told BBC Sport last month that not playing for City last season was \"horrendous\" and he moved to Elland Road this summer in search of first-team football for his own \"mental wellbeing\".",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Will 2024 version of Palmer ever re-emerge for Chelsea?",
+      "글로벌 최신 소식: Did Man City make a mistake in selling Trafford to Leeds?",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3178,7 +3181,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Will 2024 version of Palmer ever re-emerge for Chelsea?",
+          "Did Man City make a mistake in selling Trafford to Leeds?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3186,8 +3189,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_335415084164771079",
@@ -3270,6 +3273,83 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "other",
     "sportPriority": 4
+  },
+  {
+    "id": "auto_culture_1022961944631972957",
+    "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+    "subtitle": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-02T09:59:22Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 130,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Tributes have been paid to Sir Michael Caine, one of Britain's greatest film stars, who was known for roles in The Italian Job, Get Carter and The Dark Knight trilogy, following his death at the age of 93.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Tributes have been paid to Sir Michael Caine, one of Britain's greatest film stars, who was known for roles in The Italian Job, Get Carter and The Dark Knight trilogy, following his death at the age of 93.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "He also starred in classics including Zulu, Alfie and Educating Rita, and won two Oscars - for Hannah and Her Sisters in 1987, and The Cider House Rules in 2000.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "He also starred in classics including Zulu, Alfie and Educating Rita, and won two Oscars - for Hannah and Her Sisters in 1987, and The Cider House Rules in 2000.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "A message on behalf of the Royal Family said they were \"remembering a great actor and a great friend of The King's Trust who will be much missed by all who so admired him, near and far\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "A message on behalf of the Royal Family said they were \"remembering a great actor and a great friend of The King's Trust who will be much missed by all who so admired him, near and far\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Referencing Caine's famous catchphrase from 1969 classic The Italian Job, the royal tribute added: \"Sir Michael, you only went and blew the doors off life.\"",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Referencing Caine's famous catchphrase from 1969 classic The Italian Job, the royal tribute added: \"Sir Michael, you only went and blew the doors off life.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_868200581843670000",
@@ -3976,83 +4056,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Channel 4 documentary and journalists 'poisoned the well' against Russell Brand, court hears",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_745630970188353041",
-    "title": "Who are the real winners of Celebrity Traitors?",
-    "subtitle": "Certain stars have been tipped by industry experts as getting the biggest career boost after the show....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-01",
-    "addedAt": "2026-11-01T17:31:54Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 81,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Spoiler warning: This article reveals details from The Celebrity Traitors final",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Spoiler warning: This article reveals details from The Celebrity Traitors final",
-            "ko": "실시간 보도 번역: Spoiler warning: This article reveals details from The Celebrity Traitors final"
-          }
-        ]
-      },
-      {
-        "en": "In some ways, all the players on The Celebrity Traitors can be seen as winners.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "In some ways, all the players on The Celebrity Traitors can be seen as winners.",
-            "ko": "실시간 보도 번역: In some ways, all the players on The Celebrity Traitors can be seen as winners."
-          }
-        ]
-      },
-      {
-        "en": "They all got to appear on a hugely popular TV show, rubbing shoulders with other stars and gaining new fans along the way.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "They all got to appear on a hugely popular TV show, rubbing shoulders with other stars and gaining new fans along the way.",
-            "ko": "실시간 보도 번역: They all got to appear on a hugely popular TV show, rubbing shoulders with other stars and gaining new fans along the way."
-          }
-        ]
-      },
-      {
-        "en": "But there are certain celebrities, such as Miranda Hart, King Kenny, Maya Jama and Joanne McNally, who have been tipped by industry experts as getting the biggest career boost after the show.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "But there are certain celebrities, such as Miranda Hart, King Kenny, Maya Jama and Joanne McNally, who have been tipped by industry experts as getting the biggest career boost after the show.",
-            "ko": "실시간 보도 번역: But there are certain celebrities, such as Miranda Hart, King Kenny, Maya Jama and Joanne McNally, who have been tipped by industry experts as getting the biggest career boost after the show."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Who are the real winners of Celebrity Traitors?",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Who are the real winners of Celebrity Traitors?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
