@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_699069201036903340",
+    "title": "Cyber security and quantum warning - how worried should we be?",
+    "subtitle": "The US government warns firms should upgrade their cyber-security in response to advances in technology....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-03",
+    "addedAt": "2026-12-03T14:21:21Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 100,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "For a long time, experts in the field have been warning of the day when quantum computers - very powerful, advanced computers - will break traditional ways of keeping important information safe.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "For a long time, experts in the field have been warning of the day when quantum computers - very powerful, advanced computers - will break traditional ways of keeping important information safe.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The latest call is a reminder that that day is coming - and there are concerns that the speed of AI development might make it sooner than expected.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The latest call is a reminder that that day is coming - and there are concerns that the speed of AI development might make it sooner than expected.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Organisations are being urged to take this seriously, and act now to keep systems safe before it's too late.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Organisations are being urged to take this seriously, and act now to keep systems safe before it's too late.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Cyber security and quantum warning - how worried should we be?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Cyber security and quantum warning - how worried should we be?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_657340815103241937",
     "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
     "subtitle": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the compa...",
@@ -774,70 +851,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_62597112256052627",
-    "title": "Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns",
-    "subtitle": "The jump in Nvidia shares has also lifted stock markets, with the tech-heavy Nasdaq up 7%....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-23",
-    "addedAt": "2026-11-23T23:16:12Z",
-    "category": "tech",
+    "id": "auto_science_122013687054530174",
+    "title": "Record-breaking El Niño pushes global temperatures to new heights",
+    "subtitle": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says....",
+    "speaker": "BBC Science",
+    "date": "2026-12-03",
+    "addedAt": "2026-12-03T14:21:21Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 103,
+    "wordCount": 100,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "A comeback for the ages: Trump's influence on Huang's return to Nvidia",
+        "en": "Parts of Peru are in a state of emergency over the impacts of El Niño, including severe flooding",
         "ko": "",
         "sentences": [
           {
-            "en": "A comeback for the ages: Trump's influence on Huang's return to Nvidia",
+            "en": "Parts of Peru are in a state of emergency over the impacts of El Niño, including severe flooding",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia's market value rose by nearly $1 trillion as its share price skyrocketed after the tech firm reinstated Jensen Huang as its chief executive with immediate effect.",
+        "en": "This year's El Niño phenomenon is now the strongest since records began, the UN's weather and climate agency has declared.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia's market value rose by nearly $1 trillion as its share price skyrocketed after the tech firm reinstated Jensen Huang as its chief executive with immediate effect.",
+            "en": "This year's El Niño phenomenon is now the strongest since records began, the UN's weather and climate agency has declared.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "His shock reinstatement comes less than two weeks after Huang resigned after admitting an affair with a woman who was alleged to be a Chinese spy, a period in which shares in the chipmaker have also fallen significantly.",
+        "en": "In recent weeks, sea temperatures in parts of the tropical Pacific - a crucial indicator of El Niño - have been higher than ever before, scrambling weather patterns from severe flooding in Peru to drought in Central America.",
         "ko": "",
         "sentences": [
           {
-            "en": "His shock reinstatement comes less than two weeks after Huang resigned after admitting an affair with a woman who was alleged to be a Chinese spy, a period in which shares in the chipmaker have also fallen significantly.",
+            "en": "In recent weeks, sea temperatures in parts of the tropical Pacific - a crucial indicator of El Niño - have been higher than ever before, scrambling weather patterns from severe flooding in Peru to drought in Central America.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia shares rose by more than 31% which also lifted stock markets, with the tech-heavy Nasdaq climbing by 6.5% and the S&P 500 also rose 4.75%.",
+        "en": "On top of long-term warming due to human activities, the extra heat from El Niño is boosting global air temperatures to new records too.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia shares rose by more than 31% which also lifted stock markets, with the tech-heavy Nasdaq climbing by 6.",
-            "ko": ""
-          },
-          {
-            "en": "5% and the S&P 500 also rose 4.",
+            "en": "On top of long-term warming due to human activities, the extra heat from El Niño is boosting global air temperatures to new records too.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns",
+      "글로벌 최신 소식: Record-breaking El Niño pushes global temperatures to new heights",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -845,7 +918,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns",
+          "Record-breaking El Niño pushes global temperatures to new heights",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1580,66 +1653,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_143678344568335503",
-    "title": "Will there be a White Christmas this year?",
-    "subtitle": "It is just a month until the big day but what do the early signs say about the chances of a white Christmas in the UK?...",
-    "speaker": "BBC Science",
-    "date": "2026-11-25",
-    "addedAt": "2026-11-25T06:39:54Z",
-    "category": "science",
+    "id": "auto_economy_74293712196820674",
+    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+    "subtitle": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran....",
+    "speaker": "BBC Business",
+    "date": "2026-12-03",
+    "addedAt": "2026-12-03T14:21:21Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 117,
+    "wordCount": 91,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Christmas Day is a month away and as the festive season approaches you may start to wonder - could 2026 be a 'white Christmas'?",
+        "en": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
         "ko": "",
         "sentences": [
           {
-            "en": "Christmas Day is a month away and as the festive season approaches you may start to wonder - could 2026 be a 'white Christmas'?",
+            "en": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Over the past 65 years, there have been 41 white Christmases, meaning we are more likely than not to see one somewhere in the UK.",
+        "en": "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
         "ko": "",
         "sentences": [
           {
-            "en": "Over the past 65 years, there have been 41 white Christmases, meaning we are more likely than not to see one somewhere in the UK.",
+            "en": "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Forecasting the chances of a month ahead of the big day is a bit like staring into a crystal ball - but are there any early omens of snow on the festive horizon?",
+        "en": "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
         "ko": "",
         "sentences": [
           {
-            "en": "Forecasting the chances of a month ahead of the big day is a bit like staring into a crystal ball - but are there any early omens of snow on the festive horizon?",
+            "en": "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "For a Christmas to be officially declared as 'white', a single snowflake needs to be recorded falling at any point during 25 December, at any of the Met Office's network of around 300 weather stations.",
+        "en": "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
         "ko": "",
         "sentences": [
           {
-            "en": "For a Christmas to be officially declared as 'white', a single snowflake needs to be recorded falling at any point during 25 December, at any of the Met Office's network of around 300 weather stations.",
+            "en": "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Will there be a White Christmas this year?",
+      "글로벌 최신 소식: Petrol prices fall 16p in November in biggest monthly drop on record",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1647,7 +1720,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Will there be a White Christmas this year?",
+          "Petrol prices fall 16p in November in biggest monthly drop on record",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2358,78 +2431,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_831617666558980780",
-    "title": "Faisal Islam: Fears over the AI boom haven't gone away",
-    "subtitle": "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it...",
-    "speaker": "BBC Business",
-    "date": "2026-11-24",
-    "addedAt": "2026-11-24T21:51:25Z",
-    "category": "economy",
+    "id": "auto_sports_725345287501817807",
+    "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
+    "subtitle": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system....",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-03T14:21:22Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 103,
+    "wordCount": 101,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "As the market bell rang out at the Nasdaq today, the Nvidia super-bounce faded.",
+        "en": "Cameron Norrie and Arthur Fery did it - and went on to reach Wimbledon semi-finals.",
         "ko": "",
         "sentences": [
           {
-            "en": "As the market bell rang out at the Nasdaq today, the Nvidia super-bounce faded.",
+            "en": "Cameron Norrie and Arthur Fery did it - and went on to reach Wimbledon semi-finals.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Its shares slid and are down almost 30% over the past six months, well before the scandal involving Jensen Huang emerged earlier this month.",
+        "en": "Joe Salisbury, Neal Skupski, Lloyd Glasspool and Henry Patten also did it, and in their cases became the number one doubles players in the world.",
         "ko": "",
         "sentences": [
           {
-            "en": "Its shares slid and are down almost 30% over the past six months, well before the scandal involving Jensen Huang emerged earlier this month.",
+            "en": "Joe Salisbury, Neal Skupski, Lloyd Glasspool and Henry Patten also did it, and in their cases became the number one doubles players in the world.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The legitimate fears about the staying power of the tech boom pre-dated Huang's exit. They have not gone away with his return.",
+        "en": "A spell on the US college circuit has provided many British men with an excellent route into the professional ranks, and now the women are beginning to follow suit.",
         "ko": "",
         "sentences": [
           {
-            "en": "The legitimate fears about the staying power of the tech boom pre-dated Huang's exit.",
-            "ko": ""
-          },
-          {
-            "en": "They have not gone away with his return.",
+            "en": "A spell on the US college circuit has provided many British men with an excellent route into the professional ranks, and now the women are beginning to follow suit.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Investors are jittery. Already Anthropic is now trading notably lower than last week's stock market flotation. The firm is the first purely AI company to be publicly listed, and is being seen as a big test for continued investor appetite for the technology.",
+        "en": "Among them is Mimi Xu, who reached the last four at both Wimbledon and the US Open as a junior, and was close to breaking the world's top 200 earlier this year.",
         "ko": "",
         "sentences": [
           {
-            "en": "Investors are jittery.",
-            "ko": ""
-          },
-          {
-            "en": "Already Anthropic is now trading notably lower than last week's stock market flotation.",
-            "ko": ""
-          },
-          {
-            "en": "The firm is the first purely AI company to be publicly listed, and is being seen as a big test for continued investor appetite for the technology.",
+            "en": "Among them is Mimi Xu, who reached the last four at both Wimbledon and the US Open as a junior, and was close to breaking the world's top 200 earlier this year.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Faisal Islam: Fears over the AI boom haven't gone away",
+      "글로벌 최신 소식: 'Like Hogwarts' - why rising female tennis stars are off to US colleges",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2437,14 +2498,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Faisal Islam: Fears over the AI boom haven't gone away",
+          "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_186592665415337298",
@@ -2767,85 +2830,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_97462915351566863",
-    "title": "GB win doubles decider to reach Davis Cup semi-finals for first time since 2019",
-    "subtitle": "Great Britain advance to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski win a dec...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-26",
-    "addedAt": "2026-11-26T20:50:39Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 97,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Highlights: Skupski and Patten win thrilling doubles match to seal Davis Cup win",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Highlights: Skupski and Patten win thrilling doubles match to seal Davis Cup win",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Great Britain advanced to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski won a decisive doubles tie against third seeds Germany in Bologna.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Great Britain advanced to the semi-finals of the Davis Cup for the first time since 2019 as Henry Patten and Neal Skupski won a decisive doubles tie against third seeds Germany in Bologna.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Patten and Skupski, playing together for the first time since announcing their doubles partnership for the 2027 season, proved too clinical for Kevin Krawietz and Tim Puetz.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Patten and Skupski, playing together for the first time since announcing their doubles partnership for the 2027 season, proved too clinical for Kevin Krawietz and Tim Puetz.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "They converted two break points and saved five in the first set, before overturning a mini-break in the tie-break to win 6-2 7-6 (8-6).",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "They converted two break points and saved five in the first set, before overturning a mini-break in the tie-break to win 6-2 7-6 (8-6).",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: GB win doubles decider to reach Davis Cup semi-finals for first time since 2019",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "GB win doubles decider to reach Davis Cup semi-finals for first time since 2019",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -2953,6 +2937,93 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_275306141079815295",
+    "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+    "subtitle": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next....",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-03",
+    "addedAt": "2026-12-03T14:21:23Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 111,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "The misery goes on for Manchester United and Mauricio Pochettino.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The misery goes on for Manchester United and Mauricio Pochettino.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "A 2-1 loss at Newcastle means it is now three defeats from three league games for the Argentine. It is the worst start to a Manchester United managerial reign in 105 years - still in the relegation zone, still deep in trouble.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "A 2-1 loss at Newcastle means it is now three defeats from three league games for the Argentine.",
+            "ko": ""
+          },
+          {
+            "en": "It is the worst start to a Manchester United managerial reign in 105 years - still in the relegation zone, still deep in trouble.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Red Devils are left to grasp at very small crumbs of comfort.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Red Devils are left to grasp at very small crumbs of comfort.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "They did at least score at St James' Park, with Luke Shaw netting a consolation. And Chelsea's late comeback ensured they did not finish the day at the foot of the table, where they sat for 46 uncomfortable minutes as Crystal Palace led at Stamford Bridge.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "They did at least score at St James' Park, with Luke Shaw netting a consolation.",
+            "ko": ""
+          },
+          {
+            "en": "And Chelsea's late comeback ensured they did not finish the day at the foot of the table, where they sat for 46 uncomfortable minutes as Crystal Palace led at Stamford Bridge.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_924191680595590056",
     "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
     "subtitle": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from ...",
@@ -3032,70 +3103,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_574726556014919728",
-    "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-    "subtitle": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a w...",
-    "speaker": "BBC Premier League",
-    "date": "2026-11-28",
-    "addedAt": "2026-11-29T05:12:53Z",
+    "id": "auto_sports_997925025678522447",
+    "title": "Pro Ref admits VAR error over Gyokeres handball",
+    "subtitle": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Vikto...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-03",
+    "addedAt": "2026-12-03T14:21:23Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 86,
+    "wordCount": 106,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "When he spoke to the media after Manchester United's four-goal defeat at Liverpool, Mauricio Pochettino was asked about his side's woeful defensive record.",
+        "en": "The ball clearly hit Viktor Gyokeres on the hand in the closing stages of Arsenal's match with Manchester City - but no penalty was given",
         "ko": "",
         "sentences": [
           {
-            "en": "When he spoke to the media after Manchester United's four-goal defeat at Liverpool, Mauricio Pochettino was asked about his side's woeful defensive record.",
+            "en": "The ball clearly hit Viktor Gyokeres on the hand in the closing stages of Arsenal's match with Manchester City - but no penalty was given",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The United head coach dismissed the question. \"I can only talk about what has happened since I have been here,\" he argued.",
+        "en": "Pro Ref has written to Manchester City acknowledging there should have been a video assistant referee (VAR) review for a penalty for handball by Arsenal's Viktor Gyokeres.",
         "ko": "",
         "sentences": [
           {
-            "en": "The United head coach dismissed the question.",
-            "ko": ""
-          },
-          {
-            "en": "\"I can only talk about what has happened since I have been here,\" he argued.",
+            "en": "Pro Ref has written to Manchester City acknowledging there should have been a video assistant referee (VAR) review for a penalty for handball by Arsenal's Viktor Gyokeres.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Seven days on, the goals conceded is now up 10 in three games after a 4-0 humiliation at home to Brentford, the subject was raised again.",
+        "en": "Sources have told BBC Sport that in the letter, the Premier League's refereeing body says that - while the decision was subjective - VAR should have recommended an on-field review.",
         "ko": "",
         "sentences": [
           {
-            "en": "Seven days on, the goals conceded is now up 10 in three games after a 4-0 humiliation at home to Brentford, the subject was raised again.",
+            "en": "Sources have told BBC Sport that in the letter, the Premier League's refereeing body says that - while the decision was subjective - VAR should have recommended an on-field review.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"Well, I think it's by improving,\" said the former Tottenham, Paris St-Germain and Chelsea manager.",
+        "en": "City's Josko Gvardiol had his header blocked by the striker in the sixth minute of added time of Sunday's 2-2 draw at Emirates Stadium.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"Well, I think it's by improving,\" said the former Tottenham, Paris St-Germain and Chelsea manager.",
+            "en": "City's Josko Gvardiol had his header blocked by the striker in the sixth minute of added time of Sunday's 2-2 draw at Emirates Stadium.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "글로벌 최신 소식: Pro Ref admits VAR error over Gyokeres handball",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3103,7 +3169,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+          "Pro Ref admits VAR error over Gyokeres handball",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3111,8 +3177,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_1135118460846152474",
@@ -3193,69 +3259,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_335415084164771079",
-    "title": "Man City contact Pro Ref over five incidents in Arsenal draw",
-    "subtitle": "Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League ref...",
-    "speaker": "BBC Sports",
-    "date": "2026-11-30",
-    "addedAt": "2026-12-01T00:52:08Z",
-    "category": "sports",
+    "id": "auto_culture_1049129059316375027",
+    "title": "How Sir Michael Caine had the last laugh with his film flops",
+    "subtitle": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-02",
+    "addedAt": "2026-12-03T14:21:24Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 142,
+    "wordCount": 94,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Manchester City have asked for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+        "en": "Watch: From The Swarm to Bullseye! - Michael Caine's film flops",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester City have asked for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+            "en": "Watch: From The Swarm to Bullseye!",
             "ko": ""
           }
         ]
       },
       {
-        "en": "They also questioned why there has not been an immediate statement like the apology given by Pro Ref to Manchester United after Erling Haaland's controversial winning goal in the Manchester derby in September.",
+        "en": "Sir Michael Caine, who has died aged 93, had a garlanded Hollywood career, but even when he was soaring among the stars, he famously had his share of film flops.",
         "ko": "",
         "sentences": [
           {
-            "en": "They also questioned why there has not been an immediate statement like the apology given by Pro Ref to Manchester United after Erling Haaland's controversial winning goal in the Manchester derby in September.",
+            "en": "Sir Michael Caine, who has died aged 93, had a garlanded Hollywood career, but even when he was soaring among the stars, he famously had his share of film flops.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "City officials were in touch with Pro Ref on Sunday and had assurances the matter would be treated with seriousness, but were said to be frustrated with what they regarded as the subsequent lack of a response.",
+        "en": "Typically candid about his movie choices, he said: \"You get paid the same for a bad film as you do for a good one.\"",
         "ko": "",
         "sentences": [
           {
-            "en": "City officials were in touch with Pro Ref on Sunday and had assurances the matter would be treated with seriousness, but were said to be frustrated with what they regarded as the subsequent lack of a response.",
+            "en": "Typically candid about his movie choices, he said: \"You get paid the same for a bad film as you do for a good one.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "However, according to Pro Ref sources, they entered into engagement with City on Sunday evening, and acknowledged receipt of the club's letter on Monday afternoon, with both responses said to be in \"a timely manner\". BBC Sport has been told it will now \"privately engage\" with the club.",
+        "en": "Sir Michael appeared in more than 100 films and shares the record, with Jack Nicholson, of being nominated for an Oscar every decade from the 1960s to the 2000s.",
         "ko": "",
         "sentences": [
           {
-            "en": "However, according to Pro Ref sources, they entered into engagement with City on Sunday evening, and acknowledged receipt of the club's letter on Monday afternoon, with both responses said to be in \"a timely manner\".",
-            "ko": ""
-          },
-          {
-            "en": "BBC Sport has been told it will now \"privately engage\" with the club.",
+            "en": "Sir Michael appeared in more than 100 films and shares the record, with Jack Nicholson, of being nominated for an Oscar every decade from the 1960s to the 2000s.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Man City contact Pro Ref over five incidents in Arsenal draw",
+      "글로벌 최신 소식: How Sir Michael Caine had the last laugh with his film flops",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3263,16 +3326,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Man City contact Pro Ref over five incidents in Arsenal draw",
+          "How Sir Michael Caine had the last laugh with his film flops",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_1022961944631972957",
@@ -3979,83 +4040,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "'Mogging' is Collins' word of the year... but do you know what it means?",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_202239956778713117",
-    "title": "Channel 4 documentary and journalists 'poisoned the well' against Russell Brand, court hears",
-    "subtitle": "Brand's defence barrister told jurors that Brand \"had an immense amount of sex\", but that \"none of it was unlawful\"....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-02",
-    "addedAt": "2026-11-02T21:18:18Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 118,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Journalists \"poisoned the well of justice\" by prompting complainants to come forward and make criminal allegations against Russell Brand, jurors have heard.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Journalists \"poisoned the well of justice\" by prompting complainants to come forward and make criminal allegations against Russell Brand, jurors have heard.",
-            "ko": "실시간 보도 번역: Journalists \"poisoned the well of justice\" by prompting complainants to come forward and make criminal allegations against Russell Brand, jurors have heard."
-          }
-        ]
-      },
-      {
-        "en": "In his closing speech on Monday, Ian Winter KC, Brand's defence barrister, said a Channel 4 documentary and stories in the Times and Sunday Times that made allegations about Brand in 2023 \"caused people who had not previously considered for it to be appropriate to bring criminal allegations against him, to do so, and very many years after.\"",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "In his closing speech on Monday, Ian Winter KC, Brand's defence barrister, said a Channel 4 documentary and stories in the Times and Sunday Times that made allegations about Brand in 2023 \"caused people who had not previously considered for it to be appropriate to bring criminal allegations against him, to do so, and very many years after.",
-            "ko": "실시간 보도 번역: In his closing speech on Monday, Ian Winter KC, Brand's defence barrister, said a Channel 4 documentary and stories in the Times and Sunday Times that made allegations about Brand in 2023 \"caused people who had not previously considered for it to be appropriate to bring criminal allegations against him, to do so, and very many years after."
-          }
-        ]
-      },
-      {
-        "en": "Brand faces seven counts; three counts of rape, three charges of sexual assault and one allegation of attempted indecent assault.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Brand faces seven counts; three counts of rape, three charges of sexual assault and one allegation of attempted indecent assault.",
-            "ko": "실시간 보도 번역: Brand faces seven counts; three counts of rape, three charges of sexual assault and one allegation of attempted indecent assault."
-          }
-        ]
-      },
-      {
-        "en": "On Monday at Southwark Crown Court, Winter told jurors that \"living a highly promiscuous life is entirely lawful\".",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "On Monday at Southwark Crown Court, Winter told jurors that \"living a highly promiscuous life is entirely lawful\".",
-            "ko": "실시간 보도 번역: On Monday at Southwark Crown Court, Winter told jurors that \"living a highly promiscuous life is entirely lawful\"."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Channel 4 documentary and journalists 'poisoned the well' against Russell Brand, court hears",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Channel 4 documentary and journalists 'poisoned the well' against Russell Brand, court hears",
           "Historical retrospective",
           "Unrelated general weather"
         ],
