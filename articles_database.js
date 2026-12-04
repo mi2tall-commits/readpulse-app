@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_815704818272163275",
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "subtitle": "Some of the world's biggest tech firms have urged organisations to update their encryption systems....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-04T12:37:24Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 107,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The world's biggest cryptocurrency has fallen by more than 14% since Thursday morning after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The world's biggest cryptocurrency has fallen by more than 14% since Thursday morning after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "OpenAI, Anthropic, Microsoft and Google were among eight major firms calling for stronger standards of encryption - the technology used to keep data like bank transfers and WhatsApp messages safe and private.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "OpenAI, Anthropic, Microsoft and Google were among eight major firms calling for stronger standards of encryption - the technology used to keep data like bank transfers and WhatsApp messages safe and private.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "On Thursday, the Trump administration said it had agreed a timeline with six leading tech firms for voluntary standards to govern AI.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "On Thursday, the Trump administration said it had agreed a timeline with six leading tech firms for voluntary standards to govern AI.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Bitcoin hits two-year low over AI encryption fears",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Bitcoin hits two-year low over AI encryption fears",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_699069201036903340",
     "title": "Cyber security and quantum warning - how worried should we be?",
     "subtitle": "The US government warns firms should upgrade their cyber-security in response to advances in technology....",
@@ -774,66 +851,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_177490603744771821",
-    "title": "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
-    "subtitle": "Megaspeed has been accused of funneling AI chips to China after a former executive's affair with Jensen Huang became public....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-23",
-    "addedAt": "2026-11-24T08:01:23Z",
-    "category": "tech",
+    "id": "auto_science_1128744797638511565",
+    "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+    "subtitle": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas....",
+    "speaker": "BBC Science",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-04T12:37:24Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 112,
+    "wordCount": 97,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "The US has said it intends to ban a Singaporean artificial intelligence (AI) company allegedly tied to the Nvidia scandal from doing business in America.",
+        "en": "The new man in charge of Acorn says he wants a fresh new start for the project",
         "ko": "",
         "sentences": [
           {
-            "en": "The US has said it intends to ban a Singaporean artificial intelligence (AI) company allegedly tied to the Nvidia scandal from doing business in America.",
+            "en": "The new man in charge of Acorn says he wants a fresh new start for the project",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Department of Commerce announced it planned to add Megaspeed Ltd to a list of entities that are blacklisted from buying or selling goods in the US.",
+        "en": "The new owners of Scotland's Acorn carbon capture and storage (CCS) project say it could re-industrialise areas like Grangemouth, where a major oil refinery closed last year.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Department of Commerce announced it planned to add Megaspeed Ltd to a list of entities that are blacklisted from buying or selling goods in the US.",
+            "en": "The new owners of Scotland's Acorn carbon capture and storage (CCS) project say it could re-industrialise areas like Grangemouth, where a major oil refinery closed last year.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The company is mainly a developer of data centres, but in recent weeks a former executive of Megaspeed was accused of working as a spy for China while having a romantic relationship with Nvidia head Jensen Huang.",
+        "en": "Greek firm EnEarth, which is buying a 30% stake and lead developer status, says the technology could attract manufacturers of cement and sustainable aviation fuel as well as support existing high emitting sectors.",
         "ko": "",
         "sentences": [
           {
-            "en": "The company is mainly a developer of data centres, but in recent weeks a former executive of Megaspeed was accused of working as a spy for China while having a romantic relationship with Nvidia head Jensen Huang.",
+            "en": "Greek firm EnEarth, which is buying a 30% stake and lead developer status, says the technology could attract manufacturers of cement and sustainable aviation fuel as well as support existing high emitting sectors.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The relationship led to additional scrutiny by US officials and heightened concern that Megaspeed was funnelling Nvidia's advanced AI computer chips to China.",
+        "en": "Chief executive Nikolas Rigas says he wants to bring \"a fresh new start\" to the project, after years of delays.",
         "ko": "",
         "sentences": [
           {
-            "en": "The relationship led to additional scrutiny by US officials and heightened concern that Megaspeed was funnelling Nvidia's advanced AI computer chips to China.",
+            "en": "Chief executive Nikolas Rigas says he wants to bring \"a fresh new start\" to the project, after years of delays.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
+      "글로벌 최신 소식: Refinery closing 'proves' Scotland needs carbon capture, says new boss",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -841,7 +918,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "US to blacklist Asian AI firm Megaspeed after Nvidia scandal",
+          "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1576,66 +1653,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_132123125424940362",
-    "title": "US Army says controlled blast of explosives in Iowa was 'huge success'",
-    "subtitle": "Despite widespread concern from residents ahead of the blast, officials say that lead readings in the area so far have been promis...",
-    "speaker": "BBC Science",
-    "date": "2026-11-25",
-    "addedAt": "2026-11-25T20:57:59Z",
-    "category": "science",
+    "id": "auto_economy_1080024884751154463",
+    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
+    "subtitle": "The research organisation says higher energy costs and weather volatility could undermine growth next year....",
+    "speaker": "BBC Business",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-04T12:37:25Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 88,
+    "wordCount": 109,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Smoke appears after explosion heard in Iowa near Army detonation site",
+        "en": "The UK economy will perform better than had been expected both this year and next year, according to the latest outlook from the Organisation of Economic Co-operation and Development (OECD).",
         "ko": "",
         "sentences": [
           {
-            "en": "Smoke appears after explosion heard in Iowa near Army detonation site",
+            "en": "The UK economy will perform better than had been expected both this year and next year, according to the latest outlook from the Organisation of Economic Co-operation and Development (OECD).",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The US military has hailed as a \"huge success\" the detonation of nearly five tonnes of toxic explosives in Iowa, an operation that sparked widespread fears of health and environmental problems across the region.",
+        "en": "The research organisation, which compares economic performance of the world's most advanced countries, raised its prediction for UK growth in 2027 to 1.2%, up from its 1.0% forecast in September.",
         "ko": "",
         "sentences": [
           {
-            "en": "The US military has hailed as a \"huge success\" the detonation of nearly five tonnes of toxic explosives in Iowa, an operation that sparked widespread fears of health and environmental problems across the region.",
+            "en": "The research organisation, which compares economic performance of the world's most advanced countries, raised its prediction for UK growth in 2027 to 1.",
+            "ko": ""
+          },
+          {
+            "en": "2%, up from its 1.",
+            "ko": ""
+          },
+          {
+            "en": "0% forecast in September.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Smoke was seen rising into the sky shortly after 09:00 local time (14:00 GMT) following the explosion, as the Army declared the risk \"as close to zero as is absolutely humanly possible\".",
+        "en": "That would still mark a slowdown compared to 2026, however, and UK inflation is expected to be amongst the highest in the G7.",
         "ko": "",
         "sentences": [
           {
-            "en": "Smoke was seen rising into the sky shortly after 09:00 local time (14:00 GMT) following the explosion, as the Army declared the risk \"as close to zero as is absolutely humanly possible\".",
+            "en": "That would still mark a slowdown compared to 2026, however, and UK inflation is expected to be amongst the highest in the G7.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "President Donald Trump said reports showed mitigation efforts \"far exceeded expectations\".",
+        "en": "Risks for the global economy \"remain significant\", the OECD said, with the main dangers likely to be energy prices and the sustainability of the AI boom.",
         "ko": "",
         "sentences": [
           {
-            "en": "President Donald Trump said reports showed mitigation efforts \"far exceeded expectations\".",
+            "en": "Risks for the global economy \"remain significant\", the OECD said, with the main dangers likely to be energy prices and the sustainability of the AI boom.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: US Army says controlled blast of explosives in Iowa was 'huge success'",
+      "글로벌 최신 소식: OECD upgrades UK growth outlook but  says inflation risks remain",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1643,7 +1728,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "US Army says controlled blast of explosives in Iowa was 'huge success'",
+          "OECD upgrades UK growth outlook but  says inflation risks remain",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2350,70 +2435,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_1116924134615224789",
-    "title": "Households braced for soaring energy bills with new price cap to be announced",
-    "subtitle": "Domestic gas prices will rise significantly in January under regulator Ofgem's new price cap....",
-    "speaker": "BBC Business",
-    "date": "2026-11-25",
-    "addedAt": "2026-11-25T06:39:55Z",
-    "category": "economy",
+    "id": "auto_sports_1129342711996794464",
+    "title": "Kyrgios to return from doping ban on 12 December",
+    "subtitle": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 Decembe...",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-04T12:37:25Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 121,
+    "wordCount": 80,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "Domestic energy bills are expected to soar in January for millions of households, with regulator Ofgem to announce the precise increase shortly.",
+        "en": "Nick Kyrgios has won one and lost three of his four singles matches this year",
         "ko": "",
         "sentences": [
           {
-            "en": "Domestic energy bills are expected to soar in January for millions of households, with regulator Ofgem to announce the precise increase shortly.",
+            "en": "Nick Kyrgios has won one and lost three of his four singles matches this year",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A typical annual bill is predicted to rise by 26% in the new year, according to consultancy Cornwall Insight, in a forecast made ahead of the official announcement.",
+        "en": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 December.",
         "ko": "",
         "sentences": [
           {
-            "en": "A typical annual bill is predicted to rise by 26% in the new year, according to consultancy Cornwall Insight, in a forecast made ahead of the official announcement.",
+            "en": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 December.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Ofgem's new cap, which sets a maximum price for each unit of energy, will come into force at the coldest time of year. Customers pay for what they use and charities and suppliers expect debt to rise and a wave of people to need emergency support.",
+        "en": "The 31-year-old Australian was provisionally suspended on 4 August after testing positive for cocaine, before serving a one-month ban.",
         "ko": "",
         "sentences": [
           {
-            "en": "Ofgem's new cap, which sets a maximum price for each unit of energy, will come into force at the coldest time of year.",
-            "ko": ""
-          },
-          {
-            "en": "Customers pay for what they use and charities and suppliers expect debt to rise and a wave of people to need emergency support.",
+            "en": "The 31-year-old Australian was provisionally suspended on 4 August after testing positive for cocaine, before serving a one-month ban.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The government will make a £100 payment to millions of households to help cover winter costs, in addition to an ongoing VAT cut on electricity.",
+        "en": "He has been eligible to play again since 4 September, and will return to action at the  new Tennis Victoria Premier League.",
         "ko": "",
         "sentences": [
           {
-            "en": "The government will make a £100 payment to millions of households to help cover winter costs, in addition to an ongoing VAT cut on electricity.",
+            "en": "He has been eligible to play again since 4 September, and will return to action at the  new Tennis Victoria Premier League.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Households braced for soaring energy bills with new price cap to be announced",
+      "글로벌 최신 소식: Kyrgios to return from doping ban on 12 December",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2421,14 +2502,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Households braced for soaring energy bills with new price cap to be announced",
+          "Kyrgios to return from doping ban on 12 December",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_725345287501817807",
@@ -2751,85 +2834,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_1046919035984794553",
-    "title": "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
-    "subtitle": "Carlos Alcaraz says playing in the Davis Cup final will be \"one of the most important days in my life\" after Spain beat Great Brit...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-28",
-    "addedAt": "2026-11-29T05:12:53Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 109,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Alcaraz sends Spain to the final with dominant win against Fery",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Alcaraz sends Spain to the final with dominant win against Fery",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Carlos Alcaraz said playing in the Davis Cup final will be \"one of the most important days in my life\" after he played a starring role in Spain's 2-0 victory over Great Britain in the semi-finals.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carlos Alcaraz said playing in the Davis Cup final will be \"one of the most important days in my life\" after he played a starring role in Spain's 2-0 victory over Great Britain in the semi-finals.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Competing in their first Davis Cup semi-final since 2019, Britain fell short as Arthur Fery was unable to match the dazzling brilliance of Alcaraz, with the seven-time major winner surging to an emphatic 6-2 6-1 win.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Competing in their first Davis Cup semi-final since 2019, Britain fell short as Arthur Fery was unable to match the dazzling brilliance of Alcaraz, with the seven-time major winner surging to an emphatic 6-2 6-1 win.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "That was after rising star Rafael Jodar defeated Cameron Norrie 6-2 7-5 in the opening singles match to put Spain in the driving seat in Bologna.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "That was after rising star Rafael Jodar defeated Cameron Norrie 6-2 7-5 in the opening singles match to put Spain in the driving seat in Bologna.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -2937,6 +2941,105 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_1032965112411020649",
+    "title": "Who has made Troy's Premier League team of the week?",
+    "subtitle": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-04T12:37:26Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 112,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "After every round of Premier League matches this season, BBC football pundit Troy Deeney will give you his team and manager of the week.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "After every round of Premier League matches this season, BBC football pundit Troy Deeney will give you his team and manager of the week.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Here are this week's choices. Do you agree? Give us your thoughts using the comments form at the bottom of this page.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Here are this week's choices.",
+            "ko": ""
+          },
+          {
+            "en": "Do you agree?",
+            "ko": ""
+          },
+          {
+            "en": "Give us your thoughts using the comments form at the bottom of this page.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Lukas Hornicek (Newcastle): Back-to-back weeks Hornicek has been in now. The save from Bryan Mbeumo was the catalyst for Newcastle winning that game against Manchester United. Newcastle were already 1-0 up but, if United were to score there, they would have had momentum. A massive moment and big save to keep them in the game.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Lukas Hornicek (Newcastle): Back-to-back weeks Hornicek has been in now.",
+            "ko": ""
+          },
+          {
+            "en": "The save from Bryan Mbeumo was the catalyst for Newcastle winning that game against Manchester United.",
+            "ko": ""
+          },
+          {
+            "en": "Newcastle were already 1-0 up but, if United were to score there, they would have had momentum.",
+            "ko": ""
+          },
+          {
+            "en": "A massive moment and big save to keep them in the game.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Who has made Troy's Premier League team of the week?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Who has made Troy's Premier League team of the week?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_275306141079815295",
     "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
     "subtitle": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next....",
@@ -3024,66 +3127,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_924191680595590056",
-    "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
-    "subtitle": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from ...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-01",
-    "addedAt": "2026-12-02T09:59:22Z",
+    "id": "auto_sports_561857939873740828",
+    "title": "Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
+    "subtitle": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed h...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-03",
+    "addedAt": "2026-12-04T12:37:26Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 81,
+    "wordCount": 107,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "Brandon Thomas-Asante scored 13 goals as Coventry won the Championship last season",
+        "en": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation.",
         "ko": "",
         "sentences": [
           {
-            "en": "Brandon Thomas-Asante scored 13 goals as Coventry won the Championship last season",
+            "en": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Exactly eight years ago Brandon Thomas-Asante was substituted without scoring for Sutton in the National League.",
+        "en": "Unfortunately for him, the man he really needed to bring on was wrapped up warm and watching from the stands on a mizzly evening in north London.",
         "ko": "",
         "sentences": [
           {
-            "en": "Exactly eight years ago Brandon Thomas-Asante was substituted without scoring for Sutton in the National League.",
+            "en": "Unfortunately for him, the man he really needed to bring on was wrapped up warm and watching from the stands on a mizzly evening in north London.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Having been loaned out by MK Dons, the striker was withdrawn late in a 2-2 draw against Fylde on 1 December 2018.",
+        "en": "Without James Maddison as their creative fulcrum, Spurs were only able to draw 1-1 on Thursday at home against a side fourth from bottom in the Premier League.",
         "ko": "",
         "sentences": [
           {
-            "en": "Having been loaned out by MK Dons, the striker was withdrawn late in a 2-2 draw against Fylde on 1 December 2018.",
+            "en": "Without James Maddison as their creative fulcrum, Spurs were only able to draw 1-1 on Thursday at home against a side fourth from bottom in the Premier League.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Thomas-Asante, then aged 19, failed to score in eight appearances for Sutton and further spells in non-league followed at Oxford City and Ebbsfleet United as he struggled to make an impact.",
+        "en": "A deflected second-half equaliser from Lucas Bergvall - one of the half-time substitutes - cancelled out Rodrigo Muniz's Fulham opener but could not disguise a blunt display from Spurs.",
         "ko": "",
         "sentences": [
           {
-            "en": "Thomas-Asante, then aged 19, failed to score in eight appearances for Sutton and further spells in non-league followed at Oxford City and Ebbsfleet United as he struggled to make an impact.",
+            "en": "A deflected second-half equaliser from Lucas Bergvall - one of the half-time substitutes - cancelled out Rodrigo Muniz's Fulham opener but could not disguise a blunt display from Spurs.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+      "글로벌 최신 소식: Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3091,7 +3193,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+          "Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3099,8 +3201,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_997925025678522447",
@@ -3181,65 +3283,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_1135118460846152474",
-    "title": "Did Man City make a mistake in selling Trafford to Leeds?",
-    "subtitle": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to ...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-02",
-    "addedAt": "2026-12-02T09:59:22Z",
-    "category": "sports",
+    "id": "auto_culture_971994625824302117",
+    "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "subtitle": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlay...",
+    "speaker": "BBC Arts",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-04T12:37:27Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 131,
+    "wordCount": 112,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+        "en": "Downing Street has said no decisions have been made on possible changes to the broadcaster's funding model",
         "ko": "",
         "sentences": [
           {
-            "en": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+            "en": "Downing Street has said no decisions have been made on possible changes to the broadcaster's funding model",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The pair were City team-mates at Etihad Stadium last season with Trafford joining from Burnley in the summer of 2025 with the expectation of becoming the club's long-term number one.",
+        "en": "The BBC director general has said there is a \"a moment of real jeopardy\" for the British media in the face of competition from US and Chinese tech companies, as a debate rages about the BBC's future funding.",
         "ko": "",
         "sentences": [
           {
-            "en": "The pair were City team-mates at Etihad Stadium last season with Trafford joining from Burnley in the summer of 2025 with the expectation of becoming the club's long-term number one.",
+            "en": "The BBC director general has said there is a \"a moment of real jeopardy\" for the British media in the face of competition from US and Chinese tech companies, as a debate rages about the BBC's future funding.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But the dream move turned into a nightmare less than six weeks later as Pep Guardiola decided to sign Donnarumma from Paris St-Germain on deadline day, consigning the England international to the substitute's bench for much of the campaign.",
+        "en": "The UK government is weighing up how to overhaul the TV licence fee, but there has been a backlash against extending it to cover streaming services.",
         "ko": "",
         "sentences": [
           {
-            "en": "But the dream move turned into a nightmare less than six weeks later as Pep Guardiola decided to sign Donnarumma from Paris St-Germain on deadline day, consigning the England international to the substitute's bench for much of the campaign.",
+            "en": "The UK government is weighing up how to overhaul the TV licence fee, but there has been a backlash against extending it to cover streaming services.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Trafford was clearly unhappy and told BBC Sport last month that not playing for City last season was \"horrendous\" and he moved to Elland Road this summer in search of first-team football for his own \"mental wellbeing\".",
+        "en": "Speaking to BBC Radio 4's Today programme on Friday, director general Matt Brittin called for \"a well-funded BBC\" in the midst of what he called \"feverish speculation\" about the corporation's funding.",
         "ko": "",
         "sentences": [
           {
-            "en": "Trafford was clearly unhappy and told BBC Sport last month that not playing for City last season was \"horrendous\" and he moved to Elland Road this summer in search of first-team football for his own \"mental wellbeing\".",
+            "en": "Speaking to BBC Radio 4's Today programme on Friday, director general Matt Brittin called for \"a well-funded BBC\" in the midst of what he called \"feverish speculation\" about the corporation's funding.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Did Man City make a mistake in selling Trafford to Leeds?",
+      "글로벌 최신 소식: US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3247,16 +3350,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Did Man City make a mistake in selling Trafford to Leeds?",
+          "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_1049129059316375027",
@@ -3963,83 +4064,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Celebrity loses injunction bid but will stay anonymous pending appeal",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_1005370528062833929",
-    "title": "'Mogging' is Collins' word of the year... but do you know what it means?",
-    "subtitle": "The slang term, which relates to outshining or upstaging someone, is one of 10 words celebrated....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-03",
-    "addedAt": "2026-11-03T05:00:42Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 105,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "\"Mogging\", a word used playfully to mean outshining, outperforming or upstaging someone or something, has been named as word of the year by the Collins English Dictionary.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "\"Mogging\", a word used playfully to mean outshining, outperforming or upstaging someone or something, has been named as word of the year by the Collins English Dictionary.",
-            "ko": "실시간 보도 번역: \"Mogging\", a word used playfully to mean outshining, outperforming or upstaging someone or something, has been named as word of the year by the Collins English Dictionary."
-          }
-        ]
-      },
-      {
-        "en": "A fast-growing slang word among members of Generations Z and Alpha - both online and in everyday conversation - mogging went mainstream in 2026 with a 210% increase in its usage.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "A fast-growing slang word among members of Generations Z and Alpha - both online and in everyday conversation - mogging went mainstream in 2026 with a 210% increase in its usage.",
-            "ko": "실시간 보도 번역: A fast-growing slang word among members of Generations Z and Alpha - both online and in everyday conversation - mogging went mainstream in 2026 with a 210% increase in its usage."
-          }
-        ]
-      },
-      {
-        "en": "Collins' managing director Alex Beecroft said its lexicographers look at \"how often words are used\" and also \"analyse patterns of usage\" that reveal the latest linguistic trends.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Collins' managing director Alex Beecroft said its lexicographers look at \"how often words are used\" and also \"analyse patterns of usage\" that reveal the latest linguistic trends.",
-            "ko": "실시간 보도 번역: Collins' managing director Alex Beecroft said its lexicographers look at \"how often words are used\" and also \"analyse patterns of usage\" that reveal the latest linguistic trends."
-          }
-        ]
-      },
-      {
-        "en": "The selection of mogging as word of the year, he said, \"shows how each generation leaves its mark on language\".",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "The selection of mogging as word of the year, he said, \"shows how each generation leaves its mark on language\".",
-            "ko": "실시간 보도 번역: The selection of mogging as word of the year, he said, \"shows how each generation leaves its mark on language\"."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'Mogging' is Collins' word of the year... but do you know what it means?",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'Mogging' is Collins' word of the year... but do you know what it means?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
