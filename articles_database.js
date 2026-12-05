@@ -1,6 +1,91 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_44486574330922786",
+    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "subtitle": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-05T05:44:37Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 115,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The tech-heavy Nasdaq Composite Index closed down 2.",
+            "ko": ""
+          },
+          {
+            "en": "4% and the S&P 500 ended the day down about 1.",
+            "ko": ""
+          },
+          {
+            "en": "Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_815704818272163275",
     "title": "Bitcoin hits two-year low over AI encryption fears",
     "subtitle": "Some of the world's biggest tech firms have urged organisations to update their encryption systems....",
@@ -762,78 +847,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_831617666558980780",
-    "title": "Faisal Islam: Fears over the AI boom haven't gone away",
-    "subtitle": "There were legitimate fears before Huang's abrupt exit from Nvidia - and his return won't fix it...",
-    "speaker": "BBC Technology",
-    "date": "2026-11-24",
-    "addedAt": "2026-11-24T21:51:25Z",
-    "category": "tech",
+    "id": "auto_science_1011846078423559279",
+    "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
+    "subtitle": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroo...",
+    "speaker": "BBC Science",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-05T05:44:37Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 103,
+    "wordCount": 97,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "As the market bell rang out at the Nasdaq today, the Nvidia super-bounce faded.",
+        "en": "Sedona Fire District officials said crews were called to the Shangri-La crossing in Sedona, Arizona, at 17:30 local time on 2 December.",
         "ko": "",
         "sentences": [
           {
-            "en": "As the market bell rang out at the Nasdaq today, the Nvidia super-bounce faded.",
+            "en": "Sedona Fire District officials said crews were called to the Shangri-La crossing in Sedona, Arizona, at 17:30 local time on 2 December.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Its shares slid and are down almost 30% over the past six months, well before the scandal involving Jensen Huang emerged earlier this month.",
+        "en": "Rescuers extended an aerial ladder from a fire truck to reach the stranded occupants, bringing them and their dog to safety.",
         "ko": "",
         "sentences": [
           {
-            "en": "Its shares slid and are down almost 30% over the past six months, well before the scandal involving Jensen Huang emerged earlier this month.",
+            "en": "Rescuers extended an aerial ladder from a fire truck to reach the stranded occupants, bringing them and their dog to safety.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The legitimate fears about the staying power of the tech boom pre-dated Huang's exit. They have not gone away with his return.",
+        "en": "According to rescue officials, the driver of the vehicle attempted to navigate the flooded crossing when the car was swept off the roadway by rushing water.",
         "ko": "",
         "sentences": [
           {
-            "en": "The legitimate fears about the staying power of the tech boom pre-dated Huang's exit.",
-            "ko": ""
-          },
-          {
-            "en": "They have not gone away with his return.",
+            "en": "According to rescue officials, the driver of the vehicle attempted to navigate the flooded crossing when the car was swept off the roadway by rushing water.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Investors are jittery. Already Anthropic is now trading notably lower than last week's stock market flotation. The firm is the first purely AI company to be publicly listed, and is being seen as a big test for continued investor appetite for the technology.",
+        "en": "The rescue came amid heavy rain and thunderstorms moving across Arizona as part of a powerful storm system affecting the Southwest, according to the US National Weather Service.",
         "ko": "",
         "sentences": [
           {
-            "en": "Investors are jittery.",
-            "ko": ""
-          },
-          {
-            "en": "Already Anthropic is now trading notably lower than last week's stock market flotation.",
-            "ko": ""
-          },
-          {
-            "en": "The firm is the first purely AI company to be publicly listed, and is being seen as a big test for continued investor appetite for the technology.",
+            "en": "The rescue came amid heavy rain and thunderstorms moving across Arizona as part of a powerful storm system affecting the Southwest, according to the US National Weather Service.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Faisal Islam: Fears over the AI boom haven't gone away",
+      "글로벌 최신 소식: Two people and dog rescued from fast moving floodwaters in Arizona",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -841,7 +914,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Faisal Islam: Fears over the AI boom haven't gone away",
+          "Two people and dog rescued from fast moving floodwaters in Arizona",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1568,74 +1641,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_955183227701473964",
-    "title": "California warns of flooding as king tides peak over Thanksgiving",
-    "subtitle": "Parts of the Canadian province of British Columbia may also be affected by the storms, which come as millions of people travel for...",
-    "speaker": "BBC Science",
-    "date": "2026-11-26",
-    "addedAt": "2026-11-26T06:31:00Z",
-    "category": "science",
+    "id": "auto_economy_44486574330922786",
+    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+    "subtitle": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets....",
+    "speaker": "BBC Business",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-05T05:44:37Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 93,
+    "wordCount": 115,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "High king tides threaten California coastline, flood communities",
+        "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
         "ko": "",
         "sentences": [
           {
-            "en": "High king tides threaten California coastline, flood communities",
+            "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Coastal areas of California are bracing for potential flooding as king tides peak in the state during the US Thanksgiving holiday.",
+        "en": "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
         "ko": "",
         "sentences": [
           {
-            "en": "Coastal areas of California are bracing for potential flooding as king tides peak in the state during the US Thanksgiving holiday.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Water levels across the US state's vast coastline could reach over 8ft (2.4 metres) in some areas on Wednesday and Thursday, according to the National Weather Service (NWS) - breaking records set just last month.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Water levels across the US state's vast coastline could reach over 8ft (2.",
+            "en": "The tech-heavy Nasdaq Composite Index closed down 2.",
             "ko": ""
           },
           {
-            "en": "4 metres) in some areas on Wednesday and Thursday, according to the National Weather Service (NWS) - breaking records set just last month.",
+            "en": "4% and the S&P 500 ended the day down about 1.",
+            "ko": ""
+          },
+          {
+            "en": "Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The NWS has warned parts of California could face major coastal flooding, which is likely to be significant in low-lying areas. There have already been some reports of flooding.",
+        "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
         "ko": "",
         "sentences": [
           {
-            "en": "The NWS has warned parts of California could face major coastal flooding, which is likely to be significant in low-lying areas.",
+            "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
             "ko": ""
-          },
+          }
+        ]
+      },
+      {
+        "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
+        "ko": "",
+        "sentences": [
           {
-            "en": "There have already been some reports of flooding.",
+            "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: California warns of flooding as king tides peak over Thanksgiving",
+      "글로벌 최신 소식: Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1643,7 +1716,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "California warns of flooding as king tides peak over Thanksgiving",
+          "Nvidia shares tumble and US markets slide on ongoing AI concerns",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2358,83 +2431,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_271270223886743347",
-    "title": "Poundland collapses putting 11,000 jobs at risk",
-    "subtitle": "The discount chain has fallen into administration after its owners failed to find a buyer....",
-    "speaker": "BBC Business",
-    "date": "2026-11-25",
-    "addedAt": "2026-11-25T20:58:00Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 107,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Poundland has collapsed into administration, putting 11,000 jobs at risk, after its owners failed to find a buyer to keep it in business.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Poundland has collapsed into administration, putting 11,000 jobs at risk, after its owners failed to find a buyer to keep it in business.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The retailer's shops and distribution centres will remain open and continue to trade during the administration process with the business likely to be broken up and some of its stores sold off to rival retailers.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The retailer's shops and distribution centres will remain open and continue to trade during the administration process with the business likely to be broken up and some of its stores sold off to rival retailers.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Poundland's US owners held talks with several bidders over a last-minute rescue deal, but no agreement was reached.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Poundland's US owners held talks with several bidders over a last-minute rescue deal, but no agreement was reached.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Poundland boss Barry Williams said in a note to staff that the board had \"no alternative but to take this decision\", but was making it with \"sincere sadness and intense regret\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Poundland boss Barry Williams said in a note to staff that the board had \"no alternative but to take this decision\", but was making it with \"sincere sadness and intense regret\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Poundland collapses putting 11,000 jobs at risk",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Poundland collapses putting 11,000 jobs at risk",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_1129342711996794464",
     "title": "Kyrgios to return from doping ban on 12 December",
     "subtitle": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 Decembe...",
@@ -2941,6 +2937,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_424372465037566187",
+    "title": "Fernandes needs to show calmness and manners - Pochettino",
+    "subtitle": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with o...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-05T05:44:39Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 81,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Fernandes needs to show calmness and manners - Pochettino",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Fernandes needs to show calmness and manners - Pochettino",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_1032965112411020649",
     "title": "Who has made Troy's Premier League team of the week?",
     "subtitle": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?...",
@@ -3040,74 +3115,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_275306141079815295",
-    "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
-    "subtitle": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next....",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-03",
-    "addedAt": "2026-12-03T14:21:23Z",
+    "id": "auto_sports_1009798930898226309",
+    "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+    "subtitle": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with o...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-05T05:44:39Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 111,
+    "wordCount": 81,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "The misery goes on for Manchester United and Mauricio Pochettino.",
+        "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
         "ko": "",
         "sentences": [
           {
-            "en": "The misery goes on for Manchester United and Mauricio Pochettino.",
+            "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A 2-1 loss at Newcastle means it is now three defeats from three league games for the Argentine. It is the worst start to a Manchester United managerial reign in 105 years - still in the relegation zone, still deep in trouble.",
+        "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
         "ko": "",
         "sentences": [
           {
-            "en": "A 2-1 loss at Newcastle means it is now three defeats from three league games for the Argentine.",
-            "ko": ""
-          },
-          {
-            "en": "It is the worst start to a Manchester United managerial reign in 105 years - still in the relegation zone, still deep in trouble.",
+            "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Red Devils are left to grasp at very small crumbs of comfort.",
+        "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Red Devils are left to grasp at very small crumbs of comfort.",
+            "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "They did at least score at St James' Park, with Luke Shaw netting a consolation. And Chelsea's late comeback ensured they did not finish the day at the foot of the table, where they sat for 46 uncomfortable minutes as Crystal Palace led at Stamford Bridge.",
+        "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
         "ko": "",
         "sentences": [
           {
-            "en": "They did at least score at St James' Park, with Luke Shaw netting a consolation.",
-            "ko": ""
-          },
-          {
-            "en": "And Chelsea's late comeback ensured they did not finish the day at the foot of the table, where they sat for 46 uncomfortable minutes as Crystal Palace led at Stamford Bridge.",
+            "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+      "글로벌 최신 소식: Fernandes needs to show calmness and manners with officials - Pochettino",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3115,7 +3181,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+          "Fernandes needs to show calmness and manners with officials - Pochettino",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3123,8 +3189,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_561857939873740828",
@@ -3205,65 +3271,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_997925025678522447",
-    "title": "Pro Ref admits VAR error over Gyokeres handball",
-    "subtitle": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Vikto...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-03",
-    "addedAt": "2026-12-03T14:21:23Z",
-    "category": "sports",
+    "id": "auto_culture_340400525287520795",
+    "title": "Celine Dion announces first UK concerts in eight years",
+    "subtitle": "The Canadian superstar recently made an acclaimed comeback after health problems....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-04",
+    "addedAt": "2026-12-05T05:44:40Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 106,
+    "wordCount": 86,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "The ball clearly hit Viktor Gyokeres on the hand in the closing stages of Arsenal's match with Manchester City - but no penalty was given",
+        "en": "Celine Dion, seen here performing in France earlier this year, last held a concert for UK fans in 2019",
         "ko": "",
         "sentences": [
           {
-            "en": "The ball clearly hit Viktor Gyokeres on the hand in the closing stages of Arsenal's match with Manchester City - but no penalty was given",
+            "en": "Celine Dion, seen here performing in France earlier this year, last held a concert for UK fans in 2019",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Pro Ref has written to Manchester City acknowledging there should have been a video assistant referee (VAR) review for a penalty for handball by Arsenal's Viktor Gyokeres.",
+        "en": "Celine Dion is to perform her first UK concerts in eight years, following her successful comeback after health problems.",
         "ko": "",
         "sentences": [
           {
-            "en": "Pro Ref has written to Manchester City acknowledging there should have been a video assistant referee (VAR) review for a penalty for handball by Arsenal's Viktor Gyokeres.",
+            "en": "Celine Dion is to perform her first UK concerts in eight years, following her successful comeback after health problems.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Sources have told BBC Sport that in the letter, the Premier League's refereeing body says that - while the decision was subjective - VAR should have recommended an on-field review.",
+        "en": "The Canadian superstar will headline two nights of the BST Hyde Park concert series in London on 8 and 9 July 2027.",
         "ko": "",
         "sentences": [
           {
-            "en": "Sources have told BBC Sport that in the letter, the Premier League's refereeing body says that - while the decision was subjective - VAR should have recommended an on-field review.",
+            "en": "The Canadian superstar will headline two nights of the BST Hyde Park concert series in London on 8 and 9 July 2027.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "City's Josko Gvardiol had his header blocked by the striker in the sixth minute of added time of Sunday's 2-2 draw at Emirates Stadium.",
+        "en": "The 58-year-old singer took an extended break from the stage while dealing with a rare neurological disorder called stiff person syndrome, which was diagnosed in 2022.",
         "ko": "",
         "sentences": [
           {
-            "en": "City's Josko Gvardiol had his header blocked by the striker in the sixth minute of added time of Sunday's 2-2 draw at Emirates Stadium.",
+            "en": "The 58-year-old singer took an extended break from the stage while dealing with a rare neurological disorder called stiff person syndrome, which was diagnosed in 2022.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Pro Ref admits VAR error over Gyokeres handball",
+      "글로벌 최신 소식: Celine Dion announces first UK concerts in eight years",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3271,16 +3338,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Pro Ref admits VAR error over Gyokeres handball",
+          "Celine Dion announces first UK concerts in eight years",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_971994625824302117",
@@ -3987,83 +4052,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Why Kim Kardashian came back to 'the worst TV drama ever'",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_970008588140505915",
-    "title": "Celebrity loses injunction bid but will stay anonymous pending appeal",
-    "subtitle": "The unnamed man asked for an injunction to stop his identity being reported in connection with allegations against him....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-03",
-    "addedAt": "2026-11-03T18:57:12Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 156,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "A celebrity who asked the High Court to permanently prevent two news organisations from publishing his identity and allegations of sexual misconduct has lost his case, with the court saying the man's claim for an injunction was denied.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "A celebrity who asked the High Court to permanently prevent two news organisations from publishing his identity and allegations of sexual misconduct has lost his case, with the court saying the man's claim for an injunction was denied.",
-            "ko": "실시간 보도 번역: A celebrity who asked the High Court to permanently prevent two news organisations from publishing his identity and allegations of sexual misconduct has lost his case, with the court saying the man's claim for an injunction was denied."
-          }
-        ]
-      },
-      {
-        "en": "But the judge said a temporary injunction preventing the man from being named and the allegations published should remain in place, in order to allow the celebrity to appeal against the judgment, with anonymity and reporting restrictions remaining in force during the period allowed for any appeal.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "But the judge said a temporary injunction preventing the man from being named and the allegations published should remain in place, in order to allow the celebrity to appeal against the judgment, with anonymity and reporting restrictions remaining in force during the period allowed for any appeal.",
-            "ko": "실시간 보도 번역: But the judge said a temporary injunction preventing the man from being named and the allegations published should remain in place, in order to allow the celebrity to appeal against the judgment, with anonymity and reporting restrictions remaining in force during the period allowed for any appeal."
-          }
-        ]
-      },
-      {
-        "en": "ITN and the Guardian have said they believe it is in the public interest to publish allegations that the man abused his status to engage, or attempt to engage, in \"inappropriate sexual activities with a large number of girls and young women\".",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "ITN and the Guardian have said they believe it is in the public interest to publish allegations that the man abused his status to engage, or attempt to engage, in \"inappropriate sexual activities with a large number of girls and young women\".",
-            "ko": "실시간 보도 번역: ITN and the Guardian have said they believe it is in the public interest to publish allegations that the man abused his status to engage, or attempt to engage, in \"inappropriate sexual activities with a large number of girls and young women\"."
-          }
-        ]
-      },
-      {
-        "en": "The man, who denies the allegations, said any publication would be \"highly likely\" to lead him to kill himself, and that the court should prevent any publication or broadcast.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "The man, who denies the allegations, said any publication would be \"highly likely\" to lead him to kill himself, and that the court should prevent any publication or broadcast.",
-            "ko": "실시간 보도 번역: The man, who denies the allegations, said any publication would be \"highly likely\" to lead him to kill himself, and that the court should prevent any publication or broadcast."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Celebrity loses injunction bid but will stay anonymous pending appeal",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Celebrity loses injunction bid but will stay anonymous pending appeal",
           "Historical retrospective",
           "Unrelated general weather"
         ],
