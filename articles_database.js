@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_641485084697254340",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "subtitle": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the nex...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-05",
+    "addedAt": "2026-12-05T19:47:43Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 109,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Watch: Anthropic investor tells the BBC governments are not braced for AI impacts",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: Anthropic investor tells the BBC governments are not braced for AI impacts",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "A leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "A leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Billionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artificial intelligence from exceeding human control then he expected \"extinction in the next few years\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Billionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artificial intelligence from exceeding human control then he expected \"extinction in the next few years\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "He also called for a moratorium on the further training of AI models, warning of the risk of them being able to expand their own capabilities without human involvement.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "He also called for a moratorium on the further training of AI models, warning of the risk of them being able to expand their own capabilities without human involvement.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Keep AI under human control or risk extinction, Anthropic investor warns",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_44486574330922786",
     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
     "subtitle": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets....",
@@ -734,102 +811,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_929120353020636000",
-    "title": "Why tiny cars are taking off across Europe",
-    "subtitle": "Once seen as a car for elderly, rural people, tiny cars are being embraced by a younger demographic....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-25",
-    "addedAt": "2026-11-25T06:39:54Z",
-    "category": "tech",
+    "id": "auto_science_253986914728498026",
+    "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
+    "subtitle": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains....",
+    "speaker": "BBC Science",
+    "date": "2026-12-05",
+    "addedAt": "2026-12-05T19:47:44Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 121,
+    "wordCount": 84,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Selena Buse, 16, reverses her Citroën Ami out of a parking space and heads off past the school playground. Heads turn. The Ami looks pretty remarkable. Futurist or like-a-toaster depending on your point of view. But it's changed her life.",
+        "en": "Ecuador has been hit by flooding rain as El Niño has gathered strength in the Pacific",
         "ko": "",
         "sentences": [
           {
-            "en": "Selena Buse, 16, reverses her Citroën Ami out of a parking space and heads off past the school playground.",
-            "ko": ""
-          },
-          {
-            "en": "Heads turn.",
-            "ko": ""
-          },
-          {
-            "en": "The Ami looks pretty remarkable.",
-            "ko": ""
-          },
-          {
-            "en": "Futurist or like-a-toaster depending on your point of view.",
-            "ko": ""
-          },
-          {
-            "en": "But it's changed her life.",
+            "en": "Ecuador has been hit by flooding rain as El Niño has gathered strength in the Pacific",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"I got it because I really needed it to get to school. And I use it to visit friends on the weekends. It's indispensable in rural areas like where I live,\" she says.",
+        "en": "The record-breaking strong El Niño in the Pacific is expected to peak this month or January, but its weather impacts are already being felt around the globe.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"I got it because I really needed it to get to school.",
-            "ko": ""
-          },
-          {
-            "en": "And I use it to visit friends on the weekends.",
-            "ko": ""
-          },
-          {
-            "en": "It's indispensable in rural areas like where I live,\" she says.",
+            "en": "The record-breaking strong El Niño in the Pacific is expected to peak this month or January, but its weather impacts are already being felt around the globe.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "In France, you can drive a car like this from the age of 14 with a road safety certificate and eight hours training. In Italy too.",
+        "en": "Flooding rains have battered the Pacific coasts of South and North America, while drought and wildfires have gripped parts of Indonesia.",
         "ko": "",
         "sentences": [
           {
-            "en": "In France, you can drive a car like this from the age of 14 with a road safety certificate and eight hours training.",
-            "ko": ""
-          },
-          {
-            "en": "In Italy too.",
+            "en": "Flooding rains have battered the Pacific coasts of South and North America, while drought and wildfires have gripped parts of Indonesia.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "In Germany and Spain it's 15, in the UK 16. Because they are classed as motorised quadri-cycles. Four-wheel mopeds in other words.",
+        "en": "However, Australia - which might have expected hot and dry weather - experienced its wettest El Niño spring on record.",
         "ko": "",
         "sentences": [
           {
-            "en": "In Germany and Spain it's 15, in the UK 16.",
-            "ko": ""
-          },
-          {
-            "en": "Because they are classed as motorised quadri-cycles.",
-            "ko": ""
-          },
-          {
-            "en": "Four-wheel mopeds in other words.",
+            "en": "However, Australia - which might have expected hot and dry weather - experienced its wettest El Niño spring on record.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Why tiny cars are taking off across Europe",
+      "글로벌 최신 소식: From floods to wildfires, how El Niño is driving severe weather around the world",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -837,7 +878,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Why tiny cars are taking off across Europe",
+          "From floods to wildfires, how El Niño is driving severe weather around the world",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1551,87 +1592,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "New satellite data shows how fast some African cities are sinking",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_261826723308751812",
-    "title": "Major Thanksgiving storm brings flooding, flight delays across US",
-    "subtitle": "Almost one million customers in the US had no power on Thursday evening as storms descended on both US coasts, bringing wind gusts...",
-    "speaker": "BBC Science",
-    "date": "2026-11-27",
-    "addedAt": "2026-11-27T06:21:05Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 96,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Powerful storms threaten Thanksgiving travel across North America",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Powerful storms threaten Thanksgiving travel across North America",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "A massive Thanksgiving storm hammering the Midwest and north-east with heavy rain and winds, along with high tides out west, is causing widespread disruptions across the US.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "A massive Thanksgiving storm hammering the Midwest and north-east with heavy rain and winds, along with high tides out west, is causing widespread disruptions across the US.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "More than 80 million Americans expected to be travelling this week. On Thursday 460 flights in the US were cancelled and another 2,508 flights into, out of, or within the US were delayed, tracking site FlightAware said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "More than 80 million Americans expected to be travelling this week.",
-            "ko": ""
-          },
-          {
-            "en": "On Thursday 460 flights in the US were cancelled and another 2,508 flights into, out of, or within the US were delayed, tracking site FlightAware said.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The FAA has previously warned that delays would be possible \"throughout the week\" as a result of the rain and wind that are forecast.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The FAA has previously warned that delays would be possible \"throughout the week\" as a result of the rain and wind that are forecast.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Major Thanksgiving storm brings flooding, flight delays across US",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Major Thanksgiving storm brings flooding, flight delays across US",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2937,6 +2897,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_980180789271601413",
+    "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+    "subtitle": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked playe...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-05",
+    "addedAt": "2026-12-05T19:47:45Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 80,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Police attended Manchester United's training ground after fans blocked the entrance",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Police attended Manchester United's training ground after fans blocked the entrance",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The United team bus only managed to depart for the ground at about 15:30.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The United team bus only managed to depart for the ground at about 15:30.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_424372465037566187",
     "title": "Fernandes needs to show calmness and manners - Pochettino",
     "subtitle": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with o...",
@@ -3016,86 +3055,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_1032965112411020649",
-    "title": "Who has made Troy's Premier League team of the week?",
-    "subtitle": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-04T12:37:26Z",
+    "id": "auto_sports_664069631792863762",
+    "title": "Man Utd fans try to stop team leaving training ground",
+    "subtitle": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-05",
+    "addedAt": "2026-12-05T19:47:46Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 112,
+    "wordCount": 80,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "After every round of Premier League matches this season, BBC football pundit Troy Deeney will give you his team and manager of the week.",
+        "en": "Police attended Manchester United's training ground after fans blocked the entrance",
         "ko": "",
         "sentences": [
           {
-            "en": "After every round of Premier League matches this season, BBC football pundit Troy Deeney will give you his team and manager of the week.",
+            "en": "Police attended Manchester United's training ground after fans blocked the entrance",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Here are this week's choices. Do you agree? Give us your thoughts using the comments form at the bottom of this page.",
+        "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
         "ko": "",
         "sentences": [
           {
-            "en": "Here are this week's choices.",
-            "ko": ""
-          },
-          {
-            "en": "Do you agree?",
-            "ko": ""
-          },
-          {
-            "en": "Give us your thoughts using the comments form at the bottom of this page.",
+            "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Lukas Hornicek (Newcastle): Back-to-back weeks Hornicek has been in now. The save from Bryan Mbeumo was the catalyst for Newcastle winning that game against Manchester United. Newcastle were already 1-0 up but, if United were to score there, they would have had momentum. A massive moment and big save to keep them in the game.",
+        "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
         "ko": "",
         "sentences": [
           {
-            "en": "Lukas Hornicek (Newcastle): Back-to-back weeks Hornicek has been in now.",
-            "ko": ""
-          },
-          {
-            "en": "The save from Bryan Mbeumo was the catalyst for Newcastle winning that game against Manchester United.",
-            "ko": ""
-          },
-          {
-            "en": "Newcastle were already 1-0 up but, if United were to score there, they would have had momentum.",
-            "ko": ""
-          },
-          {
-            "en": "A massive moment and big save to keep them in the game.",
+            "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+        "en": "The United team bus only managed to depart for the ground at about 15:30.",
         "ko": "",
         "sentences": [
           {
-            "en": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+            "en": "The United team bus only managed to depart for the ground at about 15:30.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Who has made Troy's Premier League team of the week?",
+      "글로벌 최신 소식: Man Utd fans try to stop team leaving training ground",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3103,7 +3121,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Who has made Troy's Premier League team of the week?",
+          "Man Utd fans try to stop team leaving training ground",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3111,8 +3129,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_1009798930898226309",
@@ -3193,65 +3211,70 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_561857939873740828",
-    "title": "Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
-    "subtitle": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed h...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-03",
-    "addedAt": "2026-12-04T12:37:26Z",
-    "category": "sports",
+    "id": "auto_culture_8979070634422169",
+    "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+    "subtitle": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-05",
+    "addedAt": "2026-12-05T19:47:46Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 107,
+    "wordCount": 104,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation.",
+        "en": "The past 12 months will be remembered for Heated Rivalry and even hotter weather, with the sun only briefly disappearing so we could all watch the solar eclipse through a colander.",
         "ko": "",
         "sentences": [
           {
-            "en": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation.",
+            "en": "The past 12 months will be remembered for Heated Rivalry and even hotter weather, with the sun only briefly disappearing so we could all watch the solar eclipse through a colander.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Unfortunately for him, the man he really needed to bring on was wrapped up warm and watching from the stands on a mizzly evening in north London.",
+        "en": "As the monoculture enters its dying days, it's reassuring to know there are still occasional moments that can bring us all together. Here are 15 pop culture highlights from 2026.",
         "ko": "",
         "sentences": [
           {
-            "en": "Unfortunately for him, the man he really needed to bring on was wrapped up warm and watching from the stands on a mizzly evening in north London.",
+            "en": "As the monoculture enters its dying days, it's reassuring to know there are still occasional moments that can bring us all together.",
+            "ko": ""
+          },
+          {
+            "en": "Here are 15 pop culture highlights from 2026.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Without James Maddison as their creative fulcrum, Spurs were only able to draw 1-1 on Thursday at home against a side fourth from bottom in the Premier League.",
+        "en": "Brooklyn said his mother Victoria had hijacked the first dance at his wedding to Nicola",
         "ko": "",
         "sentences": [
           {
-            "en": "Without James Maddison as their creative fulcrum, Spurs were only able to draw 1-1 on Thursday at home against a side fourth from bottom in the Premier League.",
+            "en": "Brooklyn said his mother Victoria had hijacked the first dance at his wedding to Nicola",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A deflected second-half equaliser from Lucas Bergvall - one of the half-time substitutes - cancelled out Rodrigo Muniz's Fulham opener but could not disguise a blunt display from Spurs.",
+        "en": "The year was barely under way when Brooklyn Beckham delivered its first seismic viral moment, releasing a detailed statement about why he had fallen out with his family.",
         "ko": "",
         "sentences": [
           {
-            "en": "A deflected second-half equaliser from Lucas Bergvall - one of the half-time substitutes - cancelled out Rodrigo Muniz's Fulham opener but could not disguise a blunt display from Spurs.",
+            "en": "The year was barely under way when Brooklyn Beckham delivered its first seismic viral moment, releasing a detailed statement about why he had fallen out with his family.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
+      "글로벌 최신 소식: 15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3259,16 +3282,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
+          "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_340400525287520795",
@@ -3975,83 +3996,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Celebrity hairstylist John Frieda dies aged 75",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_193061213634667152",
-    "title": "Why Kim Kardashian came back to 'the worst TV drama ever'",
-    "subtitle": "The media personality and businesswoman says she's worked on her acting for series two of All's Fair....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-04",
-    "addedAt": "2026-11-04T04:32:48Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 121,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "It was meant to be Kim Kardashian's triumphant debut as a leading actor - but last year's legal drama All's Fair was so universally panned by critics that it actually broke streaming records as audiences clambered to see what all the fuss was about.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "It was meant to be Kim Kardashian's triumphant debut as a leading actor - but last year's legal drama All's Fair was so universally panned by critics that it actually broke streaming records as audiences clambered to see what all the fuss was about.",
-            "ko": "실시간 보도 번역: It was meant to be Kim Kardashian's triumphant debut as a leading actor - but last year's legal drama All's Fair was so universally panned by critics that it actually broke streaming records as audiences clambered to see what all the fuss was about."
-          }
-        ]
-      },
-      {
-        "en": "Kardashian, who is best known as a media personality and businesswoman, tells the BBC she had no choice but to \"lean into\" the discourse and come back for a second series.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Kardashian, who is best known as a media personality and businesswoman, tells the BBC she had no choice but to \"lean into\" the discourse and come back for a second series.",
-            "ko": "실시간 보도 번역: Kardashian, who is best known as a media personality and businesswoman, tells the BBC she had no choice but to \"lean into\" the discourse and come back for a second series."
-          }
-        ]
-      },
-      {
-        "en": "\"We thought we were this law show, dealing with some really serious issues,\" she jokes.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "\"We thought we were this law show, dealing with some really serious issues,\" she jokes.",
-            "ko": "실시간 보도 번역: \"We thought we were this law show, dealing with some really serious issues,\" she jokes."
-          }
-        ]
-      },
-      {
-        "en": "But viewers mostly enjoyed its comedy value - with outlandish outfits and zingy one-liners from co-stars Sarah Paulson and Glenn Close sending the show straight into the pantheon of 'camp classics'.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "But viewers mostly enjoyed its comedy value - with outlandish outfits and zingy one-liners from co-stars Sarah Paulson and Glenn Close sending the show straight into the pantheon of 'camp classics'.",
-            "ko": "실시간 보도 번역: But viewers mostly enjoyed its comedy value - with outlandish outfits and zingy one-liners from co-stars Sarah Paulson and Glenn Close sending the show straight into the pantheon of 'camp classics'."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Why Kim Kardashian came back to 'the worst TV drama ever'",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Why Kim Kardashian came back to 'the worst TV drama ever'",
           "Historical retrospective",
           "Unrelated general weather"
         ],
