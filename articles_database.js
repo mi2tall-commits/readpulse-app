@@ -1601,6 +1601,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_economy_504699998103222274",
+    "title": "Business secretary warns against laws to slow AI development",
+    "subtitle": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models....",
+    "speaker": "BBC Business",
+    "date": "2026-12-06",
+    "addedAt": "2026-12-06T19:46:47Z",
+    "category": "economy",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 105,
+    "keywords": [
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Speaking to Sunday with Laura Kuenssberg, he said: \"Countries proposing systems of regulation when they have no one to regulate – well that's just as bad as having all the players but no one to regulate them.\"",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Speaking to Sunday with Laura Kuenssberg, he said: \"Countries proposing systems of regulation when they have no one to regulate – well that's just as bad as having all the players but no one to regulate them.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Business secretary warns against laws to slow AI development",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Business secretary warns against laws to slow AI development",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_economy_44486574330922786",
     "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
     "subtitle": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets....",
@@ -2314,83 +2391,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_934614964739064505",
-    "title": "UK government set to publish new treaties agreed with EU",
-    "subtitle": "The BBC understands the treaties contain a 10-year termination clause to reimburse costs of any need to rebuild border checks infr...",
-    "speaker": "BBC Business",
-    "date": "2026-11-26",
-    "addedAt": "2026-11-26T06:31:00Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 102,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "The government and the EU are set to publish the texts of two treaties that were agreed last week as part of a post-Brexit reset.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The government and the EU are set to publish the texts of two treaties that were agreed last week as part of a post-Brexit reset.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The treaties will be published on Thursday afternoon, alongside legislation which is designed to enact the bulk of the deal.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The treaties will be published on Thursday afternoon, alongside legislation which is designed to enact the bulk of the deal.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The BBC understands the treaties have a 10-year termination clause that would mean if one party ended the agreement, they would have to pay to rebuild border checks infrastructure, which will be significantly scaled back as part of the new deal.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The BBC understands the treaties have a 10-year termination clause that would mean if one party ended the agreement, they would have to pay to rebuild border checks infrastructure, which will be significantly scaled back as part of the new deal.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Opposition leader Kemi Badenoch and Reform UK's Nigel Farage have suggested they would refuse to pay.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Opposition leader Kemi Badenoch and Reform UK's Nigel Farage have suggested they would refuse to pay.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: UK government set to publish new treaties agreed with EU",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "UK government set to publish new treaties agreed with EU",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_1129342711996794464",
     "title": "Kyrgios to return from doping ban on 12 December",
     "subtitle": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 Decembe...",
@@ -3055,6 +3055,96 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_612669698479040668",
+    "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+    "subtitle": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be de...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-06",
+    "addedAt": "2026-12-06T19:46:48Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 110,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Manchester United fans initially stopped the team coach leaving for Old Trafford before the game against Coventry",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester United fans initially stopped the team coach leaving for Old Trafford before the game against Coventry",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Manchester United co-chair Avram Glazer said he didn't blame fans for being frustrated - hours after protests delayed the kick-off of their Premier League game against Coventry.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester United co-chair Avram Glazer said he didn't blame fans for being frustrated - hours after protests delayed the kick-off of their Premier League game against Coventry.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Saturday's match started 95 minutes later than scheduled after scores of fans blocked United's team bus from leaving their Carrington training complex.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Saturday's match started 95 minutes later than scheduled after scores of fans blocked United's team bus from leaving their Carrington training complex.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "When quizzed by Sky News about the protests as he was walking his dog in Florida, Glazer said: \"It was disappointing to see it, but I think the fans are very passionate. The fans are frustrated. I don't blame them. So, we go on.\"",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "When quizzed by Sky News about the protests as he was walking his dog in Florida, Glazer said: \"It was disappointing to see it, but I think the fans are very passionate.",
+            "ko": ""
+          },
+          {
+            "en": "The fans are frustrated.",
+            "ko": ""
+          },
+          {
+            "en": "I don't blame them.",
+            "ko": ""
+          },
+          {
+            "en": "So, we go on.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_664069631792863762",
     "title": "Man Utd fans try to stop team leaving training ground",
     "subtitle": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday...",
@@ -3133,65 +3223,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_1009798930898226309",
-    "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
-    "subtitle": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with o...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-05T05:44:39Z",
-    "category": "sports",
+    "id": "auto_culture_71449344315506688",
+    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+    "subtitle": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster...",
+    "speaker": "BBC Arts",
+    "date": "2026-12-06",
+    "addedAt": "2026-12-06T19:46:48Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 81,
+    "wordCount": 115,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
+        "en": "Criticism is growing of a potential proposal to force people who use streaming services to pay the BBC licence fee, ahead of an imminent decision by ministers.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
+            "en": "Criticism is growing of a potential proposal to force people who use streaming services to pay the BBC licence fee, ahead of an imminent decision by ministers.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+        "en": "There has been speculation in recent days that UK viewers who only watch on-demand programmes on streaming services like Netflix, and do not watch the BBC, could be made to buy a TV licence.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
+            "en": "There has been speculation in recent days that UK viewers who only watch on-demand programmes on streaming services like Netflix, and do not watch the BBC, could be made to buy a TV licence.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
+        "en": "The Conservatives and Reform UK have branded the idea a \"poll tax\" - meaning a system that requires everyone to pay the same regardless of individual circumstances - and criticised it as unfair.",
         "ko": "",
         "sentences": [
           {
-            "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
+            "en": "The Conservatives and Reform UK have branded the idea a \"poll tax\" - meaning a system that requires everyone to pay the same regardless of individual circumstances - and criticised it as unfair.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
+        "en": "Business Secretary Jonathan Reynolds confirmed the government would set out its plans for the future funding of the BBC before Christmas.",
         "ko": "",
         "sentences": [
           {
-            "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
+            "en": "Business Secretary Jonathan Reynolds confirmed the government would set out its plans for the future funding of the BBC before Christmas.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Fernandes needs to show calmness and manners with officials - Pochettino",
+      "글로벌 최신 소식: Criticism grows of potential BBC funding proposal as licence fee decision looms",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3199,16 +3290,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Fernandes needs to show calmness and manners with officials - Pochettino",
+          "Criticism grows of potential BBC funding proposal as licence fee decision looms",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_8979070634422169",
@@ -3919,83 +4008,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Carly Rae Jepsen's viral hit proves what fans knew all along",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_500145274193337753",
-    "title": "Celebrity hairstylist John Frieda dies aged 75",
-    "subtitle": "He was stylist to the stars in the 1960s and 1970s before creating a global range of hair products....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-04",
-    "addedAt": "2026-11-04T19:15:15Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 95,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "British celebrity hairstylist and beauty brand entrepreneur John Frieda has died aged 75.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "British celebrity hairstylist and beauty brand entrepreneur John Frieda has died aged 75.",
-            "ko": "실시간 보도 번역: British celebrity hairstylist and beauty brand entrepreneur John Frieda has died aged 75."
-          }
-        ]
-      },
-      {
-        "en": "Frieda became a firm favourite with celebrities throughout the 1960s and 1970s, and is known to have cut hair for clients including British model Twiggy, US First Lady Jackie Kennedy and Rolling Stones frontman Mick Jagger.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "Frieda became a firm favourite with celebrities throughout the 1960s and 1970s, and is known to have cut hair for clients including British model Twiggy, US First Lady Jackie Kennedy and Rolling Stones frontman Mick Jagger.",
-            "ko": "실시간 보도 번역: Frieda became a firm favourite with celebrities throughout the 1960s and 1970s, and is known to have cut hair for clients including British model Twiggy, US First Lady Jackie Kennedy and Rolling Stones frontman Mick Jagger."
-          }
-        ]
-      },
-      {
-        "en": "He was also known for the range of hair products bearing his name, and the iconic Purdey bowl cut which he created for The New Avengers actor Joanna Lumley in 1976.",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "He was also known for the range of hair products bearing his name, and the iconic Purdey bowl cut which he created for The New Avengers actor Joanna Lumley in 1976.",
-            "ko": "실시간 보도 번역: He was also known for the range of hair products bearing his name, and the iconic Purdey bowl cut which he created for The New Avengers actor Joanna Lumley in 1976."
-          }
-        ]
-      },
-      {
-        "en": "His death was announced by his hair salon in an Instagram post on Tuesday., external",
-        "ko": "글로벌 최신 보도 내용입니다.",
-        "sentences": [
-          {
-            "en": "His death was announced by his hair salon in an Instagram post on Tuesday.",
-            "ko": "실시간 보도 번역: His death was announced by his hair salon in an Instagram post on Tuesday."
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Celebrity hairstylist John Frieda dies aged 75",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Celebrity hairstylist John Frieda dies aged 75",
           "Historical retrospective",
           "Unrelated general weather"
         ],
