@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_366030309760262548",
+    "title": "Hits, misses and hidden gems - the games that made 2026",
+    "subtitle": "These are the games that caught our attention, and what they told us about the wider video game industry....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-06",
+    "addedAt": "2026-12-06T05:28:52Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 90,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Pokémon Pokopia has sold more than 5 million copies, making it the third-best-selling game on the Switch 2",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Pokémon Pokopia has sold more than 5 million copies, making it the third-best-selling game on the Switch 2",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "While Grand Theft Auto 6, which became the biggest entertainment launch in history last month, rightly dominated the conversation, it wasn't the only standout moment in 2026.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "While Grand Theft Auto 6, which became the biggest entertainment launch in history last month, rightly dominated the conversation, it wasn't the only standout moment in 2026.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The last 12 months have been full of blockbusters and indie darlings, with some living up to expectations and others not quite hitting the mark.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The last 12 months have been full of blockbusters and indie darlings, with some living up to expectations and others not quite hitting the mark.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Here are some that delighted us, surprised us, or told us something about the state of video games in 2026.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Here are some that delighted us, surprised us, or told us something about the state of video games in 2026.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Hits, misses and hidden gems - the games that made 2026",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Hits, misses and hidden gems - the games that made 2026",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_641485084697254340",
     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
     "subtitle": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the nex...",
@@ -734,66 +811,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_80430547845876054",
-    "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-    "subtitle": "The verdict follows a months-long trial in New York....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-25",
-    "addedAt": "2026-11-25T20:57:59Z",
-    "category": "tech",
+    "id": "auto_science_1013210130083909133",
+    "title": "Five celestial events to look out for this winter",
+    "subtitle": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter....",
+    "speaker": "BBC Science",
+    "date": "2026-12-06",
+    "addedAt": "2026-12-06T05:28:53Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 101,
+    "wordCount": 83,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Defence lawyer Brian Heberlig makes closing arguments at the Huawei Technologies trial at Brooklyn federal court on November 17.",
+        "en": "Long, dark winter nights in the northern hemisphere can provide the best conditions for observing what is going on in the night sky.",
         "ko": "",
         "sentences": [
           {
-            "en": "Defence lawyer Brian Heberlig makes closing arguments at the Huawei Technologies trial at Brooklyn federal court on November 17.",
+            "en": "Long, dark winter nights in the northern hemisphere can provide the best conditions for observing what is going on in the night sky.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Huawei has been found guilty of conspiracy to steal trade secrets and bank fraud, but not guilty of the more serious overarching racketeering charge in a landmark case in the US.",
+        "en": "As we head further into meteorological winter, there is plenty to look out for in the skies above the UK.",
         "ko": "",
         "sentences": [
           {
-            "en": "Huawei has been found guilty of conspiracy to steal trade secrets and bank fraud, but not guilty of the more serious overarching racketeering charge in a landmark case in the US.",
+            "en": "As we head further into meteorological winter, there is plenty to look out for in the skies above the UK.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "In a two-month trial, prosecutors accused the Chinese technology and telecommunications giant of lying, cheating and stealing to gain any competitive advantage.",
+        "en": "You can expect a raft of meteor showers, multiple supermoons and an appearance by Comet 2P/Encke.",
         "ko": "",
         "sentences": [
           {
-            "en": "In a two-month trial, prosecutors accused the Chinese technology and telecommunications giant of lying, cheating and stealing to gain any competitive advantage.",
+            "en": "You can expect a raft of meteor showers, multiple supermoons and an appearance by Comet 2P/Encke.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Huawei's defence team argued that prosecutors had decided Huawei was a criminal organisation and built its case from there, but the firm's success was due to its own innovation.",
+        "en": "Of course getting to enjoy them generally depends on clear weather conditions so keep checking the viewing potential where you live at BBC Weather.",
         "ko": "",
         "sentences": [
           {
-            "en": "Huawei's defence team argued that prosecutors had decided Huawei was a criminal organisation and built its case from there, but the firm's success was due to its own innovation.",
+            "en": "Of course getting to enjoy them generally depends on clear weather conditions so keep checking the viewing potential where you live at BBC Weather.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+      "글로벌 최신 소식: Five celestial events to look out for this winter",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -801,7 +878,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
+          "Five celestial events to look out for this winter",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1515,83 +1592,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_151293030173879227",
-    "title": "New satellite data shows how fast some African cities are sinking",
-    "subtitle": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows....",
-    "speaker": "BBC Science",
-    "date": "2026-11-27",
-    "addedAt": "2026-11-27T20:35:39Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 98,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Four million people in Lagos, Nigeria may be exposed to extreme sea levels by the end of the century, a new study says",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Four million people in Lagos, Nigeria may be exposed to extreme sea levels by the end of the century, a new study says",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Some of Africa's largest cities are sinking faster than previously thought, new research shows.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Some of Africa's largest cities are sinking faster than previously thought, new research shows.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Scientists used radar imagery from the European Space Agency's Sentinel-1 satellites to map how much the land beneath 20 African coastal cities had moved.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Scientists used radar imagery from the European Space Agency's Sentinel-1 satellites to map how much the land beneath 20 African coastal cities had moved.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The study found that some cities - including Lagos in Nigeria and Alexandria in Egypt - were sinking much faster than previously estimated in 2021 by the UN's climate body, the Intergovernmental Panel on Climate Change (IPCC).",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The study found that some cities - including Lagos in Nigeria and Alexandria in Egypt - were sinking much faster than previously estimated in 2021 by the UN's climate body, the Intergovernmental Panel on Climate Change (IPCC).",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: New satellite data shows how fast some African cities are sinking",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "New satellite data shows how fast some African cities are sinking",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2897,6 +2897,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_1131421256951088463",
+    "title": "Chaos, confusion and a game that nearly didn't happen",
+    "subtitle": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier L...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-05",
+    "addedAt": "2026-12-06T05:28:55Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 101,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "A protest blocked Manchester United's players and staff leaving the training ground on Saturday",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "A protest blocked Manchester United's players and staff leaving the training ground on Saturday",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "When Manchester United's players arrived at Carrington on Saturday to begin preparing for their Premier League home match with Coventry, around 50 supporters were holding a vocal protest at Old Trafford.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "When Manchester United's players arrived at Carrington on Saturday to begin preparing for their Premier League home match with Coventry, around 50 supporters were holding a vocal protest at Old Trafford.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Those fans were voicing their opposition to the club's plans to build a £2bn stadium on land 400 yards away from their current home.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Those fans were voicing their opposition to the club's plans to build a £2bn stadium on land 400 yards away from their current home.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But if United officials were relieved at the relative lack of numbers at that event, they soon became aware of a far bigger problem seven miles away at their Carrington training ground.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But if United officials were relieved at the relative lack of numbers at that event, they soon became aware of a far bigger problem seven miles away at their Carrington training ground.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Chaos, confusion and a game that nearly didn't happen",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Chaos, confusion and a game that nearly didn't happen",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_980180789271601413",
     "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
     "subtitle": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked playe...",
@@ -2965,85 +3044,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
-  },
-  {
-    "id": "auto_sports_424372465037566187",
-    "title": "Fernandes needs to show calmness and manners - Pochettino",
-    "subtitle": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with o...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-05T05:44:39Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 81,
-    "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Manchester United skipper Bruno Fernandes (left) makes his point to referee Darren England during the 2-1 defeat at Newcastle",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Manchester United manager Mauricio Pochettino has called on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Fernandes was involved in a furious exchange with fourth official Bobby Madley after Wednesday's 2-1 defeat at Newcastle.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 32-year-old had already been booked by referee Darren England after erupting over United's failure to get a throw-in during the second half.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Fernandes needs to show calmness and manners - Pochettino",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Fernandes needs to show calmness and manners - Pochettino",
           "Historical retrospective",
           "Unrelated general weather"
         ],
