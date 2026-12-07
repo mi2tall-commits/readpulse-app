@@ -1,6 +1,95 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_531323383067645048",
+    "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "subtitle": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-07T05:51:49Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 141,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "India has attracted $20bn in investment in at least 12 semiconductor plants since 2021",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "India has attracted $20bn in investment in at least 12 semiconductor plants since 2021",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "India is attempting something few countries have successfully done: build a semiconductor industry almost from scratch.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "India is attempting something few countries have successfully done: build a semiconductor industry almost from scratch.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "After decades of failed attempts and policy drift, the government launched a $10bn (£7.9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub. Five years on, chip plants are under construction, assembly units have begun production and billions of dollars in fresh investment is flowing into the sector.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "After decades of failed attempts and policy drift, the government launched a $10bn (£7.",
+            "ko": ""
+          },
+          {
+            "en": "9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub.",
+            "ko": ""
+          },
+          {
+            "en": "Five years on, chip plants are under construction, assembly units have begun production and billions of dollars in fresh investment is flowing into the sector.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Chips, also known as semiconductors, are the backbone of all modern electronics - from smartphones to tablets and cars to computers. The AI race has significantly increased demand for certain advanced varieties that provide language models like ChatGPT with the compute power to train and process tens of thousands of simultaneous queries.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Chips, also known as semiconductors, are the backbone of all modern electronics - from smartphones to tablets and cars to computers.",
+            "ko": ""
+          },
+          {
+            "en": "The AI race has significantly increased demand for certain advanced varieties that provide language models like ChatGPT with the compute power to train and process tens of thousands of simultaneous queries.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_366030309760262548",
     "title": "Hits, misses and hidden gems - the games that made 2026",
     "subtitle": "These are the games that caught our attention, and what they told us about the wider video game industry....",
@@ -725,83 +814,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Why is there a shortage of 'wizard' elevator mechanics?",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_140807463619955468",
-    "title": "Musk's plan to send a million SpaceX data satellites into space approved",
-    "subtitle": "The Starmind constellation aims to be the most cost and energy-efficient way to meet the growing demand for AI computing power....",
-    "speaker": "BBC Technology",
-    "date": "2026-11-26",
-    "addedAt": "2026-11-26T20:50:38Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 94,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "SpaceX is an aerospace company that builds rockets and spacecraft, as well as running satellite services",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "SpaceX is an aerospace company that builds rockets and spacecraft, as well as running satellite services",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "US regulators have given SpaceX the go-ahead to launch a million satellites into Earth's orbit to help build data centres in space - the first approval of its kind.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "US regulators have given SpaceX the go-ahead to launch a million satellites into Earth's orbit to help build data centres in space - the first approval of its kind.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The company, which is owned by Elon Musk, wants to use sunlight to power satellites that will process data for AI and send the results back to Earth.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The company, which is owned by Elon Musk, wants to use sunlight to power satellites that will process data for AI and send the results back to Earth.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Federal Communications Commission (FCC) said on Wednesday that the project, known as Starmind, would \"support America's booming super intelligence economy\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Federal Communications Commission (FCC) said on Wednesday that the project, known as Starmind, would \"support America's booming super intelligence economy\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Musk's plan to send a million SpaceX data satellites into space approved",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Musk's plan to send a million SpaceX data satellites into space approved",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1601,6 +1613,95 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_economy_93116219729635084",
+    "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+    "subtitle": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict....",
+    "speaker": "BBC Business",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-07T05:51:50Z",
+    "category": "economy",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 98,
+    "keywords": [
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Norse Atlantic Airways promised its passengers low-cost, no-frills travel from European cities across the Atlantic, as well as to Thailand and South Africa.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Norse Atlantic Airways promised its passengers low-cost, no-frills travel from European cities across the Atlantic, as well as to Thailand and South Africa.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But despite having flown more than 5.5 million passengers in five years, it never made a full-year profit. In late November it suspended operations, before filing for bankruptcy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But despite having flown more than 5.",
+            "ko": ""
+          },
+          {
+            "en": "5 million passengers in five years, it never made a full-year profit.",
+            "ko": ""
+          },
+          {
+            "en": "In late November it suspended operations, before filing for bankruptcy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The announcement came suddenly, leaving thousands of travellers stranded far from home and scrambling to make alternative arrangements.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The announcement came suddenly, leaving thousands of travellers stranded far from home and scrambling to make alternative arrangements.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Norse Atlantic is one of a handful of airlines to stop flying this year. Now experts are warning others could soon follow, while passengers \"inevitably\" face higher ticket prices.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Norse Atlantic is one of a handful of airlines to stop flying this year.",
+            "ko": ""
+          },
+          {
+            "en": "Now experts are warning others could soon follow, while passengers \"inevitably\" face higher ticket prices.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Will more budget airlines go bankrupt and ticket prices go up?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Will more budget airlines go bankrupt and ticket prices go up?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_economy_504699998103222274",
     "title": "Business secretary warns against laws to slow AI development",
     "subtitle": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models....",
@@ -2314,83 +2415,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_147224523792963983",
-    "title": "Millions of people to see average monthly mortgage payments rise by £100",
-    "subtitle": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated....",
-    "speaker": "BBC Business",
-    "date": "2026-11-26",
-    "addedAt": "2026-11-26T20:50:38Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 116,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated, new figures from the the Bank of England show.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "More people face higher mortgage repayments when they roll off a fixed deal than previously estimated, new figures from the the Bank of England show.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "About 6.5 million owners are forecast to see their monthly repayment jump by £100 on average when they move onto their next deal by the end of 2029, new data in its Financial Stability Report reveals.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "5 million owners are forecast to see their monthly repayment jump by £100 on average when they move onto their next deal by the end of 2029, new data in its Financial Stability Report reveals.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "That is more the double the £45-a-month hike that the Bank estimated in its last report in July.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "That is more the double the £45-a-month hike that the Bank estimated in its last report in July.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In the shorter term, about one million of those homeowners, who are on mortgage rates below 3% and due to refinance by the end of next year, will see an average £200 increase in their monthly repayments.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In the shorter term, about one million of those homeowners, who are on mortgage rates below 3% and due to refinance by the end of next year, will see an average £200 increase in their monthly repayments.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Millions of people to see average monthly mortgage payments rise by £100",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Millions of people to see average monthly mortgage payments rise by £100",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_1129342711996794464",
     "title": "Kyrgios to return from doping ban on 12 December",
     "subtitle": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 Decembe...",
@@ -2897,6 +2921,89 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_432407470147657991",
+    "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+    "subtitle": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw....",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-06",
+    "addedAt": "2026-12-07T05:51:51Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 85,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Gabriel headed an equaliser for Arsenal as they came from behind to draw with rivals Tottenham Hotspur.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Gabriel headed an equaliser for Arsenal as they came from behind to draw with rivals Tottenham Hotspur.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Mohammed Kudus scored an excellent acrobatic volley to put the home side ahead in the north London derby, before Gabriel headed home Declan Rice's free-kick.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Mohammed Kudus scored an excellent acrobatic volley to put the home side ahead in the north London derby, before Gabriel headed home Declan Rice's free-kick.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Here's how I rated the players – you can see how you scored them below.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Here's how I rated the players – you can see how you scored them below.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Antonin Kinsky: Spends a lot of time on the ball in Roberto de Zerbi's system. Great block to deny Viktor Gyokeres, but no chance with Gabriel's equaliser. 7",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Antonin Kinsky: Spends a lot of time on the ball in Roberto de Zerbi's system.",
+            "ko": ""
+          },
+          {
+            "en": "Great block to deny Viktor Gyokeres, but no chance with Gabriel's equaliser.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_1131421256951088463",
     "title": "Chaos, confusion and a game that nearly didn't happen",
     "subtitle": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier L...",
@@ -2976,66 +3083,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_980180789271601413",
-    "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
-    "subtitle": "Manchester United's game against Coventry City on Saturday starts one hour and 35 minutes after scheduled after fans blocked playe...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-05",
-    "addedAt": "2026-12-05T19:47:45Z",
+    "id": "auto_sports_77866154484443590",
+    "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+    "subtitle": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-06",
+    "addedAt": "2026-12-07T05:51:52Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 80,
+    "wordCount": 95,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "Police attended Manchester United's training ground after fans blocked the entrance",
+        "en": "Some of the most powerful figures at Manchester City have been identified as having the \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
         "ko": "",
         "sentences": [
           {
-            "en": "Police attended Manchester United's training ground after fans blocked the entrance",
+            "en": "Some of the most powerful figures at Manchester City have been identified as having the \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
+        "en": "Witnesses put forward by City were accused of lying to the Premier League's independent commission, which in September found the club guilty of all but one of the charges related to breaches of financial rules.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
+            "en": "Witnesses put forward by City were accused of lying to the Premier League's independent commission, which in September found the club guilty of all but one of the charges related to breaches of financial rules.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
+        "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and non-executive director Simon Pearce are among those named as being aware of the schemes.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
+            "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and non-executive director Simon Pearce are among those named as being aware of the schemes.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The United team bus only managed to depart for the ground at about 15:30.",
+        "en": "A heavily redacted, 40-page document was published in September.",
         "ko": "",
         "sentences": [
           {
-            "en": "The United team bus only managed to depart for the ground at about 15:30.",
+            "en": "A heavily redacted, 40-page document was published in September.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "글로벌 최신 소식: The powerful figures and detail behind Man City deception - over 958 pages",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3043,7 +3149,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+          "The powerful figures and detail behind Man City deception - over 958 pages",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3051,8 +3157,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_612669698479040668",
@@ -3145,65 +3251,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_664069631792863762",
-    "title": "Man Utd fans try to stop team leaving training ground",
-    "subtitle": "A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-05",
-    "addedAt": "2026-12-05T19:47:46Z",
-    "category": "sports",
+    "id": "auto_culture_1035790507663468381",
+    "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+    "subtitle": "The BBC sits down on set with the stars of the new Harry Potter TV series....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-07T05:51:52Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 80,
+    "wordCount": 106,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Police attended Manchester United's training ground after fans blocked the entrance",
+        "en": "After 12-year-old Dominic McLaughlin was cast as Harry, Daniel Radcliffe sent him a letter saying: \"I had a great time, but I hope you have an even better time\"",
         "ko": "",
         "sentences": [
           {
-            "en": "Police attended Manchester United's training ground after fans blocked the entrance",
+            "en": "After 12-year-old Dominic McLaughlin was cast as Harry, Daniel Radcliffe sent him a letter saying: \"I had a great time, but I hope you have an even better time\"",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
+        "en": "A quarter of a century after the first Harry Potter film and almost 30 years after the publication of the first book, the story of the world's most famous wizard is being told again.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United's game against Coventry City on Saturday kicked off an hour and 35 minutes late after United fans blocked players from leaving the club's Carrington training ground to travel to Old Trafford.",
+            "en": "A quarter of a century after the first Harry Potter film and almost 30 years after the publication of the first book, the story of the world's most famous wizard is being told again.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
+        "en": "Each of JK Rowling's seven stories are being turned into their own TV series, starting with The Philosopher's Stone.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Premier League match against the Sky Blues was scheduled to kick off at 15:00 GMT but eventually started at 16:35 GMT.",
+            "en": "Each of JK Rowling's seven stories are being turned into their own TV series, starting with The Philosopher's Stone.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The United team bus only managed to depart for the ground at about 15:30.",
+        "en": "The first two episodes will be available to stream worldwide at exactly the same time on HBO Max, from 08:00 (GMT) on Christmas Day.",
         "ko": "",
         "sentences": [
           {
-            "en": "The United team bus only managed to depart for the ground at about 15:30.",
+            "en": "The first two episodes will be available to stream worldwide at exactly the same time on HBO Max, from 08:00 (GMT) on Christmas Day.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Man Utd fans try to stop team leaving training ground",
+      "글로벌 최신 소식: New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3211,16 +3318,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Man Utd fans try to stop team leaving training ground",
+          "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_71449344315506688",
@@ -3923,91 +4028,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "The Beach Boys co-founder Mike Love dies aged 85",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_463417882696909908",
-    "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-    "subtitle": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-28",
-    "addedAt": "2026-11-28T19:27:58Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 107,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Carly Rae Jepsen first found fame on Canadian Idol before launching her international career with the single Call Me Maybe",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Carly Rae Jepsen first found fame on Canadian Idol before launching her international career with the single Call Me Maybe",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "For years, Carly Rae Jepsen's fans have been telling anyone, external who'll listen, external that she wrote the perfect pop song... and they don't mean Call Me Maybe.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "For years, Carly Rae Jepsen's fans have been telling anyone, external who'll listen, external that she wrote the perfect pop song...",
-            "ko": ""
-          },
-          {
-            "en": "and they don't mean Call Me Maybe.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "No, it's Run Away With Me – three minutes of pure euphoria that captures the moment a crush snowballs into a full-blown love affair.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "No, it's Run Away With Me – three minutes of pure euphoria that captures the moment a crush snowballs into a full-blown love affair.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Released in 2015, it stalled at number 58 in the charts, but it has long been a highlight of Jepsen’s live shows. Then, last week, it made a surprise appearance in Grand Theft Auto VI.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Released in 2015, it stalled at number 58 in the charts, but it has long been a highlight of Jepsen’s live shows.",
-            "ko": ""
-          },
-          {
-            "en": "Then, last week, it made a surprise appearance in Grand Theft Auto VI.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Carly Rae Jepsen's viral hit proves what fans knew all along",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Carly Rae Jepsen's viral hit proves what fans knew all along",
           "Historical retrospective",
           "Unrelated general weather"
         ],
