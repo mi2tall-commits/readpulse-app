@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_715763100936338516",
+    "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+    "subtitle": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-08T01:07:48Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 104,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_531323383067645048",
     "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
     "subtitle": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts....",
@@ -718,94 +795,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_157293003060791205",
-    "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-    "subtitle": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?...",
-    "speaker": "BBC Technology",
-    "date": "2026-11-27",
-    "addedAt": "2026-11-27T06:21:04Z",
-    "category": "tech",
+    "id": "auto_science_122109660854225668",
+    "title": "Why are data centres such a big deal in Scotland?",
+    "subtitle": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners....",
+    "speaker": "BBC Science",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-08T01:07:49Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 105,
+    "wordCount": 99,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Jim Lembesis has been working on elevators in Chicago for 47 years",
+        "en": "Every time you ask ChatGPT a question, read a Google summary or make an online bank payment, a data centre is working behind the scenes.",
         "ko": "",
         "sentences": [
           {
-            "en": "Jim Lembesis has been working on elevators in Chicago for 47 years",
+            "en": "Every time you ask ChatGPT a question, read a Google summary or make an online bank payment, a data centre is working behind the scenes.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Some of them are angry. Nerves are frayed. Many of them are just relieved that he's here.",
+        "en": "Now Scotland is part of a global race to build many more of them - on a massive scale.",
         "ko": "",
         "sentences": [
           {
-            "en": "Some of them are angry.",
-            "ko": ""
-          },
-          {
-            "en": "Nerves are frayed.",
-            "ko": ""
-          },
-          {
-            "en": "Many of them are just relieved that he's here.",
+            "en": "Now Scotland is part of a global race to build many more of them - on a massive scale.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "When a lift stops working in Chicago, frazzled building managers might get a visit from Jim Lembesis. For more than 47 years, Lembesis has repaired and upgraded lifts. He says he understands why staff and residents are so anxious to have things working again.",
+        "en": "The explosion in artificial intelligence (AI) over the past few years has seen tech firms scrambling to build new  \"hyperscale\" data centres, including some which would rank among the biggest in the world.",
         "ko": "",
         "sentences": [
           {
-            "en": "When a lift stops working in Chicago, frazzled building managers might get a visit from Jim Lembesis.",
-            "ko": ""
-          },
-          {
-            "en": "For more than 47 years, Lembesis has repaired and upgraded lifts.",
-            "ko": ""
-          },
-          {
-            "en": "He says he understands why staff and residents are so anxious to have things working again.",
+            "en": "The explosion in artificial intelligence (AI) over the past few years has seen tech firms scrambling to build new  \"hyperscale\" data centres, including some which would rank among the biggest in the world.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"They wait and they wait,\" says Lembesis, a field technician for Parkway Elevators. \"There's a lot of frustration. Sometimes it's a repeat issue. It's a never-ending cycle, you know what I mean?\"",
+        "en": "Supporters say they are vital for the future and could bring billions of pounds in investment, as well as thousands of jobs.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"They wait and they wait,\" says Lembesis, a field technician for Parkway Elevators.",
-            "ko": ""
-          },
-          {
-            "en": "\"There's a lot of frustration.",
-            "ko": ""
-          },
-          {
-            "en": "Sometimes it's a repeat issue.",
-            "ko": ""
-          },
-          {
-            "en": "It's a never-ending cycle, you know what I mean?",
+            "en": "Supporters say they are vital for the future and could bring billions of pounds in investment, as well as thousands of jobs.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Why is there a shortage of 'wizard' elevator mechanics?",
+      "글로벌 최신 소식: Why are data centres such a big deal in Scotland?",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -813,7 +862,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Why is there a shortage of 'wizard' elevator mechanics?",
+          "Why are data centres such a big deal in Scotland?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1528,74 +1577,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_375340422089734743",
-    "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-    "subtitle": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain....",
-    "speaker": "BBC Science",
-    "date": "2026-11-28",
-    "addedAt": "2026-11-28T05:58:30Z",
-    "category": "science",
+    "id": "auto_economy_715763100936338516",
+    "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+    "subtitle": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair....",
+    "speaker": "BBC Business",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-08T01:07:50Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 90,
+    "wordCount": 104,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Watch: Severe Thanksgiving storms leave roads flooded and trees fallen",
+        "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
         "ko": "",
         "sentences": [
           {
-            "en": "Watch: Severe Thanksgiving storms leave roads flooded and trees fallen",
+            "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "More than 260,000 people remain without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
+        "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
         "ko": "",
         "sentences": [
           {
-            "en": "More than 260,000 people remain without power after severe weather hit both coasts of the United States during the Thanksgiving holiday.",
+            "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Eastern areas were lashed on Thursday by a powerful storm which brought high winds, heavy rain and coastal flooding. Pennsylvania remained the state worst hit by power cuts early on Friday, according to monitoring site Poweroutage.us.",
+        "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
         "ko": "",
         "sentences": [
           {
-            "en": "Eastern areas were lashed on Thursday by a powerful storm which brought high winds, heavy rain and coastal flooding.",
-            "ko": ""
-          },
-          {
-            "en": "Pennsylvania remained the state worst hit by power cuts early on Friday, according to monitoring site Poweroutage.",
+            "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Conditions are now improving, though forecasters caution that it will take some time. The West Coast also was affected by its own storms.",
+        "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
         "ko": "",
         "sentences": [
           {
-            "en": "Conditions are now improving, though forecasters caution that it will take some time.",
-            "ko": ""
-          },
-          {
-            "en": "The West Coast also was affected by its own storms.",
+            "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+      "글로벌 최신 소식: Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1603,7 +1644,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+          "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2338,66 +2379,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_545625247906487122",
-    "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-    "subtitle": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure....",
-    "speaker": "BBC Business",
-    "date": "2026-11-26",
-    "addedAt": "2026-11-27T06:21:05Z",
-    "category": "economy",
+    "id": "auto_sports_933033431718744636",
+    "title": "Kyrgios denies Cash claims of misogynistic abuse",
+    "subtitle": "Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" at a chari...",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-08T01:07:51Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 100,
+    "wordCount": 117,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "There was none of last April's fanfare, the Rose Garden reveal, the gameshow blue board or \"Liberation Day\" rhetoric surrounding Trump's tariff announcement this week.",
+        "en": "Nick Kyrgios won the Australian Open men's doubles title in 2022",
         "ko": "",
         "sentences": [
           {
-            "en": "There was none of last April's fanfare, the Rose Garden reveal, the gameshow blue board or \"Liberation Day\" rhetoric surrounding Trump's tariff announcement this week.",
+            "en": "Nick Kyrgios won the Australian Open men's doubles title in 2022",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Instead there is something rather tentative about this latest exercise with talk of further negotiations.",
+        "en": "Former Wimbledon finalist Nick Kyrgios has denied allegations made by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" during a charity event in the Caribbean.",
         "ko": "",
         "sentences": [
           {
-            "en": "Instead there is something rather tentative about this latest exercise with talk of further negotiations.",
+            "en": "Former Wimbledon finalist Nick Kyrgios has denied allegations made by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" during a charity event in the Caribbean.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"We expect to have a broad, even a plurilateral negotiation to talk about excess capacity and how to resolve it,\" US Trade Representative Jamieson Greer told CNBC.",
+        "en": "Kyrgios and 1987 Wimbledon champion Cash were taking part in the Necker Cup in the British Virgin Islands, with Australian Cash telling The First Serve podcast that his compatriot delivered a \"drunken tirade of abuse\" towards a fellow player.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"We expect to have a broad, even a plurilateral negotiation to talk about excess capacity and how to resolve it,\" US Trade Representative Jamieson Greer told CNBC.",
+            "en": "Kyrgios and 1987 Wimbledon champion Cash were taking part in the Necker Cup in the British Virgin Islands, with Australian Cash telling The First Serve podcast that his compatriot delivered a \"drunken tirade of abuse\" towards a fellow player.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Around the world the view is that this week's announcement is an attempt to shore up the domestic legal underpinning of these tariffs, more than a fundamental change in the Trump trade agenda.",
+        "en": "Cash added: \"To hear of Nick's unprovoked misogynistic abuse towards a fellow player is concerning. We were all there in good spirits to raise money for a worthwhile charity; unfortunately, he ruined the occasion for many players.\"",
         "ko": "",
         "sentences": [
           {
-            "en": "Around the world the view is that this week's announcement is an attempt to shore up the domestic legal underpinning of these tariffs, more than a fundamental change in the Trump trade agenda.",
+            "en": "Cash added: \"To hear of Nick's unprovoked misogynistic abuse towards a fellow player is concerning.",
+            "ko": ""
+          },
+          {
+            "en": "We were all there in good spirits to raise money for a worthwhile charity; unfortunately, he ruined the occasion for many players.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Faisal Islam: Why Trump's new tariffs are less of a threat",
+      "글로벌 최신 소식: Kyrgios denies Cash claims of misogynistic abuse",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2405,14 +2450,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Faisal Islam: Why Trump's new tariffs are less of a threat",
+          "Kyrgios denies Cash claims of misogynistic abuse",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_1129342711996794464",
@@ -2731,89 +2778,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_608615402305284534",
-    "title": "GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement",
-    "subtitle": "Leon Smith looks back at his time as Britain's Davis Cup captain, including their stunning 2015 triumph....",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-29",
-    "addedAt": "2026-11-29T19:51:10Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 102,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Leon Smith guided Great Britain to their first Davis Cup title in 79 years",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Leon Smith guided Great Britain to their first Davis Cup title in 79 years",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Leon Smith's 16-year reign as Britain's Davis Cup captain began with Jamie Baker playing singles in Eastbourne, and ended with Carlos Alcaraz securing Spain a semi-final victory in Bologna.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Leon Smith's 16-year reign as Britain's Davis Cup captain began with Jamie Baker playing singles in Eastbourne, and ended with Carlos Alcaraz securing Spain a semi-final victory in Bologna.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "He will be remembered as the captain who ended Britain's 79-year wait to regain the Davis Cup title. That triumph of 2015 - secured with victory over Belgium - was one of the best British sporting stories of the decade.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "He will be remembered as the captain who ended Britain's 79-year wait to regain the Davis Cup title.",
-            "ko": ""
-          },
-          {
-            "en": "That triumph of 2015 - secured with victory over Belgium - was one of the best British sporting stories of the decade.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Speaking after his 45th and final tie in charge, Smith told BBC Sport it had been \"an amazing journey\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Speaking after his 45th and final tie in charge, Smith told BBC Sport it had been \"an amazing journey\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "GB's Smith ends captaincy 'I could only dream of' - and Trotman is likely replacement",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -2921,6 +2885,89 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_321890856071902439",
+    "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
+    "subtitle": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's fin...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-08T01:07:53Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 112,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "English football's regulator is investigating senior Manchester City executives following the release of the damning 958-page report into the club's finances.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "English football's regulator is investigating senior Manchester City executives following the release of the damning 958-page report into the club's finances.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Premier League's independent commission report named nine City executives as being within the \"circle of trust\" who had \"known of the disguised funding scheme, what it was and how it operated\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Premier League's independent commission report named nine City executives as being within the \"circle of trust\" who had \"known of the disguised funding scheme, what it was and how it operated\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and director Simon Pearce are among those named as having \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m. They are among those being looked into by the Independent Football Regulator (IFR).",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and director Simon Pearce are among those named as having \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
+            "ko": ""
+          },
+          {
+            "en": "They are among those being looked into by the Independent Football Regulator (IFR).",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The regulator said it has \"commenced formal suitability assessments\" of people named in the documents.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The regulator said it has \"commenced formal suitability assessments\" of people named in the documents.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Who are the Man City officials in 'sham' funding 'circle of trust'?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Who are the Man City officials in 'sham' funding 'circle of trust'?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_432407470147657991",
     "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
     "subtitle": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw....",
@@ -3004,66 +3051,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_1131421256951088463",
-    "title": "Chaos, confusion and a game that nearly didn't happen",
-    "subtitle": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier L...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-05",
-    "addedAt": "2026-12-06T05:28:55Z",
+    "id": "auto_sports_4422850349373478",
+    "title": "Man Utd drawn away to Chelsea in FA Cup third round",
+    "subtitle": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-08T01:07:54Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 101,
+    "wordCount": 97,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "A protest blocked Manchester United's players and staff leaving the training ground on Saturday",
+        "en": "Manchester United have been drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
         "ko": "",
         "sentences": [
           {
-            "en": "A protest blocked Manchester United's players and staff leaving the training ground on Saturday",
+            "en": "Manchester United have been drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "When Manchester United's players arrived at Carrington on Saturday to begin preparing for their Premier League home match with Coventry, around 50 supporters were holding a vocal protest at Old Trafford.",
+        "en": "The tie will see United boss Mauricio Pochettino return to Stamford Bridge for the first time since leaving Chelsea in May 2024.",
         "ko": "",
         "sentences": [
           {
-            "en": "When Manchester United's players arrived at Carrington on Saturday to begin preparing for their Premier League home match with Coventry, around 50 supporters were holding a vocal protest at Old Trafford.",
+            "en": "The tie will see United boss Mauricio Pochettino return to Stamford Bridge for the first time since leaving Chelsea in May 2024.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Those fans were voicing their opposition to the club's plans to build a £2bn stadium on land 400 yards away from their current home.",
+        "en": "Holders Manchester City have been handed a tricky away trip to League Two outfit Exeter City, while record 14-time winners Arsenal head to third-tier Bradford City.",
         "ko": "",
         "sentences": [
           {
-            "en": "Those fans were voicing their opposition to the club's plans to build a £2bn stadium on land 400 yards away from their current home.",
+            "en": "Holders Manchester City have been handed a tricky away trip to League Two outfit Exeter City, while record 14-time winners Arsenal head to third-tier Bradford City.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But if United officials were relieved at the relative lack of numbers at that event, they soon became aware of a far bigger problem seven miles away at their Carrington training ground.",
+        "en": "Nottingham Forest host Liverpool and Championship side Blackburn Rovers will face Newcastle United at Ewood Park, with Tottenham drawn away to League One side Mansfield Town.",
         "ko": "",
         "sentences": [
           {
-            "en": "But if United officials were relieved at the relative lack of numbers at that event, they soon became aware of a far bigger problem seven miles away at their Carrington training ground.",
+            "en": "Nottingham Forest host Liverpool and Championship side Blackburn Rovers will face Newcastle United at Ewood Park, with Tottenham drawn away to League One side Mansfield Town.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Chaos, confusion and a game that nearly didn't happen",
+      "글로벌 최신 소식: Man Utd drawn away to Chelsea in FA Cup third round",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3071,7 +3117,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Chaos, confusion and a game that nearly didn't happen",
+          "Man Utd drawn away to Chelsea in FA Cup third round",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3079,8 +3125,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_77866154484443590",
@@ -3161,77 +3207,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_612669698479040668",
-    "title": "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
-    "subtitle": "Manchester United co-chair Avi Glazer speaks about the protests that caused Saturday's Premier League clash with Coventry to be de...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-06",
-    "addedAt": "2026-12-06T19:46:48Z",
-    "category": "sports",
+    "id": "auto_culture_1099511392534379680",
+    "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
+    "subtitle": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-07",
+    "addedAt": "2026-12-08T01:07:55Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 110,
+    "wordCount": 83,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Manchester United fans initially stopped the team coach leaving for Old Trafford before the game against Coventry",
+        "en": "Snubs and surprises from this year's Golden Globe nominations",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United fans initially stopped the team coach leaving for Old Trafford before the game against Coventry",
+            "en": "Snubs and surprises from this year's Golden Globe nominations",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manchester United co-chair Avram Glazer said he didn't blame fans for being frustrated - hours after protests delayed the kick-off of their Premier League game against Coventry.",
+        "en": "Christopher Nolan's film epic The Odyssey leads the race for the Golden Globes with nine nominations, as Hollywood's awards season gets fully under way.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United co-chair Avram Glazer said he didn't blame fans for being frustrated - hours after protests delayed the kick-off of their Premier League game against Coventry.",
+            "en": "Christopher Nolan's film epic The Odyssey leads the race for the Golden Globes with nine nominations, as Hollywood's awards season gets fully under way.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Saturday's match started 95 minutes later than scheduled after scores of fans blocked United's team bus from leaving their Carrington training complex.",
+        "en": "The Odyssey's nominations include best drama film, best director, best lead actor for Matt Damon and best supporting actress nods for Anne Hathaway and British star Samantha Morton.",
         "ko": "",
         "sentences": [
           {
-            "en": "Saturday's match started 95 minutes later than scheduled after scores of fans blocked United's team bus from leaving their Carrington training complex.",
+            "en": "The Odyssey's nominations include best drama film, best director, best lead actor for Matt Damon and best supporting actress nods for Anne Hathaway and British star Samantha Morton.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "When quizzed by Sky News about the protests as he was walking his dog in Florida, Glazer said: \"It was disappointing to see it, but I think the fans are very passionate. The fans are frustrated. I don't blame them. So, we go on.\"",
+        "en": "Olivia Wilde's comedy-drama The Invite and Spanish gay war epic La Bola Negra are hot on its heels with seven nominations apiece.",
         "ko": "",
         "sentences": [
           {
-            "en": "When quizzed by Sky News about the protests as he was walking his dog in Florida, Glazer said: \"It was disappointing to see it, but I think the fans are very passionate.",
-            "ko": ""
-          },
-          {
-            "en": "The fans are frustrated.",
-            "ko": ""
-          },
-          {
-            "en": "I don't blame them.",
-            "ko": ""
-          },
-          {
-            "en": "So, we go on.",
+            "en": "Olivia Wilde's comedy-drama The Invite and Spanish gay war epic La Bola Negra are hot on its heels with seven nominations apiece.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+      "글로벌 최신 소식: The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3239,16 +3274,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Glazer 'doesn't blame' fans for frustration, but what next for Man Utd?",
+          "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_1035790507663468381",
@@ -3943,91 +3976,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_374781650293725712",
-    "title": "The Beach Boys co-founder Mike Love dies aged 85",
-    "subtitle": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-29",
-    "addedAt": "2026-11-29T19:51:11Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 91,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Watch: Mike Love reflects on how music shaped his early years in 2024 interview",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Watch: Mike Love reflects on how music shaped his early years in 2024 interview",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Beach Boys co-founder and singer Mike Love has died at the age of 85, his publicist has confirmed.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Beach Boys co-founder and singer Mike Love has died at the age of 85, his publicist has confirmed.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "He died on Saturday evening surrounded by family, according to a statement. No cause of death was given, but Love was known to have been facing health issues in recent months.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "He died on Saturday evening surrounded by family, according to a statement.",
-            "ko": ""
-          },
-          {
-            "en": "No cause of death was given, but Love was known to have been facing health issues in recent months.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Love formed the band in 1961 in California alongside his cousins, which included Brian Wilson, and a friend. He remained the only constant member of the band.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Love formed the band in 1961 in California alongside his cousins, which included Brian Wilson, and a friend.",
-            "ko": ""
-          },
-          {
-            "en": "He remained the only constant member of the band.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: The Beach Boys co-founder Mike Love dies aged 85",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "The Beach Boys co-founder Mike Love dies aged 85",
           "Historical retrospective",
           "Unrelated general weather"
         ],
