@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_51360873998454149",
+    "title": "World on borrowed time with AI safety, Microsoft warns",
+    "subtitle": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-08",
+    "addedAt": "2026-12-08T22:58:25Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 104,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Watch: 'Are we going to wait for something catastrophic to happen?' - Microsoft boss on AI",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: 'Are we going to wait for something catastrophic to happen?",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "This year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "This year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The leading AI firms have indicated they favour tighter regulation but US President Donald Trump has dismissed the idea.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The leading AI firms have indicated they favour tighter regulation but US President Donald Trump has dismissed the idea.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: World on borrowed time with AI safety, Microsoft warns",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "World on borrowed time with AI safety, Microsoft warns",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_715763100936338516",
     "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
     "subtitle": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair....",
@@ -705,87 +782,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_1140687627364662948",
-    "title": "Pensions and benefits services still down after 'cyber incident'",
-    "subtitle": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the governmen...",
-    "speaker": "BBC Technology",
-    "date": "2026-11-28",
-    "addedAt": "2026-11-28T19:27:55Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 104,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "Is DWP outage linked to cyber hack? Tech experts tell the BBC what they think",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Is DWP outage linked to cyber hack?",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Online benefits and pensions services were still down on Saturday morning following a \"cyber incident\" which forced the government to take them offline.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Online benefits and pensions services were still down on Saturday morning following a \"cyber incident\" which forced the government to take them offline.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Department for Work and Pensions (DWP) has not specified what triggered it to shut down access late on Thursday but has not ruled out that it was hit by hackers.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Department for Work and Pensions (DWP) has not specified what triggered it to shut down access late on Thursday but has not ruled out that it was hit by hackers.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The government has assured benefits recipients and pensioners that usual payments will continue to be made after some claimants reported delays. It is understood the department believes delays were not linked to the cyber incident.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The government has assured benefits recipients and pensioners that usual payments will continue to be made after some claimants reported delays.",
-            "ko": ""
-          },
-          {
-            "en": "It is understood the department believes delays were not linked to the cyber incident.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Pensions and benefits services still down after 'cyber incident'",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Pensions and benefits services still down after 'cyber incident'",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1577,6 +1573,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_economy_591584317180635302",
+    "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+    "subtitle": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia....",
+    "speaker": "BBC Business",
+    "date": "2026-12-08",
+    "addedAt": "2026-12-08T22:58:25Z",
+    "category": "economy",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 105,
+    "keywords": [
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Two men have been indicted by the US DOJ for illegally diverting Nvidia computer chips to China.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Two men have been indicted by the US DOJ for illegally diverting Nvidia computer chips to China.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Nvidia computer chips were illegally sent on to China by an executive working for the Singaporean firm Megaspeed, according to a new legal filing.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia computer chips were illegally sent on to China by an executive working for the Singaporean firm Megaspeed, according to a new legal filing.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Megaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Megaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_economy_715763100936338516",
     "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
     "subtitle": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair....",
@@ -2302,83 +2375,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_1151038045499849553",
-    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-    "subtitle": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre...",
-    "speaker": "BBC Business",
-    "date": "2026-11-29",
-    "addedAt": "2026-11-29T19:51:09Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 116,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The head of the International Energy Agency has warned \"even higher\" energy prices could be on the way if there is a \"harsh winter\" in Europe.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Speaking to the BBC's Sunday with Laura Kuenssberg, Fatih Birol said it was \"impossible\" to imagine the energy system returning to how it was before the Iran war.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Energy bills are set to soar by 26% for millions of UK households in January 2027 after a surge in gas prices since the war began in February this year pushed up the cap for domestic customers.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "However, Birol warned wholesale prices could go even higher if the conflict, which he called \"the largest energy security threat in history\", is not resolved.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_933033431718744636",
     "title": "Kyrgios denies Cash claims of misogynistic abuse",
     "subtitle": "Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" at a chari...",
@@ -2885,6 +2881,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_392712311265309639",
+    "title": "Manchester City say their defence is irrefutable - this is their argument",
+    "subtitle": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them ...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-08",
+    "addedAt": "2026-12-08T22:58:26Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 99,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Manchester City were found guilty on 20 July of all but one of the 115 charges they faced relating to financial breaches and their co-operation with the Premier League's investigation.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester City were found guilty on 20 July of all but one of the 115 charges they faced relating to financial breaches and their co-operation with the Premier League's investigation.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The news broke that City had been found guilty on 25 September, and four days later an initial report was released.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The news broke that City had been found guilty on 25 September, and four days later an initial report was released.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Then, on Sunday, a 958-page document from the panel was released which outlined the reasons in detail for that decision.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Then, on Sunday, a 958-page document from the panel was released which outlined the reasons in detail for that decision.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Manchester City say their defence is irrefutable - this is their argument",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Manchester City say their defence is irrefutable - this is their argument",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_321890856071902439",
     "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
     "subtitle": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's fin...",
@@ -2957,89 +3032,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Who are the Man City officials in 'sham' funding 'circle of trust'?",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
-  },
-  {
-    "id": "auto_sports_432407470147657991",
-    "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
-    "subtitle": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw....",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-06",
-    "addedAt": "2026-12-07T05:51:51Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 85,
-    "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Gabriel headed an equaliser for Arsenal as they came from behind to draw with rivals Tottenham Hotspur.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Gabriel headed an equaliser for Arsenal as they came from behind to draw with rivals Tottenham Hotspur.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Mohammed Kudus scored an excellent acrobatic volley to put the home side ahead in the north London derby, before Gabriel headed home Declan Rice's free-kick.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Mohammed Kudus scored an excellent acrobatic volley to put the home side ahead in the north London derby, before Gabriel headed home Declan Rice's free-kick.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Here's how I rated the players – you can see how you scored them below.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Here's how I rated the players – you can see how you scored them below.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Antonin Kinsky: Spends a lot of time on the ball in Roberto de Zerbi's system. Great block to deny Viktor Gyokeres, but no chance with Gabriel's equaliser. 7",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Antonin Kinsky: Spends a lot of time on the ball in Roberto de Zerbi's system.",
-            "ko": ""
-          },
-          {
-            "en": "Great block to deny Viktor Gyokeres, but no chance with Gabriel's equaliser.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3205,6 +3197,83 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "other",
     "sportPriority": 4
+  },
+  {
+    "id": "auto_culture_141390069160322680",
+    "title": "Lauren Laverne to step down as Desert Island Discs host",
+    "subtitle": "After eight years as presenter, she is due to host her last edition on 20 December....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-08",
+    "addedAt": "2026-12-08T22:58:27Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 81,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Lauren Laverne has decided to step down as presenter of Desert Island Discs, the BBC has announced.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Lauren Laverne has decided to step down as presenter of Desert Island Discs, the BBC has announced.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "She presented the show, one of Radio 4's most popular programmes, for eight years.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "She presented the show, one of Radio 4's most popular programmes, for eight years.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Her final episode will be on 20 December with actress Sigourney Weaver.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Her final episode will be on 20 December with actress Sigourney Weaver.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"After... hundreds of trips to the island with some unforgettable castaways, I have decided it's time to say goodbye to Desert Island Discs and to move on to a new chapter,\" Laverne said in a post on Instagram.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "hundreds of trips to the island with some unforgettable castaways, I have decided it's time to say goodbye to Desert Island Discs and to move on to a new chapter,\" Laverne said in a post on Instagram.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Lauren Laverne to step down as Desert Island Discs host",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Lauren Laverne to step down as Desert Island Discs host",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_1099511392534379680",
@@ -3895,87 +3964,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_1017581520363315018",
-    "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
-    "subtitle": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-29",
-    "addedAt": "2026-11-30T05:49:33Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 123,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Huw Edwards used to be one of the BBC's most recognisable faces, whose measured delivery of the news so often perfectly matched the mood of the nation.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Huw Edwards used to be one of the BBC's most recognisable faces, whose measured delivery of the news so often perfectly matched the mood of the nation.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Now, in a Channel 4 documentary to be aired on Tuesday, the disgraced presenter comes across as angry, self-absorbed, vain - and even, at times, delusional.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Now, in a Channel 4 documentary to be aired on Tuesday, the disgraced presenter comes across as angry, self-absorbed, vain - and even, at times, delusional.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Since it was announced, Huw Edwards - Guilty has been at the centre of controversy, with sexual abuse survivors, charities and politicians criticising Channel 4's decision to give a platform to a convicted sex offender.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Since it was announced, Huw Edwards - Guilty has been at the centre of controversy, with sexual abuse survivors, charities and politicians criticising Channel 4's decision to give a platform to a convicted sex offender.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "He says he's done the documentary \"because I feel I owe it to people to explain why things went as catastrophically wrong as they did. I feel I owe people an apology, a profound apology\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "He says he's done the documentary \"because I feel I owe it to people to explain why things went as catastrophically wrong as they did.",
-            "ko": ""
-          },
-          {
-            "en": "I feel I owe people an apology, a profound apology\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
           "Historical retrospective",
           "Unrelated general weather"
         ],
