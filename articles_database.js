@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_556663248216811761",
+    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+    "subtitle": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-09T09:12:04Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 86,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Warning: This article contains details some readers may find distressing",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Warning: This article contains details some readers may find distressing",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The president of the Royal College of GPs said chatbots can give \"seemingly convincing\" diagnoses that are inaccurate or harmful.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The president of the Royal College of GPs said chatbots can give \"seemingly convincing\" diagnoses that are inaccurate or harmful.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "AI warning from doctors as families blame ChatGPT for sons' deaths",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_51360873998454149",
     "title": "World on borrowed time with AI safety, Microsoft warns",
     "subtitle": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting....",
@@ -714,66 +791,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_496623893800124950",
-    "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-    "subtitle": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down...",
-    "speaker": "BBC Technology",
-    "date": "2026-12-01",
-    "addedAt": "2026-12-01T00:52:05Z",
-    "category": "tech",
+    "id": "auto_science_1040284255135887389",
+    "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+    "subtitle": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat....",
+    "speaker": "BBC Science",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-09T09:12:04Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 94,
+    "wordCount": 104,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+        "en": "A report calls for a rapid review of Scotland's wildfire emergency response capabilities before the start of the next wildfire season",
         "ko": "",
         "sentences": [
           {
-            "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+            "en": "A report calls for a rapid review of Scotland's wildfire emergency response capabilities before the start of the next wildfire season",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
+        "en": "Actions to tackle the impact of climate change in Scotland are being outpaced by the growing risk, independent advisors have warned.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
+            "en": "Actions to tackle the impact of climate change in Scotland are being outpaced by the growing risk, independent advisors have warned.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
+        "en": "The Climate Change Committee (CCC) says Scotland is already being hit by worsening extreme weather but is \"not prepared for conditions now, let alone in the future.\"",
         "ko": "",
         "sentences": [
           {
-            "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
+            "en": "The Climate Change Committee (CCC) says Scotland is already being hit by worsening extreme weather but is \"not prepared for conditions now, let alone in the future.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
+        "en": "Heatwaves, drought, wildfires and flooding are all expected to have a more significant impact in the years ahead but a report says progress adapting to the changes \"remains stalled\" or is \"not changing fast enough.\"",
         "ko": "",
         "sentences": [
           {
-            "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
+            "en": "Heatwaves, drought, wildfires and flooding are all expected to have a more significant impact in the years ahead but a report says progress adapting to the changes \"remains stalled\" or is \"not changing fast enough.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "글로벌 최신 소식: Scotland's climate risk outpacing preparedness, advisors warn",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -781,7 +858,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+          "Scotland's climate risk outpacing preparedness, advisors warn",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1496,66 +1573,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_182659273796229307",
-    "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
-    "subtitle": "The explosion was paused several times before the blast following public outcry and legal challenges over fears of health and envi...",
-    "speaker": "BBC Science",
-    "date": "2026-11-28",
-    "addedAt": "2026-11-29T05:12:51Z",
-    "category": "science",
+    "id": "auto_economy_1052779885428656874",
+    "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
+    "subtitle": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas....",
+    "speaker": "BBC Business",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-09T09:12:04Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 102,
+    "wordCount": 86,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Smoke appears after explosion heard in Iowa near Army detonation site",
+        "en": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
         "ko": "",
         "sentences": [
           {
-            "en": "Smoke appears after explosion heard in Iowa near Army detonation site",
+            "en": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Days after the US military detonated nearly five tonnes of toxic explosives in Iowa, there were no indications of elevated lead levels in local drinking water, the Environmental Protection Agency (EPA) said.",
+        "en": "It's the £10 Christmas bonus that was introduced in 1972 by the then-Prime Minister Edward Heath.",
         "ko": "",
         "sentences": [
           {
-            "en": "Days after the US military detonated nearly five tonnes of toxic explosives in Iowa, there were no indications of elevated lead levels in local drinking water, the Environmental Protection Agency (EPA) said.",
+            "en": "It's the £10 Christmas bonus that was introduced in 1972 by the then-Prime Minister Edward Heath.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The military's plan to blow up lead azide, a volatile compound reportedly at risk of exploding on its own, was met with public concern across the country about potentially dangerous levels of pollution in the air and water.",
+        "en": "But how do you know if you're eligible and when will you receive it?",
         "ko": "",
         "sentences": [
           {
-            "en": "The military's plan to blow up lead azide, a volatile compound reportedly at risk of exploding on its own, was met with public concern across the country about potentially dangerous levels of pollution in the air and water.",
+            "en": "But how do you know if you're eligible and when will you receive it?",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But the EPA said it found no lead in 38 samples taken from public water supplies after the 25 November detonation.",
+        "en": "In order to qualify for the payment you need to be in receipt of one of around 24 benefits in the first full week of December - this year that's the week commencing Monday 7 December.",
         "ko": "",
         "sentences": [
           {
-            "en": "But the EPA said it found no lead in 38 samples taken from public water supplies after the 25 November detonation.",
+            "en": "In order to qualify for the payment you need to be in receipt of one of around 24 benefits in the first full week of December - this year that's the week commencing Monday 7 December.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+      "글로벌 최신 소식: Millions of people will get a £10 Christmas bonus - who gets it and when?",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1563,7 +1640,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
+          "Millions of people will get a £10 Christmas bonus - who gets it and when?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2298,83 +2375,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_447039782991801433",
-    "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-    "subtitle": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found....",
-    "speaker": "BBC Business",
-    "date": "2026-11-30",
-    "addedAt": "2026-11-30T05:49:31Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 104,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "People from poorer backgrounds earn around £6,000-a-year less than their more privileged peers a decade after graduating even when they have identical degrees, a new study has found.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "People from poorer backgrounds earn around £6,000-a-year less than their more privileged peers a decade after graduating even when they have identical degrees, a new study has found.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Graduates from the least advantaged fifth of backgrounds earn 13% less than those in the most advantaged fifth, which is as large a divide as the UK hourly gender pay gap, research from the Resolution Foundation shows.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Graduates from the least advantaged fifth of backgrounds earn 13% less than those in the most advantaged fifth, which is as large a divide as the UK hourly gender pay gap, research from the Resolution Foundation shows.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The gap starts small but then widens in the decade post-graduation, the researchers from the think tank found.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The gap starts small but then widens in the decade post-graduation, the researchers from the think tank found.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"Social and cultural capital\" as well as \"outright class discrimination\" probably played a role in this \"privilege premium\", it also said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"Social and cultural capital\" as well as \"outright class discrimination\" probably played a role in this \"privilege premium\", it also said.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_933033431718744636",
     "title": "Kyrgios denies Cash claims of misogynistic abuse",
     "subtitle": "Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" at a chari...",
@@ -3043,6 +3043,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_479005073047615397",
+    "title": "No protests, but no win - Man Utd take precautions after fan unrest",
+    "subtitle": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to ...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-08",
+    "addedAt": "2026-12-09T09:12:05Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 100,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Mason Mount celebrates his goal with Manchester United team-mates Luke Shaw (left) and Andrey Santos",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Mason Mount celebrates his goal with Manchester United team-mates Luke Shaw (left) and Andrey Santos",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "In the world of 2026-27 Manchester United, it has been a decent few days in terms of results.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "In the world of 2026-27 Manchester United, it has been a decent few days in terms of results.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "An initially thrilling performance against Coventry that turned into a priceless win, followed by an entertaining 1-1 draw in the Champions League with RB Leipzig that nudges them a little closer to qualification for the next phase.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "An initially thrilling performance against Coventry that turned into a priceless win, followed by an entertaining 1-1 draw in the Champions League with RB Leipzig that nudges them a little closer to qualification for the next phase.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "They will probably need to beat either Bayern Munich at Old Trafford in January or win at Villarreal in their last game to be certain, so United are still vulnerable.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "They will probably need to beat either Bayern Munich at Old Trafford in January or win at Villarreal in their last game to be certain, so United are still vulnerable.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: No protests, but no win - Man Utd take precautions after fan unrest",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "No protests, but no win - Man Utd take precautions after fan unrest",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_4422850349373478",
     "title": "Man Utd drawn away to Chelsea in FA Cup third round",
     "subtitle": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties....",
@@ -3121,65 +3199,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_77866154484443590",
-    "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-    "subtitle": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-06",
-    "addedAt": "2026-12-07T05:51:52Z",
-    "category": "sports",
+    "id": "auto_culture_699396472668232718",
+    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "subtitle": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, h...",
+    "speaker": "BBC Arts",
+    "date": "2026-12-08",
+    "addedAt": "2026-12-09T09:12:05Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 95,
+    "wordCount": 92,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Some of the most powerful figures at Manchester City have been identified as having the \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
+        "en": "Frank Miller, the acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series, has died aged 69.",
         "ko": "",
         "sentences": [
           {
-            "en": "Some of the most powerful figures at Manchester City have been identified as having the \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
+            "en": "Frank Miller, the acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series, has died aged 69.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Witnesses put forward by City were accused of lying to the Premier League's independent commission, which in September found the club guilty of all but one of the charges related to breaches of financial rules.",
+        "en": "Miller, best known for his works including Sin City and 300, died from atherosclerotic cardiovascular disease, a condition affecting the heart and blood vessels, his family said in a statement.",
         "ko": "",
         "sentences": [
           {
-            "en": "Witnesses put forward by City were accused of lying to the Premier League's independent commission, which in September found the club guilty of all but one of the charges related to breaches of financial rules.",
+            "en": "Miller, best known for his works including Sin City and 300, died from atherosclerotic cardiovascular disease, a condition affecting the heart and blood vessels, his family said in a statement.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and non-executive director Simon Pearce are among those named as being aware of the schemes.",
+        "en": "\"My little brother showed me how dreams are accomplished,\" his brother, Steve Miller, wrote.",
         "ko": "",
         "sentences": [
           {
-            "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and non-executive director Simon Pearce are among those named as being aware of the schemes.",
+            "en": "\"My little brother showed me how dreams are accomplished,\" his brother, Steve Miller, wrote.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A heavily redacted, 40-page document was published in September.",
+        "en": "Tributes have poured in across social media, with one fellow comic book writer describing him as \"the most singular, dynamic and influential creator of an era\".",
         "ko": "",
         "sentences": [
           {
-            "en": "A heavily redacted, 40-page document was published in September.",
+            "en": "Tributes have poured in across social media, with one fellow comic book writer describing him as \"the most singular, dynamic and influential creator of an era\".",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: The powerful figures and detail behind Man City deception - over 958 pages",
+      "글로벌 최신 소식: Batman and Daredevil comic book author Frank Miller dies at 69",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3187,16 +3266,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "The powerful figures and detail behind Man City deception - over 958 pages",
+          "Batman and Daredevil comic book author Frank Miller dies at 69",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_141390069160322680",
@@ -3887,83 +3964,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_868200581843670000",
-    "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
-    "subtitle": "There has been speculation in the media that viewers may need a TV licence to watch streaming services like Netflix....",
-    "speaker": "BBC Arts",
-    "date": "2026-11-30",
-    "addedAt": "2026-12-01T00:52:09Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 122,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "The system of funding the BBC in the future must be \"fair to everyone\", the prime minister has said, as the government considers how to overhaul the TV licence fee.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The system of funding the BBC in the future must be \"fair to everyone\", the prime minister has said, as the government considers how to overhaul the TV licence fee.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "There has been speculation in recent days that viewers may be required to have a TV licence if they watch streaming services like Netflix, even if they don't watch BBC programmes.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "There has been speculation in recent days that viewers may be required to have a TV licence if they watch streaming services like Netflix, even if they don't watch BBC programmes.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "But that idea has sparked strong opposition, with more than 600,000 people signing a petition calling it \"a wholly unacceptable proposal\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "But that idea has sparked strong opposition, with more than 600,000 people signing a petition calling it \"a wholly unacceptable proposal\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "PM Andy Burnham said \"we haven't made a decision\" about how to update the licence fee, the BBC's main source of income, but said a new system should \"protect a critical national resource, which I believe the BBC to be\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "PM Andy Burnham said \"we haven't made a decision\" about how to update the licence fee, the BBC's main source of income, but said a new system should \"protect a critical national resource, which I believe the BBC to be\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: BBC funding must be 'fair to everyone', PM says after licence fee speculation",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
           "Historical retrospective",
           "Unrelated general weather"
         ],
