@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_952624928717700851",
+    "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+    "subtitle": "Huang's conduct has led to several investigations into Nvidia's operations....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-10T02:12:55Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 116,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.",
+            "ko": ""
+          },
+          {
+            "en": "5m, and receive no bonuses until 2028.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_556663248216811761",
     "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
     "subtitle": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend....",
@@ -714,66 +795,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_657340815103241937",
-    "title": "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
-    "subtitle": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his short-lived departure from the compa...",
-    "speaker": "BBC Technology",
-    "date": "2026-12-02",
-    "addedAt": "2026-12-02T09:59:20Z",
-    "category": "tech",
+    "id": "auto_science_761795658097540547",
+    "title": "Elephant grave offers rare glimpse into life of early humans",
+    "subtitle": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans....",
+    "speaker": "BBC Science",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-10T02:12:55Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 111,
+    "wordCount": 99,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet members of the US Congress.",
+        "en": "Archaeologists excavate an elephant skeleton in the Afar region of Ethiopia",
         "ko": "",
         "sentences": [
           {
-            "en": "The BBC's Tom Bateman was there when Nvidia's embattled CEO arrived to meet members of the US Congress.",
+            "en": "Archaeologists excavate an elephant skeleton in the Afar region of Ethiopia",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Republicans who questioned Nvidia chief executive Jensen Huang in an all-day hearing have said he was evasive and did not come across as credible at times.",
+        "en": "A trove of elephant bones has revealed the grisly secrets of our early relatives, who used stone tools to butcher and dine on the spoils of a huge elephant, more than 2.5 million years ago.",
         "ko": "",
         "sentences": [
           {
-            "en": "Republicans who questioned Nvidia chief executive Jensen Huang in an all-day hearing have said he was evasive and did not come across as credible at times.",
+            "en": "A trove of elephant bones has revealed the grisly secrets of our early relatives, who used stone tools to butcher and dine on the spoils of a huge elephant, more than 2.",
+            "ko": ""
+          },
+          {
+            "en": "5 million years ago.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"I think there is a wilful blindness, based upon all of the testimonies today,\" Republican Congressman Brian Mast, who heads the House Foreign Affairs Committee, said after the hearing.",
+        "en": "According to archaeologists, the discovery in Ethiopia is the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"I think there is a wilful blindness, based upon all of the testimonies today,\" Republican Congressman Brian Mast, who heads the House Foreign Affairs Committee, said after the hearing.",
+            "en": "According to archaeologists, the discovery in Ethiopia is the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Huang was questioned for nearly 12 hours behind closed doors by US lawmakers and told them that he did not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
+        "en": "Preparing meat from an elephant would have been no easy task, requiring weighty tools and teamwork, with the reward of a protein feast.",
         "ko": "",
         "sentences": [
           {
-            "en": "Huang was questioned for nearly 12 hours behind closed doors by US lawmakers and told them that he did not believe he gave information about his company to a suspected Chinese spy with whom he had an affair.",
+            "en": "Preparing meat from an elephant would have been no easy task, requiring weighty tools and teamwork, with the reward of a protein feast.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+      "글로벌 최신 소식: Elephant grave offers rare glimpse into life of early humans",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -781,7 +866,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal",
+          "Elephant grave offers rare glimpse into life of early humans",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1496,66 +1581,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_661468874820215098",
-    "title": "Flights delayed across US on one of busiest travel days of the year",
-    "subtitle": "More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers le...",
-    "speaker": "BBC Science",
-    "date": "2026-11-30",
-    "addedAt": "2026-11-30T05:49:31Z",
-    "category": "science",
+    "id": "auto_economy_952624928717700851",
+    "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+    "subtitle": "Huang's conduct has led to several investigations into Nvidia's operations....",
+    "speaker": "BBC Business",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-10T02:12:55Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 109,
+    "wordCount": 116,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Flights were delayed across the US on Sunday, expected to be the busiest travel day of the year, as grim weather and crowds of passengers created challenges for those flying back from Thanksgiving trips.",
+        "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
         "ko": "",
         "sentences": [
           {
-            "en": "Flights were delayed across the US on Sunday, expected to be the busiest travel day of the year, as grim weather and crowds of passengers created challenges for those flying back from Thanksgiving trips.",
+            "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Strong winds caused flight delays in San Francisco, California, and Austin, Texas, and planes were ordered to stay on the ground for about an hour at each airport.",
+        "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
         "ko": "",
         "sentences": [
           {
-            "en": "Strong winds caused flight delays in San Francisco, California, and Austin, Texas, and planes were ordered to stay on the ground for about an hour at each airport.",
+            "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "High volumes of air travel caused delays in departures from Newark Liberty International Airport of more than 70 minutes, as well as other delays at airports across Florida.",
+        "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.",
         "ko": "",
         "sentences": [
           {
-            "en": "High volumes of air travel caused delays in departures from Newark Liberty International Airport of more than 70 minutes, as well as other delays at airports across Florida.",
+            "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.",
+            "ko": ""
+          },
+          {
+            "en": "5m, and receive no bonuses until 2028.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Three million people were expected to pass through US airports on Sunday, according to the Transportation Security Administration (TSA).",
+        "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
         "ko": "",
         "sentences": [
           {
-            "en": "Three million people were expected to pass through US airports on Sunday, according to the Transportation Security Administration (TSA).",
+            "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Flights delayed across US on one of busiest travel days of the year",
+      "글로벌 최신 소식: Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1563,7 +1652,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Flights delayed across US on one of busiest travel days of the year",
+          "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2298,66 +2387,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_496623893800124950",
-    "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-    "subtitle": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down...",
-    "speaker": "BBC Business",
-    "date": "2026-12-01",
-    "addedAt": "2026-12-01T00:52:06Z",
-    "category": "economy",
+    "id": "auto_sports_867167282475069100",
+    "title": "Raducanu set for Grand Slam return in Australia",
+    "subtitle": "Former British number one Emma Raducanu is named on the entry list for the Australian Open in January....",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-10T02:12:55Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 94,
+    "wordCount": 84,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+        "en": "Emma Raducanu practiced at Wimbledon in June before having to withdraw on the eve of her home Grand Slam",
         "ko": "",
         "sentences": [
           {
-            "en": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+            "en": "Emma Raducanu practiced at Wimbledon in June before having to withdraw on the eve of her home Grand Slam",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
+        "en": "Former British number one Emma Raducanu has been named on the entry list for the Australian Open in January.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom.",
+            "en": "Former British number one Emma Raducanu has been named on the entry list for the Australian Open in January.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
+        "en": "Ten-time champion Novak Djokovic will make his 22nd appearance in the main draw, a record for the Open era.",
         "ko": "",
         "sentences": [
           {
-            "en": "Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in recent weeks following revelations of extramarital affairs - one with a woman alleged to be a Chinese spy.",
+            "en": "Ten-time champion Novak Djokovic will make his 22nd appearance in the main draw, a record for the Open era.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
+        "en": "And although there is currently no spot for Serena Williams or Australia's Nick Kyrgios, they could be handed wildcards as five more are still to be awarded.",
         "ko": "",
         "sentences": [
           {
-            "en": "It led to him resigning from the company, only to then be reinstated after an intervention from US President Donald Trump.",
+            "en": "And although there is currently no spot for Serena Williams or Australia's Nick Kyrgios, they could be handed wildcards as five more are still to be awarded.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "글로벌 최신 소식: Raducanu set for Grand Slam return in Australia",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2365,14 +2454,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+          "Raducanu set for Grand Slam return in Australia",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_933033431718744636",
@@ -2695,85 +2786,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_77299684291370455",
-    "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
-    "subtitle": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a...",
-    "speaker": "BBC Tennis",
-    "date": "2026-11-29",
-    "addedAt": "2026-11-30T05:49:32Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 101,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Musetto and Vavassori win doubles decider for another Italian Davis Cup triumph",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Musetto and Vavassori win doubles decider for another Italian Davis Cup triumph",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "An inspired Lorenzo Musetti said he \"gave it all for my nation and my friends\" as he helped Italy beat Spain and extend their extraordinary recent Davis Cup dominance with a fourth consecutive title.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "An inspired Lorenzo Musetti said he \"gave it all for my nation and my friends\" as he helped Italy beat Spain and extend their extraordinary recent Davis Cup dominance with a fourth consecutive title.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In front of a vocal home crowd, Musetti led Italy to a 2-1 victory over a Spanish team that included world number three Carlos Alcaraz.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In front of a vocal home crowd, Musetti led Italy to a 2-1 victory over a Spanish team that included world number three Carlos Alcaraz.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 24-year-old was able to put a challenging, injury-disrupted year behind him to win all five matches he contested in Bologna - including in singles and doubles in Sunday's final.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 24-year-old was able to put a challenging, injury-disrupted year behind him to win all five matches he contested in Bologna - including in singles and doubles in Sunday's final.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -2881,6 +2893,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_544319603138021828",
+    "title": "Concern or defiance? Man City fans' verdict on the club they love",
+    "subtitle": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-10T02:12:56Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 97,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "On Sunday, the Premier League released a 958-word report detailing how and why Manchester City were found guilty of 114 charges for financial irregularities.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "On Sunday, the Premier League released a 958-word report detailing how and why Manchester City were found guilty of 114 charges for financial irregularities.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Manchester City deny any wrongdoing and have appealed the verdict, with the outcome of that expected in early 2027.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester City deny any wrongdoing and have appealed the verdict, with the outcome of that expected in early 2027.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The BBC has spoken to some Manchester City fans to get their thoughts on the report, and whether it has changed their view on the charges.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The BBC has spoken to some Manchester City fans to get their thoughts on the report, and whether it has changed their view on the charges.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Concern or defiance? Man City fans' verdict on the club they love",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Concern or defiance? Man City fans' verdict on the club they love",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_392712311265309639",
     "title": "Manchester City say their defence is irrefutable - this is their argument",
     "subtitle": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them ...",
@@ -2949,89 +3040,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Manchester City say their defence is irrefutable - this is their argument",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
-  },
-  {
-    "id": "auto_sports_321890856071902439",
-    "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
-    "subtitle": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's fin...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-08T01:07:53Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 112,
-    "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "English football's regulator is investigating senior Manchester City executives following the release of the damning 958-page report into the club's finances.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "English football's regulator is investigating senior Manchester City executives following the release of the damning 958-page report into the club's finances.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Premier League's independent commission report named nine City executives as being within the \"circle of trust\" who had \"known of the disguised funding scheme, what it was and how it operated\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Premier League's independent commission report named nine City executives as being within the \"circle of trust\" who had \"known of the disguised funding scheme, what it was and how it operated\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and director Simon Pearce are among those named as having \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m. They are among those being looked into by the Independent Football Regulator (IFR).",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Chairman Khaldoon Al Mubarak, chief executive Ferran Soriano and director Simon Pearce are among those named as having \"knowledge and approval\" of 'sham' contracts that inflated the club's finances by £920m.",
-            "ko": ""
-          },
-          {
-            "en": "They are among those being looked into by the Independent Football Regulator (IFR).",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The regulator said it has \"commenced formal suitability assessments\" of people named in the documents.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The regulator said it has \"commenced formal suitability assessments\" of people named in the documents.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Who are the Man City officials in 'sham' funding 'circle of trust'?",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Who are the Man City officials in 'sham' funding 'circle of trust'?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3197,6 +3205,83 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "other",
     "sportPriority": 4
+  },
+  {
+    "id": "auto_culture_673816878565090696",
+    "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+    "subtitle": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-09",
+    "addedAt": "2026-12-10T02:12:56Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 89,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Watch: Matt Brittin defends his handling of TV licence debate",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: Matt Brittin defends his handling of TV licence debate",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Authorities have warned against adding a levy to fund the BBC to council tax bills, claiming the move could lead to a rise in non-payment.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Authorities have warned against adding a levy to fund the BBC to council tax bills, claiming the move could lead to a rise in non-payment.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Local Government Association (LGA), which represents councils across England, said the council tax system should not be used to collect charges that are unrelated to local government services.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Local Government Association (LGA), which represents councils across England, said the council tax system should not be used to collect charges that are unrelated to local government services.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "At PMQs on Wednesday, Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a fixed charge to household bills.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "At PMQs on Wednesday, Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a fixed charge to household bills.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Authorities warn adding BBC levy to council tax could see non-payment rise",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Authorities warn adding BBC levy to council tax could see non-payment rise",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_699396472668232718",
@@ -3887,83 +3972,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "How Sir Michael Caine had the last laugh with his film flops",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_1022961944631972957",
-    "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-    "subtitle": "The star of films including The Italian Job, Get Carter and The Dark Knight has died at the age of 93....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-02",
-    "addedAt": "2026-12-02T09:59:22Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 130,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Tributes have been paid to Sir Michael Caine, one of Britain's greatest film stars, who was known for roles in The Italian Job, Get Carter and The Dark Knight trilogy, following his death at the age of 93.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Tributes have been paid to Sir Michael Caine, one of Britain's greatest film stars, who was known for roles in The Italian Job, Get Carter and The Dark Knight trilogy, following his death at the age of 93.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "He also starred in classics including Zulu, Alfie and Educating Rita, and won two Oscars - for Hannah and Her Sisters in 1987, and The Cider House Rules in 2000.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "He also starred in classics including Zulu, Alfie and Educating Rita, and won two Oscars - for Hannah and Her Sisters in 1987, and The Cider House Rules in 2000.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "A message on behalf of the Royal Family said they were \"remembering a great actor and a great friend of The King's Trust who will be much missed by all who so admired him, near and far\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "A message on behalf of the Royal Family said they were \"remembering a great actor and a great friend of The King's Trust who will be much missed by all who so admired him, near and far\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Referencing Caine's famous catchphrase from 1969 classic The Italian Job, the royal tribute added: \"Sir Michael, you only went and blew the doors off life.\"",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Referencing Caine's famous catchphrase from 1969 classic The Italian Job, the royal tribute added: \"Sir Michael, you only went and blew the doors off life.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
           "Historical retrospective",
           "Unrelated general weather"
         ],
