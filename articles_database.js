@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_761245246898264210",
+    "title": "Why packaging is becoming collectable",
+    "subtitle": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-11T05:09:15Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 93,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "For some biscuits the packaging is as important as the contents",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "For some biscuits the packaging is as important as the contents",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Steve Goodman and his team at novelty biscuit tin company Silvercrane won't be getting much of a break around Christmas.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Steve Goodman and his team at novelty biscuit tin company Silvercrane won't be getting much of a break around Christmas.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Not only is it their busiest time of year, but they also need to get back to work on the new tin designs for Christmas 2027.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Not only is it their busiest time of year, but they also need to get back to work on the new tin designs for Christmas 2027.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"I lose my mind in terms of where we are sometimes. We typically start looking at Christmas the following year from February onwards - so in February 2026, we'd have started on Christmas 2027,\" says Goodman.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"I lose my mind in terms of where we are sometimes.",
+            "ko": ""
+          },
+          {
+            "en": "We typically start looking at Christmas the following year from February onwards - so in February 2026, we'd have started on Christmas 2027,\" says Goodman.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Why packaging is becoming collectable",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Why packaging is becoming collectable",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_952624928717700851",
     "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
     "subtitle": "Huang's conduct has led to several investigations into Nvidia's operations....",
@@ -718,66 +799,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_699069201036903340",
-    "title": "Cyber security and quantum warning - how worried should we be?",
-    "subtitle": "The US government warns firms should upgrade their cyber-security in response to advances in technology....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-03",
-    "addedAt": "2026-12-03T14:21:21Z",
-    "category": "tech",
+    "id": "auto_science_99682936503802557",
+    "title": "Second terminal to reopen at Holyhead Port in the new year",
+    "subtitle": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage....",
+    "speaker": "BBC Science",
+    "date": "2026-12-10",
+    "addedAt": "2026-12-11T05:09:15Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 100,
+    "wordCount": 92,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption.",
+        "en": "There has been more than two years of disruption at Holyhead Port on Anglesey",
         "ko": "",
         "sentences": [
           {
-            "en": "More cyber security warnings have come from governments and big tech companies - this time about the complex topic of encryption.",
+            "en": "There has been more than two years of disruption at Holyhead Port on Anglesey",
             "ko": ""
           }
         ]
       },
       {
-        "en": "For a long time, experts in the field have been warning of the day when quantum computers - very powerful, advanced computers - will break traditional ways of keeping important information safe.",
+        "en": "The UK's second busiest passenger ferry port will return to two-berth operations in the new year after more than two years of disruption following storm damage and a \"berthing incident\".",
         "ko": "",
         "sentences": [
           {
-            "en": "For a long time, experts in the field have been warning of the day when quantum computers - very powerful, advanced computers - will break traditional ways of keeping important information safe.",
+            "en": "The UK's second busiest passenger ferry port will return to two-berth operations in the new year after more than two years of disruption following storm damage and a \"berthing incident\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The latest call is a reminder that that day is coming - and there are concerns that the speed of AI development might make it sooner than expected.",
+        "en": "Stena Line, owner and operator of Holyhead Port on Anglesey, said its second berth would resume from 4 January 2027, describing it as an \"important milestone\" in ongoing maintenance work.",
         "ko": "",
         "sentences": [
           {
-            "en": "The latest call is a reminder that that day is coming - and there are concerns that the speed of AI development might make it sooner than expected.",
+            "en": "Stena Line, owner and operator of Holyhead Port on Anglesey, said its second berth would resume from 4 January 2027, describing it as an \"important milestone\" in ongoing maintenance work.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Organisations are being urged to take this seriously, and act now to keep systems safe before it's too late.",
+        "en": "The company said the move was agreed with Irish Ferries, the other firm which sails from the port.",
         "ko": "",
         "sentences": [
           {
-            "en": "Organisations are being urged to take this seriously, and act now to keep systems safe before it's too late.",
+            "en": "The company said the move was agreed with Irish Ferries, the other firm which sails from the port.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Cyber security and quantum warning - how worried should we be?",
+      "글로벌 최신 소식: Second terminal to reopen at Holyhead Port in the new year",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -785,7 +866,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Cyber security and quantum warning - how worried should we be?",
+          "Second terminal to reopen at Holyhead Port in the new year",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1496,74 +1577,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_581259507165122611",
-    "title": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
-    "subtitle": "No one was injured in the crash, and the lorry driver was cited for careless driving after state troopers said speed was a factor....",
-    "speaker": "BBC Science",
-    "date": "2026-11-30",
-    "addedAt": "2026-12-01T00:52:06Z",
-    "category": "science",
+    "id": "auto_economy_1048971364142928846",
+    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "subtitle": "The competition regulator said garages charged more in areas where there were fewer retailers competing....",
+    "speaker": "BBC Business",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-11T05:09:15Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 109,
+    "wordCount": 97,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Video from the US state of Colorado shows a jack-knifed lorry hurtling forward and colliding with an SUV. The 47-year-old lorry driver was cited for careless driving after state troopers said speed played a factor in the crash.",
+        "en": "Drivers are being charged 10 to 12 pence more per litre of petrol in parts of the country where there were fewer retailers to choose from, the competition regulator has warned.",
         "ko": "",
         "sentences": [
           {
-            "en": "Video from the US state of Colorado shows a jack-knifed lorry hurtling forward and colliding with an SUV.",
-            "ko": ""
-          },
-          {
-            "en": "The 47-year-old lorry driver was cited for careless driving after state troopers said speed played a factor in the crash.",
+            "en": "Drivers are being charged 10 to 12 pence more per litre of petrol in parts of the country where there were fewer retailers to choose from, the competition regulator has warned.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The crash remains under investigation, but the truck did have chains on in accordance with state law. There were no reported injuries during this incident.",
+        "en": "The Competition and Markets Authority (CMA) found retailers were setting higher prices in some \"blackspots\" where there were fewer options for drivers, describing it as a \"postcode lottery\" for drivers.",
         "ko": "",
         "sentences": [
           {
-            "en": "The crash remains under investigation, but the truck did have chains on in accordance with state law.",
-            "ko": ""
-          },
-          {
-            "en": "There were no reported injuries during this incident.",
+            "en": "The Competition and Markets Authority (CMA) found retailers were setting higher prices in some \"blackspots\" where there were fewer options for drivers, describing it as a \"postcode lottery\" for drivers.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Frozen temperatures and new snowfall caused conditions along I-70 to become icy and slippery through most of the weekend, according to the BBC's reporting partner, CBS News.",
+        "en": "The regulator advised that some drivers could save up to £200 per year by using fuel price comparison tools.",
         "ko": "",
         "sentences": [
           {
-            "en": "Frozen temperatures and new snowfall caused conditions along I-70 to become icy and slippery through most of the weekend, according to the BBC's reporting partner, CBS News.",
+            "en": "The regulator advised that some drivers could save up to £200 per year by using fuel price comparison tools.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado. Video, 00:00:37Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+        "en": "Motoring organisation, the AA, said the report was a \"devastating indictment\" of the way the industry operated.",
         "ko": "",
         "sentences": [
           {
-            "en": "Watch: Moment jack-knifed lorry crashes into SUV in Colorado.",
+            "en": "Motoring organisation, the AA, said the report was a \"devastating indictment\" of the way the industry operated.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+      "글로벌 최신 소식: Drivers charged up to 12p more per litre for petrol in 'blackspots'",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1571,7 +1644,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Watch: Moment jack-knifed lorry crashes into SUV in Colorado",
+          "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2306,87 +2379,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_157997460305590592",
-    "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-    "subtitle": "The US philanthropist nicknamed the \"Sage of Omaha\" urged fellow billionaires to donate large parts of their wealth....",
-    "speaker": "BBC Business",
-    "date": "2026-12-02",
-    "addedAt": "2026-12-02T09:59:21Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 86,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Warren Buffett: Key milestones in the life of the billionaire investor",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Warren Buffett: Key milestones in the life of the billionaire investor",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The US billionaire business magnate and philanthropist Warren Buffett, who has died at the age of 96, was often described as the world's greatest money-maker.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "He was certainly one of the most successful investors of all time and one of the planet's richest people.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "He was certainly one of the most successful investors of all time and one of the planet's richest people.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Born in 1930, he started his investment career at an early age, buying his first shares aged just 11 and filing his first tax return aged 13. He never looked back.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Born in 1930, he started his investment career at an early age, buying his first shares aged just 11 and filing his first tax return aged 13.",
-            "ko": ""
-          },
-          {
-            "en": "He never looked back.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_867167282475069100",
     "title": "Raducanu set for Grand Slam return in Australia",
     "subtitle": "Former British number one Emma Raducanu is named on the entry list for the Australian Open in January....",
@@ -2893,6 +2885,97 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_556681418632310117",
+    "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
+    "subtitle": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictio...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-10",
+    "addedAt": "2026-12-11T05:09:16Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 108,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "The Premier League's bottom two meet on Sunday when Crystal Palace host Manchester United. Who will come out on top?",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Premier League's bottom two meet on Sunday when Crystal Palace host Manchester United.",
+            "ko": ""
+          },
+          {
+            "en": "Who will come out on top?",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"How do Palace pick themselves up from last week after letting their 3-0 lead against Aston Villa slip away to draw 3-3?\" asked BBC Sport football expert Chris Sutton.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"How do Palace pick themselves up from last week after letting their 3-0 lead against Aston Villa slip away to draw 3-3?",
+            "ko": ""
+          },
+          {
+            "en": "\" asked BBC Sport football expert Chris Sutton.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"In their previous game, they were beating Chelsea going into stoppage time too, and still lost. I honestly don't know how they do it, but then who knows what we will get from United this week either.\"",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"In their previous game, they were beating Chelsea going into stoppage time too, and still lost.",
+            "ko": ""
+          },
+          {
+            "en": "I honestly don't know how they do it, but then who knows what we will get from United this week either.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Sutton is making predictions for all 380 Premier League games this season, against AI, BBC Sport readers and a variety of guests.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Sutton is making predictions for all 380 Premier League games this season, against AI, BBC Sport readers and a variety of guests.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Sutton's predictions v The Twang frontman Phil Etheridge",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Sutton's predictions v The Twang frontman Phil Etheridge",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_544319603138021828",
     "title": "Concern or defiance? Man City fans' verdict on the club they love",
     "subtitle": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities...",
@@ -2961,85 +3044,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Concern or defiance? Man City fans' verdict on the club they love",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
-  },
-  {
-    "id": "auto_sports_392712311265309639",
-    "title": "Manchester City say their defence is irrefutable - this is their argument",
-    "subtitle": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them ...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-08",
-    "addedAt": "2026-12-08T22:58:26Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 99,
-    "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Manchester City were found guilty on 20 July of all but one of the 115 charges they faced relating to financial breaches and their co-operation with the Premier League's investigation.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Manchester City were found guilty on 20 July of all but one of the 115 charges they faced relating to financial breaches and their co-operation with the Premier League's investigation.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The news broke that City had been found guilty on 25 September, and four days later an initial report was released.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The news broke that City had been found guilty on 25 September, and four days later an initial report was released.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Then, on Sunday, a 958-page document from the panel was released which outlined the reasons in detail for that decision.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Then, on Sunday, a 958-page document from the panel was released which outlined the reasons in detail for that decision.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Manchester City say their defence is irrefutable - this is their argument",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Manchester City say their defence is irrefutable - this is their argument",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3205,6 +3209,83 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "other",
     "sportPriority": 4
+  },
+  {
+    "id": "auto_culture_954464165883662148",
+    "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+    "subtitle": "The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-11T05:09:17Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 102,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Justice are one of the biggest dance acts in the world. This is their first venture into the world of video game soundtracks (L-R: Gaspard Augé and Xavier de Rosnay)",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Justice are one of the biggest dance acts in the world.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It's a chilly, overcast November afternoon in Paris, and Xavier de Rosnay and Gaspard Augé of Justice arrive at the synth-strewn Motorbass Studio determinedly wearing sunglasses.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It's a chilly, overcast November afternoon in Paris, and Xavier de Rosnay and Gaspard Augé of Justice arrive at the synth-strewn Motorbass Studio determinedly wearing sunglasses.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "You'd expect nothing less from the stylishly nonchalant duo - one of the biggest dance acts in the world.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "You'd expect nothing less from the stylishly nonchalant duo - one of the biggest dance acts in the world.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But today they have good reason to shield their eyes, having just flown in from a festival in Miami marking the launch of Grand Theft Auto Vl.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But today they have good reason to shield their eyes, having just flown in from a festival in Miami marking the launch of Grand Theft Auto Vl.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_673816878565090696",
@@ -3895,83 +3976,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_1049129059316375027",
-    "title": "How Sir Michael Caine had the last laugh with his film flops",
-    "subtitle": "\"You get paid the same for a bad film as you do for a good one,\" said the actor, who joked about his film flops....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-02",
-    "addedAt": "2026-12-03T14:21:24Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 94,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Watch: From The Swarm to Bullseye! - Michael Caine's film flops",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Watch: From The Swarm to Bullseye!",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Sir Michael Caine, who has died aged 93, had a garlanded Hollywood career, but even when he was soaring among the stars, he famously had his share of film flops.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Sir Michael Caine, who has died aged 93, had a garlanded Hollywood career, but even when he was soaring among the stars, he famously had his share of film flops.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Typically candid about his movie choices, he said: \"You get paid the same for a bad film as you do for a good one.\"",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Typically candid about his movie choices, he said: \"You get paid the same for a bad film as you do for a good one.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Sir Michael appeared in more than 100 films and shares the record, with Jack Nicholson, of being nominated for an Oscar every decade from the 1960s to the 2000s.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Sir Michael appeared in more than 100 films and shares the record, with Jack Nicholson, of being nominated for an Oscar every decade from the 1960s to the 2000s.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: How Sir Michael Caine had the last laugh with his film flops",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "How Sir Michael Caine had the last laugh with his film flops",
           "Historical retrospective",
           "Unrelated general weather"
         ],
