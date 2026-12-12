@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_218591113594919060",
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "subtitle": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-12",
+    "addedAt": "2026-12-12T04:58:56Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 107,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Ryanair reports data breach, affecting half a million passengers",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Ryanair reports data breach, affecting half a million passengers",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_761245246898264210",
     "title": "Why packaging is becoming collectable",
     "subtitle": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online....",
@@ -722,66 +799,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_815704818272163275",
-    "title": "Bitcoin hits two-year low over AI encryption fears",
-    "subtitle": "Some of the world's biggest tech firms have urged organisations to update their encryption systems....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-04T12:37:24Z",
-    "category": "tech",
+    "id": "auto_science_652264337716836331",
+    "title": "Rare bats get £260k home renovation to protect species",
+    "subtitle": "A stone building and an old cottage are being renovated to make them better homes for rare bats....",
+    "speaker": "BBC Science",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-12T04:58:56Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 107,
+    "wordCount": 94,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+        "en": "The rare type of bat is known to forage widely in north Wales",
         "ko": "",
         "sentences": [
           {
-            "en": "Bitcoin has hit a two-year low due to concerns about the potential impact of artificial intelligence (AI) on online security systems.",
+            "en": "The rare type of bat is known to forage widely in north Wales",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The world's biggest cryptocurrency has fallen by more than 14% since Thursday morning after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\".",
+        "en": "A £257,000 scheme to protect rare bats will see them housed in specially-renovated buildings in north Wales.",
         "ko": "",
         "sentences": [
           {
-            "en": "The world's biggest cryptocurrency has fallen by more than 14% since Thursday morning after some of the world's biggest tech firms urged organisations to update their encryption systems \"as soon as possible\".",
+            "en": "A £257,000 scheme to protect rare bats will see them housed in specially-renovated buildings in north Wales.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "OpenAI, Anthropic, Microsoft and Google were among eight major firms calling for stronger standards of encryption - the technology used to keep data like bank transfers and WhatsApp messages safe and private.",
+        "en": "Rhinolophus hipposideros, also known as the lesser horseshoe bat, are found in Eryri national park, also known as Snowdonia.",
         "ko": "",
         "sentences": [
           {
-            "en": "OpenAI, Anthropic, Microsoft and Google were among eight major firms calling for stronger standards of encryption - the technology used to keep data like bank transfers and WhatsApp messages safe and private.",
+            "en": "Rhinolophus hipposideros, also known as the lesser horseshoe bat, are found in Eryri national park, also known as Snowdonia.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "On Thursday, the Trump administration said it had agreed a timeline with six leading tech firms for voluntary standards to govern AI.",
+        "en": "A project aimed at enhancing key habitats for nocturnal wildlife within the national park will see a new roof being put on a traditional stone building, improvement works to a listed cottage, and a temporary wooden hut built, to create better homes for the bats.",
         "ko": "",
         "sentences": [
           {
-            "en": "On Thursday, the Trump administration said it had agreed a timeline with six leading tech firms for voluntary standards to govern AI.",
+            "en": "A project aimed at enhancing key habitats for nocturnal wildlife within the national park will see a new roof being put on a traditional stone building, improvement works to a listed cottage, and a temporary wooden hut built, to create better homes for the bats.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Bitcoin hits two-year low over AI encryption fears",
+      "글로벌 최신 소식: Rare bats get £260k home renovation to protect species",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -789,7 +866,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Bitcoin hits two-year low over AI encryption fears",
+          "Rare bats get £260k home renovation to protect species",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1496,70 +1573,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_1022231149941784425",
-    "title": "'Gnarly' storm causes flash flooding and rescues across southern California",
-    "subtitle": "At least one person - a 72-year-old man who was swept from his home in a flash flood - is presumed dead....",
-    "speaker": "BBC Science",
-    "date": "2026-12-02",
-    "addedAt": "2026-12-02T09:59:20Z",
-    "category": "science",
+    "id": "auto_economy_218591113594919060",
+    "title": "Ryanair reports data breach, affecting half a million passengers",
+    "subtitle": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information....",
+    "speaker": "BBC Business",
+    "date": "2026-12-12",
+    "addedAt": "2026-12-12T04:58:56Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 91,
+    "wordCount": 107,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Watch: Storm brings torrential rain and flash flooding to southern California",
+        "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
         "ko": "",
         "sentences": [
           {
-            "en": "Watch: Storm brings torrential rain and flash flooding to southern California",
+            "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California.",
+        "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
         "ko": "",
         "sentences": [
           {
-            "en": "At least one person is presumed dead as a powerful, slow-moving winter storm pummelled southern California.",
+            "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm. Some residents were forced to evacuate and others were rescued from floodwaters by crews in boats and helicopters.",
+        "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
         "ko": "",
         "sentences": [
           {
-            "en": "Thousands were left without electricity and mudslides and flash floods were reported across Los Angeles and Ventura counties on Tuesday in what officials dubbed a once-in-a-decade storm.",
-            "ko": ""
-          },
-          {
-            "en": "Some residents were forced to evacuate and others were rescued from floodwaters by crews in boats and helicopters.",
+            "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A 72-year-old man was feared dead after he was swept from his Ventura County home in powerful flash floods.",
+        "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
         "ko": "",
         "sentences": [
           {
-            "en": "A 72-year-old man was feared dead after he was swept from his Ventura County home in powerful flash floods.",
+            "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: 'Gnarly' storm causes flash flooding and rescues across southern California",
+      "글로벌 최신 소식: Ryanair reports data breach, affecting half a million passengers",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1567,7 +1640,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "'Gnarly' storm causes flash flooding and rescues across southern California",
+          "Ryanair reports data breach, affecting half a million passengers",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2302,66 +2375,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_74293712196820674",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "subtitle": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran....",
-    "speaker": "BBC Business",
-    "date": "2026-12-03",
-    "addedAt": "2026-12-03T14:21:21Z",
-    "category": "economy",
+    "id": "auto_sports_306672527933835164",
+    "title": "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
+    "subtitle": "Jamie Murray has confirms his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspiration...",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-12T04:58:56Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 91,
+    "wordCount": 85,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
+        "en": "Jamie and Andy Murray have both retired from competitive tennis",
         "ko": "",
         "sentences": [
           {
-            "en": "Petrol prices saw their biggest monthly fall in more than two decades in November, according to analysis by the RAC.",
+            "en": "Jamie and Andy Murray have both retired from competitive tennis",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
+        "en": "Jamie Murray has confirmed his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspirational\" brother Andy's to take should he ever decide he wants it.",
         "ko": "",
         "sentences": [
           {
-            "en": "The average price per litre dropped by 16p over the month - welcome news for some drivers in the run-up to Christmas.",
+            "en": "Jamie Murray has confirmed his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspirational\" brother Andy's to take should he ever decide he wants it.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
+        "en": "The 40-year-old nevertheless understands why James Trotman may get the nod to replace Leon Smith.",
         "ko": "",
         "sentences": [
           {
-            "en": "It is the largest monthly decrease since the RAC's records began in 2000, although the figures are not adjusted for inflation.",
+            "en": "The 40-year-old nevertheless understands why James Trotman may get the nod to replace Leon Smith.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
+        "en": "Smith stepped down after 16 years following last month's semi-final defeat by Spain in Bologna and a replacement must be confirmed soon before a tie with Peru in February.",
         "ko": "",
         "sentences": [
           {
-            "en": "Despite the reduction, petrol and diesel remain much more expensive than they were before the US-Israel conflict with Iran which broke out earlier this year, sending prices spiralling.",
+            "en": "Smith stepped down after 16 years following last month's semi-final defeat by Spain in Bologna and a replacement must be confirmed soon before a tie with Peru in February.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Petrol prices fall 16p in November in biggest monthly drop on record",
+      "글로벌 최신 소식: Jamie Murray seeks Davis Cup captaincy but defers to Andy",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2369,14 +2442,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Petrol prices fall 16p in November in biggest monthly drop on record",
+          "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_867167282475069100",
@@ -2699,85 +2774,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_186592665415337298",
-    "title": "Shuker 'at ease' after calling time on career",
-    "subtitle": "Three-time Paralympic medallist Lucy Shuker says she feels \"at ease\" over her decision to retire from wheelchair tennis....",
-    "speaker": "BBC Tennis",
-    "date": "2026-12-01",
-    "addedAt": "2026-12-02T09:59:21Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 85,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Three-time Paralympic medallist Lucy Shuker has said that she feels \"at ease\" over her decision to retire from wheelchair tennis.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Three-time Paralympic medallist Lucy Shuker has said that she feels \"at ease\" over her decision to retire from wheelchair tennis.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 46-year-old last month called time on a 24-year-long career where she represented Great Britain at five consecutive Paralympics and won one silver and two bronze medals.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 46-year-old last month called time on a 24-year-long career where she represented Great Britain at five consecutive Paralympics and won one silver and two bronze medals.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "She announced her retirement at Wimbledon in the summer, saying that she would not continue beyond the current season.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "She announced her retirement at Wimbledon in the summer, saying that she would not continue beyond the current season.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"I think I started thinking about it (retirement) at the start of the year,\" Shuker told BBC South Today.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"I think I started thinking about it (retirement) at the start of the year,\" Shuker told BBC South Today.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Shuker 'at ease' after calling time on career",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Shuker 'at ease' after calling time on career",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -3055,6 +3051,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_439912003937659917",
+    "title": "Littler sweeps past Kist to start Worlds title defence",
+    "subtitle": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-12T04:58:57Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 92,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Luke Littler has made the final in all three of his World Championship campaigns",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Luke Littler has made the final in all three of his World Championship campaigns",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Luke Littler started his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Luke Littler started his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The 19-year-old is bidding to join the legendary Phil Taylor as the only player to win the tournament in three successive years - and he could not have wished for a better start.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The 19-year-old is bidding to join the legendary Phil Taylor as the only player to win the tournament in three successive years - and he could not have wished for a better start.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "There was very little jeopardy for the number one seed, with only a break of throw in the third set briefly halting his charge into the second round.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "There was very little jeopardy for the number one seed, with only a break of throw in the third set briefly halting his charge into the second round.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Littler sweeps past Kist to start Worlds title defence",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Littler sweeps past Kist to start Worlds title defence",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_479005073047615397",
     "title": "No protests, but no win - Man Utd take precautions after fan unrest",
     "subtitle": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to ...",
@@ -3133,65 +3207,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_4422850349373478",
-    "title": "Man Utd drawn away to Chelsea in FA Cup third round",
-    "subtitle": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-08T01:07:54Z",
-    "category": "sports",
+    "id": "auto_culture_225523905565364869",
+    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+    "subtitle": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-11",
+    "addedAt": "2026-12-12T04:58:57Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 97,
+    "wordCount": 144,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Manchester United have been drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
+        "en": "Don McLean's American Pie is one of the most enduring songs in popular music, and its mysterious lyrics about kings, jesters and the death of the American dream have sparked fevered speculation for decades - but McLean did reveal the truth of their meaning before his death.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United have been drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
+            "en": "Don McLean's American Pie is one of the most enduring songs in popular music, and its mysterious lyrics about kings, jesters and the death of the American dream have sparked fevered speculation for decades - but McLean did reveal the truth of their meaning before his death.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The tie will see United boss Mauricio Pochettino return to Stamford Bridge for the first time since leaving Chelsea in May 2024.",
+        "en": "McLean, who died on Thursday at the age of 81, will be best remembered for the anthem - a US number one for a month in 1972, which now sits in the Grammy Hall of Fame and was voted among the top five songs of the 20th Century, external.",
         "ko": "",
         "sentences": [
           {
-            "en": "The tie will see United boss Mauricio Pochettino return to Stamford Bridge for the first time since leaving Chelsea in May 2024.",
+            "en": "McLean, who died on Thursday at the age of 81, will be best remembered for the anthem - a US number one for a month in 1972, which now sits in the Grammy Hall of Fame and was voted among the top five songs of the 20th Century, external.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Holders Manchester City have been handed a tricky away trip to League Two outfit Exeter City, while record 14-time winners Arsenal head to third-tier Bradford City.",
+        "en": "Over eight-and-a-half minutes, it's an evocative and poignant (and very catchy) trip through a turbulent time in US society, during which we encounter enigmatic characters and cryptic references to religion, royalty and rock stars.",
         "ko": "",
         "sentences": [
           {
-            "en": "Holders Manchester City have been handed a tricky away trip to League Two outfit Exeter City, while record 14-time winners Arsenal head to third-tier Bradford City.",
+            "en": "Over eight-and-a-half minutes, it's an evocative and poignant (and very catchy) trip through a turbulent time in US society, during which we encounter enigmatic characters and cryptic references to religion, royalty and rock stars.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nottingham Forest host Liverpool and Championship side Blackburn Rovers will face Newcastle United at Ewood Park, with Tottenham drawn away to League One side Mansfield Town.",
+        "en": "The US singer wanted it to be \"kaleidoscopic, dreamlike, impressionistic, yet understandable\", he said.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nottingham Forest host Liverpool and Championship side Blackburn Rovers will face Newcastle United at Ewood Park, with Tottenham drawn away to League One side Mansfield Town.",
+            "en": "The US singer wanted it to be \"kaleidoscopic, dreamlike, impressionistic, yet understandable\", he said.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Man Utd drawn away to Chelsea in FA Cup third round",
+      "글로벌 최신 소식: God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3199,16 +3274,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Man Utd drawn away to Chelsea in FA Cup third round",
+          "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_954464165883662148",
@@ -3899,83 +3972,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Celine Dion announces first UK concerts in eight years",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_971994625824302117",
-    "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-    "subtitle": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlay...",
-    "speaker": "BBC Arts",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-04T12:37:27Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 112,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Downing Street has said no decisions have been made on possible changes to the broadcaster's funding model",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Downing Street has said no decisions have been made on possible changes to the broadcaster's funding model",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The BBC director general has said there is a \"a moment of real jeopardy\" for the British media in the face of competition from US and Chinese tech companies, as a debate rages about the BBC's future funding.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The BBC director general has said there is a \"a moment of real jeopardy\" for the British media in the face of competition from US and Chinese tech companies, as a debate rages about the BBC's future funding.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The UK government is weighing up how to overhaul the TV licence fee, but there has been a backlash against extending it to cover streaming services.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The UK government is weighing up how to overhaul the TV licence fee, but there has been a backlash against extending it to cover streaming services.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Speaking to BBC Radio 4's Today programme on Friday, director general Matt Brittin called for \"a well-funded BBC\" in the midst of what he called \"feverish speculation\" about the corporation's funding.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Speaking to BBC Radio 4's Today programme on Friday, director general Matt Brittin called for \"a well-funded BBC\" in the midst of what he called \"feverish speculation\" about the corporation's funding.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
           "Historical retrospective",
           "Unrelated general weather"
         ],
