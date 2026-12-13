@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_52531986941611966",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "subtitle": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" im...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-12",
+    "addedAt": "2026-12-13T03:46:50Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 104,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed. Virgin Atlantic had about 100 customers affected.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed.",
+            "ko": ""
+          },
+          {
+            "en": "Virgin Atlantic had about 100 customers affected.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_218591113594919060",
     "title": "Ryanair reports data breach, affecting half a million passengers",
     "subtitle": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information....",
@@ -714,74 +795,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_44486574330922786",
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "subtitle": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-05T05:44:37Z",
-    "category": "tech",
+    "id": "auto_science_453156951515297427",
+    "title": "Escaped tiger recaptured alive in India after a week on loose",
+    "subtitle": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats....",
+    "speaker": "BBC Science",
+    "date": "2026-12-13",
+    "addedAt": "2026-12-13T03:46:51Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 115,
+    "wordCount": 108,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
+        "en": "A Bengal tiger that escaped from a wildlife rescue centre near Chennai in southern India has been recaptured alive, officials say.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
+            "en": "A Bengal tiger that escaped from a wildlife rescue centre near Chennai in southern India has been recaptured alive, officials say.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
+        "en": "Forest minister of the state of Tamil Nadu, Ranjith Kumar, confirmed on Sunday the 12-year-old male tiger, officially identified as GFD22, was healthy and active.",
         "ko": "",
         "sentences": [
           {
-            "en": "The tech-heavy Nasdaq Composite Index closed down 2.",
-            "ko": ""
-          },
-          {
-            "en": "4% and the S&P 500 ended the day down about 1.",
-            "ko": ""
-          },
-          {
-            "en": "Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
+            "en": "Forest minister of the state of Tamil Nadu, Ranjith Kumar, confirmed on Sunday the 12-year-old male tiger, officially identified as GFD22, was healthy and active.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
+        "en": "The animal - which officials say killed two plantation workers in the past - triggered an intensive search using elephants, armed commandos, thermal drones and even live goats after escaping the rehabilitation centre on 5 December.",
         "ko": "",
         "sentences": [
           {
-            "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
+            "en": "The animal - which officials say killed two plantation workers in the past - triggered an intensive search using elephants, armed commandos, thermal drones and even live goats after escaping the rehabilitation centre on 5 December.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
+        "en": "Minister Kumar said they would conduct a detailed review of how the tiger escaped and security at the rescue centre in Vandalur would be fully upgraded.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
+            "en": "Minister Kumar said they would conduct a detailed review of how the tiger escaped and security at the rescue centre in Vandalur would be fully upgraded.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "글로벌 최신 소식: Escaped tiger recaptured alive in India after a week on loose",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -789,7 +862,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "Escaped tiger recaptured alive in India after a week on loose",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1496,66 +1569,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_122013687054530174",
-    "title": "Record-breaking El Niño pushes global temperatures to new heights",
-    "subtitle": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says....",
-    "speaker": "BBC Science",
-    "date": "2026-12-03",
-    "addedAt": "2026-12-03T14:21:21Z",
-    "category": "science",
+    "id": "auto_economy_52531986941611966",
+    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "subtitle": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" im...",
+    "speaker": "BBC Business",
+    "date": "2026-12-12",
+    "addedAt": "2026-12-13T03:46:51Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 100,
+    "wordCount": 104,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Parts of Peru are in a state of emergency over the impacts of El Niño, including severe flooding",
+        "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
         "ko": "",
         "sentences": [
           {
-            "en": "Parts of Peru are in a state of emergency over the impacts of El Niño, including severe flooding",
+            "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "This year's El Niño phenomenon is now the strongest since records began, the UN's weather and climate agency has declared.",
+        "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed. Virgin Atlantic had about 100 customers affected.",
         "ko": "",
         "sentences": [
           {
-            "en": "This year's El Niño phenomenon is now the strongest since records began, the UN's weather and climate agency has declared.",
+            "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed.",
+            "ko": ""
+          },
+          {
+            "en": "Virgin Atlantic had about 100 customers affected.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "In recent weeks, sea temperatures in parts of the tropical Pacific - a crucial indicator of El Niño - have been higher than ever before, scrambling weather patterns from severe flooding in Peru to drought in Central America.",
+        "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
         "ko": "",
         "sentences": [
           {
-            "en": "In recent weeks, sea temperatures in parts of the tropical Pacific - a crucial indicator of El Niño - have been higher than ever before, scrambling weather patterns from severe flooding in Peru to drought in Central America.",
+            "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "On top of long-term warming due to human activities, the extra heat from El Niño is boosting global air temperatures to new records too.",
+        "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
         "ko": "",
         "sentences": [
           {
-            "en": "On top of long-term warming due to human activities, the extra heat from El Niño is boosting global air temperatures to new records too.",
+            "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Record-breaking El Niño pushes global temperatures to new heights",
+      "글로벌 최신 소식: Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1563,7 +1640,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Record-breaking El Niño pushes global temperatures to new heights",
+          "Ryanair and Jet2 hit by data breach on 575,000 passengers",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2290,91 +2367,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_1080024884751154463",
-    "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
-    "subtitle": "The research organisation says higher energy costs and weather volatility could undermine growth next year....",
-    "speaker": "BBC Business",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-04T12:37:25Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 109,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "The UK economy will perform better than had been expected both this year and next year, according to the latest outlook from the Organisation of Economic Co-operation and Development (OECD).",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The UK economy will perform better than had been expected both this year and next year, according to the latest outlook from the Organisation of Economic Co-operation and Development (OECD).",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The research organisation, which compares economic performance of the world's most advanced countries, raised its prediction for UK growth in 2027 to 1.2%, up from its 1.0% forecast in September.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The research organisation, which compares economic performance of the world's most advanced countries, raised its prediction for UK growth in 2027 to 1.",
-            "ko": ""
-          },
-          {
-            "en": "2%, up from its 1.",
-            "ko": ""
-          },
-          {
-            "en": "0% forecast in September.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "That would still mark a slowdown compared to 2026, however, and UK inflation is expected to be amongst the highest in the G7.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "That would still mark a slowdown compared to 2026, however, and UK inflation is expected to be amongst the highest in the G7.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Risks for the global economy \"remain significant\", the OECD said, with the main dangers likely to be energy prices and the sustainability of the AI boom.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Risks for the global economy \"remain significant\", the OECD said, with the main dangers likely to be energy prices and the sustainability of the AI boom.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: OECD upgrades UK growth outlook but  says inflation risks remain",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "OECD upgrades UK growth outlook but  says inflation risks remain",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_306672527933835164",
     "title": "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
     "subtitle": "Jamie Murray has confirms his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspiration...",
@@ -2881,6 +2873,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_27287711111053825",
+    "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+    "subtitle": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League,...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-12",
+    "addedAt": "2026-12-13T03:46:52Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 97,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Man City draw with Chelsea in six-goal thriller after late own goal. Video, 00:12:32Man City draw with Chelsea in six-goal thriller after late own goal",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Man City draw with Chelsea in six-goal thriller after late own goal.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Up Next. Entire world needs VAR explanation - Maresca. Video, 00:01:10Entire world needs VAR explanation - Maresca",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Entire world needs VAR explanation - Maresca.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury. Video, 00:02:46'That hurts a lot' - Emotional Joshua reflects on beating Fury",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Man City draw with Chelsea in six-goal thriller after late own goal",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Man City draw with Chelsea in six-goal thriller after late own goal",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_556681418632310117",
     "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
     "subtitle": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictio...",
@@ -2972,66 +3043,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_544319603138021828",
-    "title": "Concern or defiance? Man City fans' verdict on the club they love",
-    "subtitle": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-10T02:12:56Z",
+    "id": "auto_sports_547321185609276725",
+    "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+    "subtitle": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsu...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-12",
+    "addedAt": "2026-12-13T03:46:52Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 97,
+    "wordCount": 113,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "On Sunday, the Premier League released a 958-word report detailing how and why Manchester City were found guilty of 114 charges for financial irregularities.",
+        "en": "Highlights: Man City snatch late draw with Chelsea in six-goal thriller",
         "ko": "",
         "sentences": [
           {
-            "en": "On Sunday, the Premier League released a 958-word report detailing how and why Manchester City were found guilty of 114 charges for financial irregularities.",
+            "en": "Highlights: Man City snatch late draw with Chelsea in six-goal thriller",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
+        "en": "Manchester City's dramatic 3-3 draw against Chelsea summed up Enzo Maresca's side's chaotic season with 101 minutes of action that encapsulated the lack of control they possess both on and off the pitch.",
         "ko": "",
         "sentences": [
           {
-            "en": "The independent commission found the club arranged \"sham contracts\" with a number of commercial partners as part of a scheme to disguise secret funding of more than £830m.",
+            "en": "Manchester City's dramatic 3-3 draw against Chelsea summed up Enzo Maresca's side's chaotic season with 101 minutes of action that encapsulated the lack of control they possess both on and off the pitch.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manchester City deny any wrongdoing and have appealed the verdict, with the outcome of that expected in early 2027.",
+        "en": "A thrilling game that ebbed and flowed featured five goals in the second half, two lengthy checks by the video assistant referee (VAR) and an unfortunate own goal that left the two sides sharing a point apiece.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester City deny any wrongdoing and have appealed the verdict, with the outcome of that expected in early 2027.",
+            "en": "A thrilling game that ebbed and flowed featured five goals in the second half, two lengthy checks by the video assistant referee (VAR) and an unfortunate own goal that left the two sides sharing a point apiece.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The BBC has spoken to some Manchester City fans to get their thoughts on the report, and whether it has changed their view on the charges.",
+        "en": "The narrative before the game was around City boss Maresca and midfielder Enzo Fernandez coming up against their former club, but it proved only to be a subplot in an action-packed encounter.",
         "ko": "",
         "sentences": [
           {
-            "en": "The BBC has spoken to some Manchester City fans to get their thoughts on the report, and whether it has changed their view on the charges.",
+            "en": "The narrative before the game was around City boss Maresca and midfielder Enzo Fernandez coming up against their former club, but it proved only to be a subplot in an action-packed encounter.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Concern or defiance? Man City fans' verdict on the club they love",
+      "글로벌 최신 소식: Drama, chaos and uncertainty - a game to sum up Man City's season",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3039,7 +3109,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Concern or defiance? Man City fans' verdict on the club they love",
+          "Drama, chaos and uncertainty - a game to sum up Man City's season",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3047,8 +3117,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_439912003937659917",
@@ -3129,65 +3199,74 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_479005073047615397",
-    "title": "No protests, but no win - Man Utd take precautions after fan unrest",
-    "subtitle": "Manchester United players were told to make their own way to Old Trafford for their Champions League draw with RB Leipzig, and to ...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-08",
-    "addedAt": "2026-12-09T09:12:05Z",
-    "category": "sports",
+    "id": "auto_culture_117923552394041889",
+    "title": "Lacey Turner forced to withdraw from Strictly after injury",
+    "subtitle": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-12",
+    "addedAt": "2026-12-13T03:46:52Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 100,
+    "wordCount": 104,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Mason Mount celebrates his goal with Manchester United team-mates Luke Shaw (left) and Andrey Santos",
+        "en": "EastEnders star Lacey Turner has withdrawn from Strictly Come Dancing after sustaining an injury.",
         "ko": "",
         "sentences": [
           {
-            "en": "Mason Mount celebrates his goal with Manchester United team-mates Luke Shaw (left) and Andrey Santos",
+            "en": "EastEnders star Lacey Turner has withdrawn from Strictly Come Dancing after sustaining an injury.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "In the world of 2026-27 Manchester United, it has been a decent few days in terms of results.",
+        "en": "The actress and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show alongside four other couples.",
         "ko": "",
         "sentences": [
           {
-            "en": "In the world of 2026-27 Manchester United, it has been a decent few days in terms of results.",
+            "en": "The actress and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show alongside four other couples.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "An initially thrilling performance against Coventry that turned into a priceless win, followed by an entertaining 1-1 draw in the Champions League with RB Leipzig that nudges them a little closer to qualification for the next phase.",
+        "en": "Strictly hosts Emma Willis, Josh Widdicombe and Johannes Radebe announced the withdrawal at the beginning of the show, saying it had been taken following medical advice.",
         "ko": "",
         "sentences": [
           {
-            "en": "An initially thrilling performance against Coventry that turned into a priceless win, followed by an entertaining 1-1 draw in the Champions League with RB Leipzig that nudges them a little closer to qualification for the next phase.",
+            "en": "Strictly hosts Emma Willis, Josh Widdicombe and Johannes Radebe announced the withdrawal at the beginning of the show, saying it had been taken following medical advice.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "They will probably need to beat either Bayern Munich at Old Trafford in January or win at Villarreal in their last game to be certain, so United are still vulnerable.",
+        "en": "Willis told viewers: \"As you may have noticed, we are very sadly missing one of our semi-finalists. Earlier today Lacey sustained an injury... she is unable to dance, which means that - absolutely heartbreakingly - Lacey and Vito are out of the competition.\"",
         "ko": "",
         "sentences": [
           {
-            "en": "They will probably need to beat either Bayern Munich at Old Trafford in January or win at Villarreal in their last game to be certain, so United are still vulnerable.",
+            "en": "Willis told viewers: \"As you may have noticed, we are very sadly missing one of our semi-finalists.",
+            "ko": ""
+          },
+          {
+            "en": "Earlier today Lacey sustained an injury...",
+            "ko": ""
+          },
+          {
+            "en": "she is unable to dance, which means that - absolutely heartbreakingly - Lacey and Vito are out of the competition.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: No protests, but no win - Man Utd take precautions after fan unrest",
+      "글로벌 최신 소식: Lacey Turner forced to withdraw from Strictly after injury",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3195,16 +3274,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "No protests, but no win - Man Utd take precautions after fan unrest",
+          "Lacey Turner forced to withdraw from Strictly after injury",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_225523905565364869",
@@ -3895,83 +3972,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_340400525287520795",
-    "title": "Celine Dion announces first UK concerts in eight years",
-    "subtitle": "The Canadian superstar recently made an acclaimed comeback after health problems....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-05T05:44:40Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 86,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Celine Dion, seen here performing in France earlier this year, last held a concert for UK fans in 2019",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Celine Dion, seen here performing in France earlier this year, last held a concert for UK fans in 2019",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Celine Dion is to perform her first UK concerts in eight years, following her successful comeback after health problems.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Celine Dion is to perform her first UK concerts in eight years, following her successful comeback after health problems.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Canadian superstar will headline two nights of the BST Hyde Park concert series in London on 8 and 9 July 2027.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Canadian superstar will headline two nights of the BST Hyde Park concert series in London on 8 and 9 July 2027.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 58-year-old singer took an extended break from the stage while dealing with a rare neurological disorder called stiff person syndrome, which was diagnosed in 2022.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 58-year-old singer took an extended break from the stage while dealing with a rare neurological disorder called stiff person syndrome, which was diagnosed in 2022.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Celine Dion announces first UK concerts in eight years",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Celine Dion announces first UK concerts in eight years",
           "Historical retrospective",
           "Unrelated general weather"
         ],
