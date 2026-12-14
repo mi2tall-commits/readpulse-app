@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_144902678713340689",
+    "title": "Should India's bank customers be worried about their money?",
+    "subtitle": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-13",
+    "addedAt": "2026-12-14T03:06:16Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 106,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Governments worldwide are stepping up warnings over cyber-attacks, online scams and threats to critical infrastructure",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Governments worldwide are stepping up warnings over cyber-attacks, online scams and threats to critical infrastructure",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"The news about cyber-threats and scams from around the world is worrying. I wonder how safe our money is in the banks,\" said Navin (name changed), a retired banker himself.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"The news about cyber-threats and scams from around the world is worrying.",
+            "ko": ""
+          },
+          {
+            "en": "I wonder how safe our money is in the banks,\" said Navin (name changed), a retired banker himself.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "While many of his peers opted to consolidate their banking with a single institution after retirement for convenience, Navin has retained accounts with several banks as a safeguard against unforeseen eventualities.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "While many of his peers opted to consolidate their banking with a single institution after retirement for convenience, Navin has retained accounts with several banks as a safeguard against unforeseen eventualities.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"The realisation that cyber-threats to banks and digital scams are real is happening to people now…I wonder if our banking system is strong enough to withstand these risks,\" he said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"The realisation that cyber-threats to banks and digital scams are real is happening to people now…I wonder if our banking system is strong enough to withstand these risks,\" he said.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Should India's bank customers be worried about their money?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Should India's bank customers be worried about their money?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_52531986941611966",
     "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "subtitle": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" im...",
@@ -718,66 +799,78 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_641485084697254340",
-    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "subtitle": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the nex...",
-    "speaker": "BBC Technology",
-    "date": "2026-12-05",
-    "addedAt": "2026-12-05T19:47:43Z",
-    "category": "tech",
+    "id": "auto_science_629089935060818830",
+    "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+    "subtitle": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag....",
+    "speaker": "BBC Science",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-14T03:06:17Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 109,
+    "wordCount": 127,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Watch: Anthropic investor tells the BBC governments are not braced for AI impacts",
+        "en": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
         "ko": "",
         "sentences": [
           {
-            "en": "Watch: Anthropic investor tells the BBC governments are not braced for AI impacts",
+            "en": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development.",
+        "en": "In a sterile room in Stevenage hangs a machine that was built to reach another world. It is a squat, dark drum of carbon fibre, its decks edged in blue and studded with bolt holes. Patches of crinkled silver foil catch the light, like scales.",
         "ko": "",
         "sentences": [
           {
-            "en": "A leading investor in Anthropic has said he does not believe any government \"has realised what is actually going to happen in the next few years\" if they do not take steps to regulate AI development.",
+            "en": "In a sterile room in Stevenage hangs a machine that was built to reach another world.",
+            "ko": ""
+          },
+          {
+            "en": "It is a squat, dark drum of carbon fibre, its decks edged in blue and studded with bolt holes.",
+            "ko": ""
+          },
+          {
+            "en": "Patches of crinkled silver foil catch the light, like scales.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Billionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artificial intelligence from exceeding human control then he expected \"extinction in the next few years\".",
+        "en": "This is the Orbit Insertion Module. It was designed for one decisive purpose - to help manoeuvre the European Space Agency's (ESA) Earth Return Orbiter, the biggest spacecraft to enter Mars's orbit, as it neared the planet so Martian gravity could catch it.",
         "ko": "",
         "sentences": [
           {
-            "en": "Billionaire Skype co-founder Jaan Tallinn told the BBC that if there were no action to stop artificial intelligence from exceeding human control then he expected \"extinction in the next few years\".",
+            "en": "This is the Orbit Insertion Module.",
+            "ko": ""
+          },
+          {
+            "en": "It was designed for one decisive purpose - to help manoeuvre the European Space Agency's (ESA) Earth Return Orbiter, the biggest spacecraft to enter Mars's orbit, as it neared the planet so Martian gravity could catch it.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "He also called for a moratorium on the further training of AI models, warning of the risk of them being able to expand their own capabilities without human involvement.",
+        "en": "Its job done, the module would cast itself off like a spent rocket stage and then circle the Red Planet for more than 50 years.",
         "ko": "",
         "sentences": [
           {
-            "en": "He also called for a moratorium on the further training of AI models, warning of the risk of them being able to expand their own capabilities without human involvement.",
+            "en": "Its job done, the module would cast itself off like a spent rocket stage and then circle the Red Planet for more than 50 years.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Keep AI under human control or risk extinction, Anthropic investor warns",
+      "글로벌 최신 소식: What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -785,7 +878,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1492,66 +1585,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_1128744797638511565",
-    "title": "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
-    "subtitle": "The new owners of Scotland's Acorn carbon capture and storage project say it could re-industrialise areas....",
-    "speaker": "BBC Science",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-04T12:37:24Z",
-    "category": "science",
+    "id": "auto_economy_889447807062915149",
+    "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "subtitle": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happe...",
+    "speaker": "BBC Business",
+    "date": "2026-12-13",
+    "addedAt": "2026-12-14T03:06:17Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 97,
+    "wordCount": 95,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "The new man in charge of Acorn says he wants a fresh new start for the project",
+        "en": "The renewed search has brought fresh hope that the mystery may finally be solved, as families continue to endure more than a decade of uncertainty while awaiting answers about the aircraft's disappearance",
         "ko": "",
         "sentences": [
           {
-            "en": "The new man in charge of Acorn says he wants a fresh new start for the project",
+            "en": "The renewed search has brought fresh hope that the mystery may finally be solved, as families continue to endure more than a decade of uncertainty while awaiting answers about the aircraft's disappearance",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The new owners of Scotland's Acorn carbon capture and storage (CCS) project say it could re-industrialise areas like Grangemouth, where a major oil refinery closed last year.",
+        "en": "\"Goodnight, Malaysian Three Seven Zero.\" Those words sparked one of the most enduring mysteries the aviation industry has ever known.",
         "ko": "",
         "sentences": [
           {
-            "en": "The new owners of Scotland's Acorn carbon capture and storage (CCS) project say it could re-industrialise areas like Grangemouth, where a major oil refinery closed last year.",
+            "en": "\"Goodnight, Malaysian Three Seven Zero.",
+            "ko": ""
+          },
+          {
+            "en": "\" Those words sparked one of the most enduring mysteries the aviation industry has ever known.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Greek firm EnEarth, which is buying a 30% stake and lead developer status, says the technology could attract manufacturers of cement and sustainable aviation fuel as well as support existing high emitting sectors.",
+        "en": "They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014. There were 239 people on board.",
         "ko": "",
         "sentences": [
           {
-            "en": "Greek firm EnEarth, which is buying a 30% stake and lead developer status, says the technology could attract manufacturers of cement and sustainable aviation fuel as well as support existing high emitting sectors.",
+            "en": "They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014.",
+            "ko": ""
+          },
+          {
+            "en": "There were 239 people on board.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Chief executive Nikolas Rigas says he wants to bring \"a fresh new start\" to the project, after years of delays.",
+        "en": "Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.",
         "ko": "",
         "sentences": [
           {
-            "en": "Chief executive Nikolas Rigas says he wants to bring \"a fresh new start\" to the project, after years of delays.",
+            "en": "Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+      "글로벌 최신 소식: The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1559,7 +1660,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+          "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2282,91 +2383,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_44486574330922786",
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "subtitle": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets....",
-    "speaker": "BBC Business",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-05T05:44:37Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 115,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia shares have tumbled and the broader US market lost ground as fears intensify around the sustainability of the artificial intelligence (AI) boom.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The tech-heavy Nasdaq Composite Index closed down 2.4% and the S&P 500 ended the day down about 1.5%. Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The tech-heavy Nasdaq Composite Index closed down 2.",
-            "ko": ""
-          },
-          {
-            "en": "4% and the S&P 500 ended the day down about 1.",
-            "ko": ""
-          },
-          {
-            "en": "Nvidia shares were nearly 9% down at one point in morning trading, before closing nearly 8% down.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Several key issues in the tech and AI sector weighed on investors' minds, including a report in the Wall Street Journal, not confirmed by the BBC, that OpenAI had missed an internal revenue target.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia's fall comes after the company's chief executive Jensen Huang faced a bruising grilling by a senate committee on Capitol Hill on Thursday.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_306672527933835164",
     "title": "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
     "subtitle": "Jamie Murray has confirms his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspiration...",
@@ -3043,6 +3059,92 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_486618101458991264",
+    "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+    "subtitle": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-13",
+    "addedAt": "2026-12-14T03:06:21Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 108,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Man Utd stay in relegation zone after defeat to bottom side Palace",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Man Utd stay in relegation zone after defeat to bottom side Palace",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Nine minutes into the second half of Manchester United's latest Premier League defeat, Crystal Palace booted a ball high away from their penalty area.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nine minutes into the second half of Manchester United's latest Premier League defeat, Crystal Palace booted a ball high away from their penalty area.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Harry Maguire advanced, eyes on the ball as it dropped just inside the home half. Ayden Heaven did the same, moving to his right. Palace's Yeremy Pino was a couple of yards off but sensed what might happen and kept running, just in case the ball ended up bouncing into the visitors' half.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Harry Maguire advanced, eyes on the ball as it dropped just inside the home half.",
+            "ko": ""
+          },
+          {
+            "en": "Ayden Heaven did the same, moving to his right.",
+            "ko": ""
+          },
+          {
+            "en": "Palace's Yeremy Pino was a couple of yards off but sensed what might happen and kept running, just in case the ball ended up bouncing into the visitors' half.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "As it happened, Heaven got there first and headed it forwards, and a split second later, Maguire headed him.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "As it happened, Heaven got there first and headed it forwards, and a split second later, Maguire headed him.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_547321185609276725",
     "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
     "subtitle": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsu...",
@@ -3121,65 +3223,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_439912003937659917",
-    "title": "Littler sweeps past Kist to start Worlds title defence",
-    "subtitle": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-11",
-    "addedAt": "2026-12-12T04:58:57Z",
-    "category": "sports",
+    "id": "auto_culture_164834322093972899",
+    "title": "Lacey Turner quit Strictly with suspected broken rib",
+    "subtitle": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-13",
+    "addedAt": "2026-12-14T03:06:21Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 92,
+    "wordCount": 97,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Luke Littler has made the final in all three of his World Championship campaigns",
+        "en": "EastEnders star Lacey Turner withdrew from Strictly Come Dancing after sustaining a suspected broken rib, her agent has said.",
         "ko": "",
         "sentences": [
           {
-            "en": "Luke Littler has made the final in all three of his World Championship campaigns",
+            "en": "EastEnders star Lacey Turner withdrew from Strictly Come Dancing after sustaining a suspected broken rib, her agent has said.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Luke Littler started his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+        "en": "In a statement, Scott Mitchell said the actress suffered the injury during the show's dress rehearsal on Saturday afternoon and \"after an X-ray and medical advice it was decided that Lacey should not continue with her performance\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Luke Littler started his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+            "en": "In a statement, Scott Mitchell said the actress suffered the injury during the show's dress rehearsal on Saturday afternoon and \"after an X-ray and medical advice it was decided that Lacey should not continue with her performance\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The 19-year-old is bidding to join the legendary Phil Taylor as the only player to win the tournament in three successive years - and he could not have wished for a better start.",
+        "en": "\"There will be more scans to determine the exact nature of the incident,\" he added.",
         "ko": "",
         "sentences": [
           {
-            "en": "The 19-year-old is bidding to join the legendary Phil Taylor as the only player to win the tournament in three successive years - and he could not have wished for a better start.",
+            "en": "\"There will be more scans to determine the exact nature of the incident,\" he added.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "There was very little jeopardy for the number one seed, with only a break of throw in the third set briefly halting his charge into the second round.",
+        "en": "Turner and her professional dance partner Vito Coppola were due to appear in Saturday evening's semi-final show being filmed at Elstree Studios alongside four other couples.",
         "ko": "",
         "sentences": [
           {
-            "en": "There was very little jeopardy for the number one seed, with only a break of throw in the third set briefly halting his charge into the second round.",
+            "en": "Turner and her professional dance partner Vito Coppola were due to appear in Saturday evening's semi-final show being filmed at Elstree Studios alongside four other couples.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Littler sweeps past Kist to start Worlds title defence",
+      "글로벌 최신 소식: Lacey Turner quit Strictly with suspected broken rib",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3187,16 +3290,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Littler sweeps past Kist to start Worlds title defence",
+          "Lacey Turner quit Strictly with suspected broken rib",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_117923552394041889",
@@ -3891,87 +3992,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_8979070634422169",
-    "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-    "subtitle": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-05",
-    "addedAt": "2026-12-05T19:47:46Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 104,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "The past 12 months will be remembered for Heated Rivalry and even hotter weather, with the sun only briefly disappearing so we could all watch the solar eclipse through a colander.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The past 12 months will be remembered for Heated Rivalry and even hotter weather, with the sun only briefly disappearing so we could all watch the solar eclipse through a colander.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "As the monoculture enters its dying days, it's reassuring to know there are still occasional moments that can bring us all together. Here are 15 pop culture highlights from 2026.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "As the monoculture enters its dying days, it's reassuring to know there are still occasional moments that can bring us all together.",
-            "ko": ""
-          },
-          {
-            "en": "Here are 15 pop culture highlights from 2026.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Brooklyn said his mother Victoria had hijacked the first dance at his wedding to Nicola",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Brooklyn said his mother Victoria had hijacked the first dance at his wedding to Nicola",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The year was barely under way when Brooklyn Beckham delivered its first seismic viral moment, releasing a detailed statement about why he had fallen out with his family.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The year was barely under way when Brooklyn Beckham delivered its first seismic viral moment, releasing a detailed statement about why he had fallen out with his family.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
           "Historical retrospective",
           "Unrelated general weather"
         ],
