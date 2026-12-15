@@ -1585,6 +1585,87 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_economy_179705203401898",
+    "title": "US signs trade deals with Vietnam and India at G20",
+    "subtitle": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace....",
+    "speaker": "BBC Business",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-15T09:21:30Z",
+    "category": "economy",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 111,
+    "keywords": [
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
+    ],
+    "paragraphs": [
+      {
+        "en": "US President Donald Trump has announced interim trade agreements with India and Vietnam on the sidelines of the G20 summit in Miami.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "US President Donald Trump has announced interim trade agreements with India and Vietnam on the sidelines of the G20 summit in Miami.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Few details of the deal with India were released at the signing, but Trump said  it was worth \"at least $500 billion\", and included Indian purchases of new Boeing  aircraft.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Few details of the deal with India were released at the signing, but Trump said  it was worth \"at least $500 billion\", and included Indian purchases of new Boeing  aircraft.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Signing the deal with Vietnam, Trump said it would eliminate Vietnamese tariffs on most US exports and deepen ties between the two countries. The deal also includes Vietnamese purchases of US agricultural products and Boeing aircraft.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Signing the deal with Vietnam, Trump said it would eliminate Vietnamese tariffs on most US exports and deepen ties between the two countries.",
+            "ko": ""
+          },
+          {
+            "en": "The deal also includes Vietnamese purchases of US agricultural products and Boeing aircraft.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Trump did not specify the tariff rate Washington intends to impose on Vietnamese goods, following last month's warning that duties could reach 35%.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Trump did not specify the tariff rate Washington intends to impose on Vietnamese goods, following last month's warning that duties could reach 35%.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: US signs trade deals with Vietnam and India at G20",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "US signs trade deals with Vietnam and India at G20",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_economy_889447807062915149",
     "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
     "subtitle": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happe...",
@@ -2306,66 +2387,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_504699998103222274",
-    "title": "Business secretary warns against laws to slow AI development",
-    "subtitle": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models....",
-    "speaker": "BBC Business",
-    "date": "2026-12-06",
-    "addedAt": "2026-12-06T19:46:47Z",
-    "category": "economy",
+    "id": "auto_sports_538597681135114849",
+    "title": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
+    "subtitle": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open af...",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-15T09:21:32Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 105,
+    "wordCount": 92,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)",
+        "en": "Cruz Hewitt claimed his first victory on the ATP Tour at this year's Washington Open",
         "ko": "",
         "sentences": [
           {
-            "en": "Jonathan Reynolds said there were risks to \"shutting yourself off\" from artificial intelligence (AI)",
+            "en": "Cruz Hewitt claimed his first victory on the ATP Tour at this year's Washington Open",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.",
+        "en": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.",
         "ko": "",
         "sentences": [
           {
-            "en": "A law to slow AI development would be counterproductive and would see the UK lose access to the newest technology, Business Secretary Jonathan Reynolds has said.",
+            "en": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Speaking to Sunday with Laura Kuenssberg, he said: \"Countries proposing systems of regulation when they have no one to regulate – well that's just as bad as having all the players but no one to regulate them.\"",
+        "en": "The 18-year-old enjoyed a successful 2026 season which included reaching the Wimbledon junior final and achieving his first wins on the ATP Tour.",
         "ko": "",
         "sentences": [
           {
-            "en": "Speaking to Sunday with Laura Kuenssberg, he said: \"Countries proposing systems of regulation when they have no one to regulate – well that's just as bad as having all the players but no one to regulate them.",
+            "en": "The 18-year-old enjoyed a successful 2026 season which included reaching the Wimbledon junior final and achieving his first wins on the ATP Tour.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release.",
+        "en": "Hewitt lost in the first round of qualifying this year at his home slam, where his father made 20 main draw appearances and finished runner-up in 2005.",
         "ko": "",
         "sentences": [
           {
-            "en": "It follows a week of warnings about AI, with the boss of MI6 calling for more to be spent on testing the safety of models prior to release.",
+            "en": "Hewitt lost in the first round of qualifying this year at his home slam, where his father made 20 main draw appearances and finished runner-up in 2005.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Business secretary warns against laws to slow AI development",
+      "글로벌 최신 소식: Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2373,14 +2454,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Business secretary warns against laws to slow AI development",
+          "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_306672527933835164",
@@ -2703,85 +2786,6 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_725345287501817807",
-    "title": "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
-    "subtitle": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system....",
-    "speaker": "BBC Tennis",
-    "date": "2026-12-02",
-    "addedAt": "2026-12-03T14:21:22Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 101,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Cameron Norrie and Arthur Fery did it - and went on to reach Wimbledon semi-finals.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Cameron Norrie and Arthur Fery did it - and went on to reach Wimbledon semi-finals.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Joe Salisbury, Neal Skupski, Lloyd Glasspool and Henry Patten also did it, and in their cases became the number one doubles players in the world.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Joe Salisbury, Neal Skupski, Lloyd Glasspool and Henry Patten also did it, and in their cases became the number one doubles players in the world.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "A spell on the US college circuit has provided many British men with an excellent route into the professional ranks, and now the women are beginning to follow suit.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "A spell on the US college circuit has provided many British men with an excellent route into the professional ranks, and now the women are beginning to follow suit.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Among them is Mimi Xu, who reached the last four at both Wimbledon and the US Open as a junior, and was close to breaking the world's top 200 earlier this year.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Among them is Mimi Xu, who reached the last four at both Wimbledon and the US Open as a junior, and was close to breaking the world's top 200 earlier this year.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'Like Hogwarts' - why rising female tennis stars are off to US colleges",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'Like Hogwarts' - why rising female tennis stars are off to US colleges",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
     "id": "auto_sports_486780060132889319",
     "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
     "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
@@ -2889,6 +2893,89 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_902960519043166307",
+    "title": "Hull punish Spurs' early errors to extend unbeaten run",
+    "subtitle": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbea...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-15T09:21:33Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 108,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches.",
+            "ko": ""
+          },
+          {
+            "en": "Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Hull punish Spurs' early errors to extend unbeaten run. Video, 00:09:38Hull punish Spurs' early errors to extend unbeaten run",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Hull punish Spurs' early errors to extend unbeaten run.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Up Next. Wasted chances put Man Utd in relegation threat - Rooney. Video, 00:01:25Wasted chances put Man Utd in relegation threat - Rooney",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Wasted chances put Man Utd in relegation threat - Rooney.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury. Video, 00:02:46'That hurts a lot' - Emotional Joshua reflects on beating Fury",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Hull punish Spurs' early errors to extend unbeaten run",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Hull punish Spurs' early errors to extend unbeaten run",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_27287711111053825",
     "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
     "subtitle": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League,...",
@@ -2968,78 +3055,69 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_556681418632310117",
-    "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
-    "subtitle": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictio...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-10",
-    "addedAt": "2026-12-11T05:09:16Z",
+    "id": "auto_sports_435657530334245717",
+    "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+    "subtitle": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-14",
+    "addedAt": "2026-12-15T09:21:33Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 108,
+    "wordCount": 121,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "The Premier League's bottom two meet on Sunday when Crystal Palace host Manchester United. Who will come out on top?",
+        "en": "Take away Premier League leaders Arsenal – even they have struggled at times recently – and it is almost impossible to guess who is going to beat who this season.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Premier League's bottom two meet on Sunday when Crystal Palace host Manchester United.",
-            "ko": ""
-          },
-          {
-            "en": "Who will come out on top?",
+            "en": "Take away Premier League leaders Arsenal – even they have struggled at times recently – and it is almost impossible to guess who is going to beat who this season.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"How do Palace pick themselves up from last week after letting their 3-0 lead against Aston Villa slip away to draw 3-3?\" asked BBC Sport football expert Chris Sutton.",
+        "en": "Hull's win against Tottenham on Monday moved them into the Premier League top six and means they are the only team in the top flight on a current winning run bigger than one. They have now won two on the trot.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"How do Palace pick themselves up from last week after letting their 3-0 lead against Aston Villa slip away to draw 3-3?",
+            "en": "Hull's win against Tottenham on Monday moved them into the Premier League top six and means they are the only team in the top flight on a current winning run bigger than one.",
             "ko": ""
           },
           {
-            "en": "\" asked BBC Sport football expert Chris Sutton.",
+            "en": "They have now won two on the trot.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"In their previous game, they were beating Chelsea going into stoppage time too, and still lost. I honestly don't know how they do it, but then who knows what we will get from United this week either.\"",
+        "en": "In the previous game week, Chelsea were the only team going into the match on a two-match winning streak.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"In their previous game, they were beating Chelsea going into stoppage time too, and still lost.",
-            "ko": ""
-          },
-          {
-            "en": "I honestly don't know how they do it, but then who knows what we will get from United this week either.",
+            "en": "In the previous game week, Chelsea were the only team going into the match on a two-match winning streak.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Sutton is making predictions for all 380 Premier League games this season, against AI, BBC Sport readers and a variety of guests.",
+        "en": "The Tigers' five-match unbeaten run, having been promoted last season, deserves immense credit but is another sign of the so-called Premier League big clubs having far from everything their own way.",
         "ko": "",
         "sentences": [
           {
-            "en": "Sutton is making predictions for all 380 Premier League games this season, against AI, BBC Sport readers and a variety of guests.",
+            "en": "The Tigers' five-match unbeaten run, having been promoted last season, deserves immense credit but is another sign of the so-called Premier League big clubs having far from everything their own way.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Sutton's predictions v The Twang frontman Phil Etheridge",
+      "글로벌 최신 소식: A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3047,7 +3125,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Sutton's predictions v The Twang frontman Phil Etheridge",
+          "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3055,8 +3133,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_486618101458991264",
@@ -3145,65 +3223,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_547321185609276725",
-    "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-    "subtitle": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsu...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-12",
-    "addedAt": "2026-12-13T03:46:52Z",
-    "category": "sports",
+    "id": "auto_culture_281730919613524849",
+    "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+    "subtitle": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-15T09:21:34Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 113,
+    "wordCount": 90,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Highlights: Man City snatch late draw with Chelsea in six-goal thriller",
+        "en": "Glastonbury organiser Emily Eavis says the festival has expanded as it returns from a fallow year",
         "ko": "",
         "sentences": [
           {
-            "en": "Highlights: Man City snatch late draw with Chelsea in six-goal thriller",
+            "en": "Glastonbury organiser Emily Eavis says the festival has expanded as it returns from a fallow year",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manchester City's dramatic 3-3 draw against Chelsea summed up Enzo Maresca's side's chaotic season with 101 minutes of action that encapsulated the lack of control they possess both on and off the pitch.",
+        "en": "The headliners for next year's Glastonbury festival may already have been announced, but organiser Emily Eavis says there are \"some huge surprises\" still to come.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester City's dramatic 3-3 draw against Chelsea summed up Enzo Maresca's side's chaotic season with 101 minutes of action that encapsulated the lack of control they possess both on and off the pitch.",
+            "en": "The headliners for next year's Glastonbury festival may already have been announced, but organiser Emily Eavis says there are \"some huge surprises\" still to come.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A thrilling game that ebbed and flowed featured five goals in the second half, two lengthy checks by the video assistant referee (VAR) and an unfortunate own goal that left the two sides sharing a point apiece.",
+        "en": "The festival returns from a fallow year next June with Billie Eilish, Sam Fender and Harry Styles at the top of the bill.",
         "ko": "",
         "sentences": [
           {
-            "en": "A thrilling game that ebbed and flowed featured five goals in the second half, two lengthy checks by the video assistant referee (VAR) and an unfortunate own goal that left the two sides sharing a point apiece.",
+            "en": "The festival returns from a fallow year next June with Billie Eilish, Sam Fender and Harry Styles at the top of the bill.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The narrative before the game was around City boss Maresca and midfielder Enzo Fernandez coming up against their former club, but it proved only to be a subplot in an action-packed encounter.",
+        "en": "They will be supported by the likes of Lily Allen, Little Simz, Chase and Status, Ezra Collective, Kraftwerk, Slovakian pop star Adéla and breakout singer-songwriter Sombr.",
         "ko": "",
         "sentences": [
           {
-            "en": "The narrative before the game was around City boss Maresca and midfielder Enzo Fernandez coming up against their former club, but it proved only to be a subplot in an action-packed encounter.",
+            "en": "They will be supported by the likes of Lily Allen, Little Simz, Chase and Status, Ezra Collective, Kraftwerk, Slovakian pop star Adéla and breakout singer-songwriter Sombr.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Drama, chaos and uncertainty - a game to sum up Man City's season",
+      "글로벌 최신 소식: 'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3211,16 +3290,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Drama, chaos and uncertainty - a game to sum up Man City's season",
+          "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_164834322093972899",
@@ -3915,83 +3992,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_71449344315506688",
-    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-    "subtitle": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster...",
-    "speaker": "BBC Arts",
-    "date": "2026-12-06",
-    "addedAt": "2026-12-06T19:46:48Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 115,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Criticism is growing of a potential proposal to force people who use streaming services to pay the BBC licence fee, ahead of an imminent decision by ministers.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Criticism is growing of a potential proposal to force people who use streaming services to pay the BBC licence fee, ahead of an imminent decision by ministers.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "There has been speculation in recent days that UK viewers who only watch on-demand programmes on streaming services like Netflix, and do not watch the BBC, could be made to buy a TV licence.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "There has been speculation in recent days that UK viewers who only watch on-demand programmes on streaming services like Netflix, and do not watch the BBC, could be made to buy a TV licence.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Conservatives and Reform UK have branded the idea a \"poll tax\" - meaning a system that requires everyone to pay the same regardless of individual circumstances - and criticised it as unfair.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Conservatives and Reform UK have branded the idea a \"poll tax\" - meaning a system that requires everyone to pay the same regardless of individual circumstances - and criticised it as unfair.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Business Secretary Jonathan Reynolds confirmed the government would set out its plans for the future funding of the BBC before Christmas.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Business Secretary Jonathan Reynolds confirmed the government would set out its plans for the future funding of the BBC before Christmas.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Criticism grows of potential BBC funding proposal as licence fee decision looms",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Criticism grows of potential BBC funding proposal as licence fee decision looms",
           "Historical retrospective",
           "Unrelated general weather"
         ],
