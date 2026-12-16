@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_907134733652224101",
+    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+    "subtitle": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T20:42:11Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 111,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Anthropic said it agreed that AI needs strong government oversight but that it disagreed with the claims in the lawsuit.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Anthropic said it agreed that AI needs strong government oversight but that it disagreed with the claims in the lawsuit.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_425904220143323874",
     "title": "Watch: Trying out South Korea's free official AI chatbot",
     "subtitle": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go....",
@@ -714,78 +791,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_531323383067645048",
-    "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
-    "subtitle": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-07T05:51:49Z",
-    "category": "tech",
+    "id": "auto_science_872528054826076207",
+    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+    "subtitle": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)....",
+    "speaker": "BBC Science",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T20:42:11Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 141,
+    "wordCount": 99,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "India has attracted $20bn in investment in at least 12 semiconductor plants since 2021",
+        "en": "A video glossary has been created demonstrating each of the new signs",
         "ko": "",
         "sentences": [
           {
-            "en": "India has attracted $20bn in investment in at least 12 semiconductor plants since 2021",
+            "en": "A video glossary has been created demonstrating each of the new signs",
             "ko": ""
           }
         ]
       },
       {
-        "en": "India is attempting something few countries have successfully done: build a semiconductor industry almost from scratch.",
+        "en": "\"AI slop\", \"deepfakes\" and \"machine learning\" are among 100 artificial intelligence (AI) terms to be given new dedicated signs in British Sign Language (BSL).",
         "ko": "",
         "sentences": [
           {
-            "en": "India is attempting something few countries have successfully done: build a semiconductor industry almost from scratch.",
+            "en": "\"AI slop\", \"deepfakes\" and \"machine learning\" are among 100 artificial intelligence (AI) terms to be given new dedicated signs in British Sign Language (BSL).",
             "ko": ""
           }
         ]
       },
       {
-        "en": "After decades of failed attempts and policy drift, the government launched a $10bn (£7.9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub. Five years on, chip plants are under construction, assembly units have begun production and billions of dollars in fresh investment is flowing into the sector.",
+        "en": "Until now Deaf students and computer scientists have had to fingerspell out each word, of a sometimes complex technical language, letter by letter.",
         "ko": "",
         "sentences": [
           {
-            "en": "After decades of failed attempts and policy drift, the government launched a $10bn (£7.",
-            "ko": ""
-          },
-          {
-            "en": "9bn) semiconductor mission in 2021 to reduce reliance on imported chips and support its ambitions of becoming a global manufacturing hub.",
-            "ko": ""
-          },
-          {
-            "en": "Five years on, chip plants are under construction, assembly units have begun production and billions of dollars in fresh investment is flowing into the sector.",
+            "en": "Until now Deaf students and computer scientists have had to fingerspell out each word, of a sometimes complex technical language, letter by letter.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Chips, also known as semiconductors, are the backbone of all modern electronics - from smartphones to tablets and cars to computers. The AI race has significantly increased demand for certain advanced varieties that provide language models like ChatGPT with the compute power to train and process tens of thousands of simultaneous queries.",
+        "en": "A group of Deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, have developed the signs to give BSL users a greater voice in debates about AI's risks, regulation and future development.",
         "ko": "",
         "sentences": [
           {
-            "en": "Chips, also known as semiconductors, are the backbone of all modern electronics - from smartphones to tablets and cars to computers.",
-            "ko": ""
-          },
-          {
-            "en": "The AI race has significantly increased demand for certain advanced varieties that provide language models like ChatGPT with the compute power to train and process tens of thousands of simultaneous queries.",
+            "en": "A group of Deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, have developed the signs to give BSL users a greater voice in debates about AI's risks, regulation and future development.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: India's chipmaking ambitions are taking off, but the real challenge is ahead",
+      "글로벌 최신 소식: 'Deepfake' among 100 new AI terms developed for BSL users",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -793,7 +858,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "'Deepfake' among 100 new AI terms developed for BSL users",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1512,66 +1577,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_253986914728498026",
-    "title": "From floods to wildfires, how El Niño is driving severe weather around the world",
-    "subtitle": "The strongest El Niño on record is helping to drive extremes of weather around the world as Ben Rich explains....",
-    "speaker": "BBC Science",
-    "date": "2026-12-05",
-    "addedAt": "2026-12-05T19:47:44Z",
-    "category": "science",
+    "id": "auto_economy_675629173815194645",
+    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+    "subtitle": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics sa...",
+    "speaker": "BBC Business",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T20:42:11Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 84,
+    "wordCount": 98,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Ecuador has been hit by flooding rain as El Niño has gathered strength in the Pacific",
+        "en": "Inflation stayed at 3.6% in the year to November, bringing to an end four months of back to back rises.",
         "ko": "",
         "sentences": [
           {
-            "en": "Ecuador has been hit by flooding rain as El Niño has gathered strength in the Pacific",
+            "en": "Inflation stayed at 3.",
+            "ko": ""
+          },
+          {
+            "en": "6% in the year to November, bringing to an end four months of back to back rises.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The record-breaking strong El Niño in the Pacific is expected to peak this month or January, but its weather impacts are already being felt around the globe.",
+        "en": "Prices continued to rise at the same pace overall, despite sharp falls in petrol and diesel prices in November, the latest figure from the Office for National Statistics (ONS) showed.",
         "ko": "",
         "sentences": [
           {
-            "en": "The record-breaking strong El Niño in the Pacific is expected to peak this month or January, but its weather impacts are already being felt around the globe.",
+            "en": "Prices continued to rise at the same pace overall, despite sharp falls in petrol and diesel prices in November, the latest figure from the Office for National Statistics (ONS) showed.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Flooding rains have battered the Pacific coasts of South and North America, while drought and wildfires have gripped parts of Indonesia.",
+        "en": "Cheaper fuel helped temper overall price rises, making up for steeper increases in the cost of food and clothing, the ONS said.",
         "ko": "",
         "sentences": [
           {
-            "en": "Flooding rains have battered the Pacific coasts of South and North America, while drought and wildfires have gripped parts of Indonesia.",
+            "en": "Cheaper fuel helped temper overall price rises, making up for steeper increases in the cost of food and clothing, the ONS said.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "However, Australia - which might have expected hot and dry weather - experienced its wettest El Niño spring on record.",
+        "en": "The Bank of England will be looking closely at where prices were rising at it meets to decide whether to raise UK interest rates on Thursday.",
         "ko": "",
         "sentences": [
           {
-            "en": "However, Australia - which might have expected hot and dry weather - experienced its wettest El Niño spring on record.",
+            "en": "The Bank of England will be looking closely at where prices were rising at it meets to decide whether to raise UK interest rates on Thursday.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: From floods to wildfires, how El Niño is driving severe weather around the world",
+      "글로벌 최신 소식: UK inflation rate holds steady as cheaper fuel offsets higher food costs",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1579,7 +1648,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "From floods to wildfires, how El Niño is driving severe weather around the world",
+          "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2310,66 +2379,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_715763100936338516",
-    "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
-    "subtitle": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair....",
-    "speaker": "BBC Business",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-08T01:07:50Z",
-    "category": "economy",
+    "id": "auto_sports_53137363381136361",
+    "title": "Former tennis chief banned for 18 years for match-fixing",
+    "subtitle": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament sched...",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T20:42:12Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 104,
+    "wordCount": 99,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
+        "en": "Vladimir Jovanoski has been banned from tennis for 18 years for his role in match-fixing",
         "ko": "",
         "sentences": [
           {
-            "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
+            "en": "Vladimir Jovanoski has been banned from tennis for 18 years for his role in match-fixing",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+        "en": "A former chief executive of the Croatian Tennis Federation has been banned for 18 years for match-fixing - after he knowingly allocated wildcards at a tournament to facilitate corruption.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+            "en": "A former chief executive of the Croatian Tennis Federation has been banned for 18 years for match-fixing - after he knowingly allocated wildcards at a tournament to facilitate corruption.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
+        "en": "Vladimir Jovanoski played a central role in organising a World Tennis (formerly ITF) tournament in August 2023, despite knowing a criminal network was corrupting the event with his assistance.",
         "ko": "",
         "sentences": [
           {
-            "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
+            "en": "Vladimir Jovanoski played a central role in organising a World Tennis (formerly ITF) tournament in August 2023, despite knowing a criminal network was corrupting the event with his assistance.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
+        "en": "The International Tennis Integrity Agency (ITIA) found he agreed to give wildcards to players involved in the fixing and arranged the tournament schedule to facilitate it.",
         "ko": "",
         "sentences": [
           {
-            "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
+            "en": "The International Tennis Integrity Agency (ITIA) found he agreed to give wildcards to players involved in the fixing and arranged the tournament schedule to facilitate it.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+      "글로벌 최신 소식: Former tennis chief banned for 18 years for match-fixing",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2377,14 +2446,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+          "Former tennis chief banned for 18 years for match-fixing",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_538597681135114849",
@@ -2624,70 +2695,94 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
-    "id": "auto_sports_933033431718744636",
-    "title": "Kyrgios denies Cash claims of misogynistic abuse",
-    "subtitle": "Nick Kyrgios denies allegations by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" at a chari...",
-    "speaker": "BBC Tennis",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-08T01:07:51Z",
+    "id": "auto_sports_124418907783053166",
+    "title": "Introducing our 2026 MLB All-Prospect Team",
+    "subtitle": "Which minor leaguers stood out most this season? Let's go around the diamond....",
+    "speaker": "ESPN MLB",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T20:42:12Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 117,
+    "wordCount": 189,
     "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
+      "#MLB",
+      "#메이저리그",
+      "#야구소식"
     ],
     "paragraphs": [
       {
-        "en": "Nick Kyrgios won the Australian Open men's doubles title in 2022",
+        "en": "For the first time, I'm making an all-prospect team. The guidelines are to make it a realistic 26-man roster (13 position players, 13 pitchers) with each position on the diamond covered by choosing from true prospects (think at least a 40 FV) primarily based on their on-field performance with age vs. level considered heavily. So, you'll see lots of top prospects listed, but only those who had the best seasons.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nick Kyrgios won the Australian Open men's doubles title in 2022",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Former Wimbledon finalist Nick Kyrgios has denied allegations made by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" during a charity event in the Caribbean.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Former Wimbledon finalist Nick Kyrgios has denied allegations made by Pat Cash that he subjected a female tennis player to \"unprovoked misogynistic abuse\" during a charity event in the Caribbean.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Kyrgios and 1987 Wimbledon champion Cash were taking part in the Necker Cup in the British Virgin Islands, with Australian Cash telling The First Serve podcast that his compatriot delivered a \"drunken tirade of abuse\" towards a fellow player.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Kyrgios and 1987 Wimbledon champion Cash were taking part in the Necker Cup in the British Virgin Islands, with Australian Cash telling The First Serve podcast that his compatriot delivered a \"drunken tirade of abuse\" towards a fellow player.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Cash added: \"To hear of Nick's unprovoked misogynistic abuse towards a fellow player is concerning. We were all there in good spirits to raise money for a worthwhile charity; unfortunately, he ruined the occasion for many players.\"",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Cash added: \"To hear of Nick's unprovoked misogynistic abuse towards a fellow player is concerning.",
+            "en": "For the first time, I'm making an all-prospect team.",
             "ko": ""
           },
           {
-            "en": "We were all there in good spirits to raise money for a worthwhile charity; unfortunately, he ruined the occasion for many players.",
+            "en": "The guidelines are to make it a realistic 26-man roster (13 position players, 13 pitchers) with each position on the diamond covered by choosing from true prospects (think at least a 40 FV) primarily based on their on-field performance with age vs.",
+            "ko": ""
+          },
+          {
+            "en": "level considered heavily.",
+            "ko": ""
+          },
+          {
+            "en": "So, you'll see lots of top prospects listed, but only those who had the best seasons.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Rainiel Rodriguez, C, St. Louis Cardinals, age 19\nCaden Bodine, C, Tampa Bay Rays, age 23",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Rainiel Rodriguez, C, St.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "I have to carry two catchers, and these two made it easy; they're both among the top 50 prospects in baseball with loud offensive performances while being young for their levels. Rodriguez hit 27 home runs and just missed a 1.000 OPS while spending most of the year in Double-A, and he's still a teenager. Bodine was a 2025 first-rounder out of Coastal Carolina, but in his first full pro season he reached Triple-A, hitting 17 homers, stealing 10 bases and batting .342 with a minuscule 6% strikeout rate.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "I have to carry two catchers, and these two made it easy; they're both among the top 50 prospects in baseball with loud offensive performances while being young for their levels.",
+            "ko": ""
+          },
+          {
+            "en": "Rodriguez hit 27 home runs and just missed a 1.",
+            "ko": ""
+          },
+          {
+            "en": "000 OPS while spending most of the year in Double-A, and he's still a teenager.",
+            "ko": ""
+          },
+          {
+            "en": "Bodine was a 2025 first-rounder out of Coastal Carolina, but in his first full pro season he reached Triple-A, hitting 17 homers, stealing 10 bases and batting .",
+            "ko": ""
+          },
+          {
+            "en": "342 with a minuscule 6% strikeout rate.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Ralphy Velazquez, 1B, Cleveland Guardians, age 21\nJosiah Hartshorn, 1B/OF, Chicago Cubs, age 19",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Ralphy Velazquez, 1B, Cleveland Guardians, age 21\nJosiah Hartshorn, 1B/OF, Chicago Cubs, age 19",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Kyrgios denies Cash claims of misogynistic abuse",
+      "글로벌 최신 소식: Introducing our 2026 MLB All-Prospect Team",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2695,7 +2790,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Kyrgios denies Cash claims of misogynistic abuse",
+          "Introducing our 2026 MLB All-Prospect Team",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2703,87 +2798,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
-    "id": "auto_sports_1129342711996794464",
-    "title": "Kyrgios to return from doping ban on 12 December",
-    "subtitle": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 Decembe...",
-    "speaker": "BBC Tennis",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-04T12:37:25Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 80,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Nick Kyrgios has won one and lost three of his four singles matches this year",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nick Kyrgios has won one and lost three of his four singles matches this year",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 December.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nick Kyrgios is set to make his return from a doping ban at an inaugural state versus state competition in Melbourne on 12 December.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 31-year-old Australian was provisionally suspended on 4 August after testing positive for cocaine, before serving a one-month ban.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 31-year-old Australian was provisionally suspended on 4 August after testing positive for cocaine, before serving a one-month ban.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "He has been eligible to play again since 4 September, and will return to action at the  new Tennis Victoria Premier League.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "He has been eligible to play again since 4 September, and will return to action at the  new Tennis Victoria Premier League.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Kyrgios to return from doping ban on 12 December",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Kyrgios to return from doping ban on 12 December",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
+    "sportSubcat": "mlb",
+    "sportPriority": 2
   },
   {
     "id": "auto_sports_486780060132889319",
@@ -3055,6 +3071,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_808591634686500953",
+    "title": "Welsh teams 'not a serious option' to join Prem",
+    "subtitle": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T20:42:12Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 117,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Callum Sheedy's Cardiff and Ollie Lawrence's Bath played out an 11-try Champions Cup thriller on Saturday, with the English side prevailing 40-35",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Callum Sheedy's Cardiff and Ollie Lawrence's Bath played out an 11-try Champions Cup thriller on Saturday, with the English side prevailing 40-35",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Ospreys, Cardiff, Scarlets and Dragons currently play in the United Rugby Championship (URC), alongside teams from Scotland, Ireland, Italy and South Africa.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Ospreys, Cardiff, Scarlets and Dragons currently play in the United Rugby Championship (URC), alongside teams from Scotland, Ireland, Italy and South Africa.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "However, with the Prem seeking to expand to 12 teams for the 2029-30 season and the Welsh Rugby Union (WRU) attempting to cut its number of professional sides from four to three, converting the Prem into an Anglo-Welsh tournament has been raised as a possible solution to issues on both sides of the border.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "However, with the Prem seeking to expand to 12 teams for the 2029-30 season and the Welsh Rugby Union (WRU) attempting to cut its number of professional sides from four to three, converting the Prem into an Anglo-Welsh tournament has been raised as a possible solution to issues on both sides of the border.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Welsh teams 'not a serious option' to join Prem",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Welsh teams 'not a serious option' to join Prem",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_895778662330687597",
     "title": "Cherki's perfect response serves as reminder of magical talent",
     "subtitle": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach th...",
@@ -3122,88 +3216,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Cherki's perfect response serves as reminder of magical talent",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
-  },
-  {
-    "id": "auto_sports_435657530334245717",
-    "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-    "subtitle": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-14",
-    "addedAt": "2026-12-15T09:21:33Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 121,
-    "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "Take away Premier League leaders Arsenal – even they have struggled at times recently – and it is almost impossible to guess who is going to beat who this season.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Take away Premier League leaders Arsenal – even they have struggled at times recently – and it is almost impossible to guess who is going to beat who this season.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Hull's win against Tottenham on Monday moved them into the Premier League top six and means they are the only team in the top flight on a current winning run bigger than one. They have now won two on the trot.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Hull's win against Tottenham on Monday moved them into the Premier League top six and means they are the only team in the top flight on a current winning run bigger than one.",
-            "ko": ""
-          },
-          {
-            "en": "They have now won two on the trot.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In the previous game week, Chelsea were the only team going into the match on a two-match winning streak.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In the previous game week, Chelsea were the only team going into the match on a two-match winning streak.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Tigers' five-match unbeaten run, having been promoted last season, deserves immense credit but is another sign of the so-called Premier League big clubs having far from everything their own way.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Tigers' five-match unbeaten run, having been promoted last season, deserves immense credit but is another sign of the so-called Premier League big clubs having far from everything their own way.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
