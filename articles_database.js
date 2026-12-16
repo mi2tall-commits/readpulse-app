@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_425904220143323874",
+    "title": "Watch: Trying out South Korea's free official AI chatbot",
+    "subtitle": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-16T05:30:01Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 107,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "South Korea has just launched an official government-backed AI chatbot for anyone living in the country. It can help you book a holiday, purchase train tickets or call your friends.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "South Korea has just launched an official government-backed AI chatbot for anyone living in the country.",
+            "ko": ""
+          },
+          {
+            "en": "It can help you book a holiday, purchase train tickets or call your friends.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Watch: Trying out South Korea's free official AI chatbot. Video, 00:01:06Watch: Trying out South Korea's free official AI chatbot",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: Trying out South Korea's free official AI chatbot.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Up Next. How South Korea tackles cheating on its college exam. Video, 00:01:20How South Korea tackles cheating on its college exam",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "How South Korea tackles cheating on its college exam.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30. Video, 00:03:39Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Watch: Trying out South Korea's free official AI chatbot",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Watch: Trying out South Korea's free official AI chatbot",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_144902678713340689",
     "title": "Should India's bank customers be worried about their money?",
     "subtitle": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards....",
@@ -722,66 +803,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_366030309760262548",
-    "title": "Hits, misses and hidden gems - the games that made 2026",
-    "subtitle": "These are the games that caught our attention, and what they told us about the wider video game industry....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-06",
-    "addedAt": "2026-12-06T05:28:52Z",
-    "category": "tech",
+    "id": "auto_science_82688272314987614",
+    "title": "Europe votes to develop independent astronaut programme",
+    "subtitle": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX....",
+    "speaker": "BBC Science",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-16T05:30:01Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 90,
+    "wordCount": 108,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Pokémon Pokopia has sold more than 5 million copies, making it the third-best-selling game on the Switch 2",
+        "en": "The idea is to send European astronauts into space and eventually to the Moon independently of Nasa and SpaceX",
         "ko": "",
         "sentences": [
           {
-            "en": "Pokémon Pokopia has sold more than 5 million copies, making it the third-best-selling game on the Switch 2",
+            "en": "The idea is to send European astronauts into space and eventually to the Moon independently of Nasa and SpaceX",
             "ko": ""
           }
         ]
       },
       {
-        "en": "While Grand Theft Auto 6, which became the biggest entertainment launch in history last month, rightly dominated the conversation, it wasn't the only standout moment in 2026.",
+        "en": "European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.",
         "ko": "",
         "sentences": [
           {
-            "en": "While Grand Theft Auto 6, which became the biggest entertainment launch in history last month, rightly dominated the conversation, it wasn't the only standout moment in 2026.",
+            "en": "European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The last 12 months have been full of blockbusters and indie darlings, with some living up to expectations and others not quite hitting the mark.",
+        "en": "Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets.",
         "ko": "",
         "sentences": [
           {
-            "en": "The last 12 months have been full of blockbusters and indie darlings, with some living up to expectations and others not quite hitting the mark.",
+            "en": "Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Here are some that delighted us, surprised us, or told us something about the state of video games in 2026.",
+        "en": "On Tuesday, ministers said the aim is to give ESA \"autonomy\" - Europe currently depends on Nasa and Elon Musk's SpaceX for access to space, and has recently seen a number of its joint projects cancelled by its US counterparts.",
         "ko": "",
         "sentences": [
           {
-            "en": "Here are some that delighted us, surprised us, or told us something about the state of video games in 2026.",
+            "en": "On Tuesday, ministers said the aim is to give ESA \"autonomy\" - Europe currently depends on Nasa and Elon Musk's SpaceX for access to space, and has recently seen a number of its joint projects cancelled by its US counterparts.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Hits, misses and hidden gems - the games that made 2026",
+      "글로벌 최신 소식: Europe votes to develop independent astronaut programme",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -789,7 +870,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Hits, misses and hidden gems - the games that made 2026",
+          "Europe votes to develop independent astronaut programme",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1508,66 +1589,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_1011846078423559279",
-    "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-    "subtitle": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroo...",
-    "speaker": "BBC Science",
-    "date": "2026-12-04",
-    "addedAt": "2026-12-05T05:44:37Z",
-    "category": "science",
+    "id": "auto_economy_333752981930932059",
+    "title": "Tesco plans grocery deliveries by drone",
+    "subtitle": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries....",
+    "speaker": "BBC Business",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-16T05:30:01Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 97,
+    "wordCount": 99,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Sedona Fire District officials said crews were called to the Shangri-La crossing in Sedona, Arizona, at 17:30 local time on 2 December.",
+        "en": "A drone shown on a test run from the Chorley Tesco store going to a local fire station",
         "ko": "",
         "sentences": [
           {
-            "en": "Sedona Fire District officials said crews were called to the Shangri-La crossing in Sedona, Arizona, at 17:30 local time on 2 December.",
+            "en": "A drone shown on a test run from the Chorley Tesco store going to a local fire station",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Rescuers extended an aerial ladder from a fire truck to reach the stranded occupants, bringing them and their dog to safety.",
+        "en": "Tesco is planning to deliver groceries by drone to customers' homes in a trial in Lancashire.",
         "ko": "",
         "sentences": [
           {
-            "en": "Rescuers extended an aerial ladder from a fire truck to reach the stranded occupants, bringing them and their dog to safety.",
+            "en": "Tesco is planning to deliver groceries by drone to customers' homes in a trial in Lancashire.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "According to rescue officials, the driver of the vehicle attempted to navigate the flooded crossing when the car was swept off the roadway by rushing water.",
+        "en": "The UK's biggest retailer has submitted a planning application to Chorley Borough Council for a drone base at its Tesco Extra supermarket on the outskirts of the town.",
         "ko": "",
         "sentences": [
           {
-            "en": "According to rescue officials, the driver of the vehicle attempted to navigate the flooded crossing when the car was swept off the roadway by rushing water.",
+            "en": "The UK's biggest retailer has submitted a planning application to Chorley Borough Council for a drone base at its Tesco Extra supermarket on the outskirts of the town.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The rescue came amid heavy rain and thunderstorms moving across Arizona as part of a powerful storm system affecting the Southwest, according to the US National Weather Service.",
+        "en": "Orders would be flown directly to customers living within 3km of the store. The drones would carry packages weighing up to 1.25kg, with customers able to order items such as meal deals, milk, bread, fruit and medicines.",
         "ko": "",
         "sentences": [
           {
-            "en": "The rescue came amid heavy rain and thunderstorms moving across Arizona as part of a powerful storm system affecting the Southwest, according to the US National Weather Service.",
+            "en": "Orders would be flown directly to customers living within 3km of the store.",
+            "ko": ""
+          },
+          {
+            "en": "The drones would carry packages weighing up to 1.",
+            "ko": ""
+          },
+          {
+            "en": "25kg, with customers able to order items such as meal deals, milk, bread, fruit and medicines.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Two people and dog rescued from fast moving floodwaters in Arizona",
+      "글로벌 최신 소식: Tesco plans grocery deliveries by drone",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1575,7 +1664,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Two people and dog rescued from fast moving floodwaters in Arizona",
+          "Tesco plans grocery deliveries by drone",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2298,95 +2387,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_93116219729635084",
-    "title": "Will more budget airlines go bankrupt and ticket prices go up?",
-    "subtitle": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the  Middle East conflict....",
-    "speaker": "BBC Business",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-07T05:51:50Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 98,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Norse Atlantic Airways promised its passengers low-cost, no-frills travel from European cities across the Atlantic, as well as to Thailand and South Africa.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Norse Atlantic Airways promised its passengers low-cost, no-frills travel from European cities across the Atlantic, as well as to Thailand and South Africa.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "But despite having flown more than 5.5 million passengers in five years, it never made a full-year profit. In late November it suspended operations, before filing for bankruptcy.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "But despite having flown more than 5.",
-            "ko": ""
-          },
-          {
-            "en": "5 million passengers in five years, it never made a full-year profit.",
-            "ko": ""
-          },
-          {
-            "en": "In late November it suspended operations, before filing for bankruptcy.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The announcement came suddenly, leaving thousands of travellers stranded far from home and scrambling to make alternative arrangements.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The announcement came suddenly, leaving thousands of travellers stranded far from home and scrambling to make alternative arrangements.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Norse Atlantic is one of a handful of airlines to stop flying this year. Now experts are warning others could soon follow, while passengers \"inevitably\" face higher ticket prices.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Norse Atlantic is one of a handful of airlines to stop flying this year.",
-            "ko": ""
-          },
-          {
-            "en": "Now experts are warning others could soon follow, while passengers \"inevitably\" face higher ticket prices.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Will more budget airlines go bankrupt and ticket prices go up?",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Will more budget airlines go bankrupt and ticket prices go up?",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_538597681135114849",
     "title": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
     "subtitle": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open af...",
@@ -3055,6 +3055,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_895778662330687597",
+    "title": "Cherki's perfect response serves as reminder of magical talent",
+    "subtitle": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach th...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-16T05:30:02Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 113,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Rayan Cherki took his tally to 10 goals in all competitions this season",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Rayan Cherki took his tally to 10 goals in all competitions this season",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday night.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday night.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Manager Enzo Maresca made a huge statement by dropping Cherki for the Premier League trip to Arsenal on 29 November, and explained he made the decision because he \"didn't like how he was training\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manager Enzo Maresca made a huge statement by dropping Cherki for the Premier League trip to Arsenal on 29 November, and explained he made the decision because he \"didn't like how he was training\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The 23-year-old has seemingly improved his workrate since and has made two appearances from the bench against Brentford and Barcelona, but was handed a start in the Carabao Cup quarter-final thrashing of Bradford City.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The 23-year-old has seemingly improved his workrate since and has made two appearances from the bench against Brentford and Barcelona, but was handed a start in the Carabao Cup quarter-final thrashing of Bradford City.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Cherki's perfect response serves as reminder of magical talent",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Cherki's perfect response serves as reminder of magical talent",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_435657530334245717",
     "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
     "subtitle": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?...",
@@ -3137,73 +3215,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_486618101458991264",
-    "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-    "subtitle": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-13",
-    "addedAt": "2026-12-14T03:06:21Z",
-    "category": "sports",
+    "id": "auto_culture_575933602154256221",
+    "title": "Clare Balding named as new Desert Island Discs presenter",
+    "subtitle": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-15",
+    "addedAt": "2026-12-16T05:30:02Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 108,
+    "wordCount": 103,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Man Utd stay in relegation zone after defeat to bottom side Palace",
+        "en": "Clare Balding has been announced as the new presenter of BBC Radio 4's Desert Island Discs.",
         "ko": "",
         "sentences": [
           {
-            "en": "Man Utd stay in relegation zone after defeat to bottom side Palace",
+            "en": "Clare Balding has been announced as the new presenter of BBC Radio 4's Desert Island Discs.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nine minutes into the second half of Manchester United's latest Premier League defeat, Crystal Palace booted a ball high away from their penalty area.",
+        "en": "The sports presenter will take over in January following Lauren Laverne's announcement last week that she was stepping down after eight years as host.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nine minutes into the second half of Manchester United's latest Premier League defeat, Crystal Palace booted a ball high away from their penalty area.",
+            "en": "The sports presenter will take over in January following Lauren Laverne's announcement last week that she was stepping down after eight years as host.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Harry Maguire advanced, eyes on the ball as it dropped just inside the home half. Ayden Heaven did the same, moving to his right. Palace's Yeremy Pino was a couple of yards off but sensed what might happen and kept running, just in case the ball ended up bouncing into the visitors' half.",
+        "en": "Balding, 55,  said in a statement: \"Desert Island Discs is the holy grail of radio, a beloved institution, a BBC treasure and I am so honoured to be asked to look after it.\"",
         "ko": "",
         "sentences": [
           {
-            "en": "Harry Maguire advanced, eyes on the ball as it dropped just inside the home half.",
-            "ko": ""
-          },
-          {
-            "en": "Ayden Heaven did the same, moving to his right.",
-            "ko": ""
-          },
-          {
-            "en": "Palace's Yeremy Pino was a couple of yards off but sensed what might happen and kept running, just in case the ball ended up bouncing into the visitors' half.",
+            "en": "Balding, 55,  said in a statement: \"Desert Island Discs is the holy grail of radio, a beloved institution, a BBC treasure and I am so honoured to be asked to look after it.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "As it happened, Heaven got there first and headed it forwards, and a split second later, Maguire headed him.",
+        "en": "The star, who recently presented Sports Personality of the Year, appeared as a guest on Desert Island Discs back in 2013 when she was cast away by then-presenter Kirsty Young.",
         "ko": "",
         "sentences": [
           {
-            "en": "As it happened, Heaven got there first and headed it forwards, and a split second later, Maguire headed him.",
+            "en": "The star, who recently presented Sports Personality of the Year, appeared as a guest on Desert Island Discs back in 2013 when she was cast away by then-presenter Kirsty Young.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "글로벌 최신 소식: Clare Balding named as new Desert Island Discs presenter",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3211,16 +3282,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+          "Clare Balding named as new Desert Island Discs presenter",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_281730919613524849",
@@ -3915,83 +3984,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_1035790507663468381",
-    "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-    "subtitle": "The BBC sits down on set with the stars of the new Harry Potter TV series....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-07T05:51:52Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 106,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "After 12-year-old Dominic McLaughlin was cast as Harry, Daniel Radcliffe sent him a letter saying: \"I had a great time, but I hope you have an even better time\"",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "After 12-year-old Dominic McLaughlin was cast as Harry, Daniel Radcliffe sent him a letter saying: \"I had a great time, but I hope you have an even better time\"",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "A quarter of a century after the first Harry Potter film and almost 30 years after the publication of the first book, the story of the world's most famous wizard is being told again.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "A quarter of a century after the first Harry Potter film and almost 30 years after the publication of the first book, the story of the world's most famous wizard is being told again.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Each of JK Rowling's seven stories are being turned into their own TV series, starting with The Philosopher's Stone.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Each of JK Rowling's seven stories are being turned into their own TV series, starting with The Philosopher's Stone.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The first two episodes will be available to stream worldwide at exactly the same time on HBO Max, from 08:00 (GMT) on Christmas Day.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The first two episodes will be available to stream worldwide at exactly the same time on HBO Max, from 08:00 (GMT) on Christmas Day.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
           "Historical retrospective",
           "Unrelated general weather"
         ],
