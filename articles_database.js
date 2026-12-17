@@ -791,6 +791,91 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_731227235871395205",
+    "title": "Why it matters that 2026 will become UK's warmest year on record",
+    "subtitle": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead...",
+    "speaker": "BBC Science",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T17:33:43Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 104,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "After the hottest summer on record in the UK, it may not come as a huge surprise that the Met Office has announced 2026 will be the warmest ever recorded, according to its provisional figures.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "After the hottest summer on record in the UK, it may not come as a huge surprise that the Met Office has announced 2026 will be the warmest ever recorded, according to its provisional figures.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "With the exception of January and November, every month was warmer than average.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "With the exception of January and November, every month was warmer than average.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "For England, 2026 is expected to be around 0.4C warmer than the previous warmest year.  That may not sound like much but it is a significant margin for meteorologists like us.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "For England, 2026 is expected to be around 0.",
+            "ko": ""
+          },
+          {
+            "en": "4C warmer than the previous warmest year.",
+            "ko": ""
+          },
+          {
+            "en": "That may not sound like much but it is a significant margin for meteorologists like us.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Wales is also expected to exceed its previous high with Scotland and Northern Ireland on track to have one of their top ten warmest years.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Wales is also expected to exceed its previous high with Scotland and Northern Ireland on track to have one of their top ten warmest years.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Why it matters that 2026 will become UK's warmest year on record",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Why it matters that 2026 will become UK's warmest year on record",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_644810748910041202",
     "title": "2026 will be warmest year ever for UK, Met Office says",
     "subtitle": "This year is expected to beat the record average annual temperature for the second year in a row....",
@@ -1491,83 +1576,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Scotland's climate risk outpacing preparedness, advisors warn",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_122109660854225668",
-    "title": "Why are data centres such a big deal in Scotland?",
-    "subtitle": "At least 23 huge data centres are planned in Scotland, causing significant concern for campaigners....",
-    "speaker": "BBC Science",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-08T01:07:49Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 99,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Every time you ask ChatGPT a question, read a Google summary or make an online bank payment, a data centre is working behind the scenes.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Every time you ask ChatGPT a question, read a Google summary or make an online bank payment, a data centre is working behind the scenes.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Now Scotland is part of a global race to build many more of them - on a massive scale.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Now Scotland is part of a global race to build many more of them - on a massive scale.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The explosion in artificial intelligence (AI) over the past few years has seen tech firms scrambling to build new  \"hyperscale\" data centres, including some which would rank among the biggest in the world.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The explosion in artificial intelligence (AI) over the past few years has seen tech firms scrambling to build new  \"hyperscale\" data centres, including some which would rank among the biggest in the world.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Supporters say they are vital for the future and could bring billions of pounds in investment, as well as thousands of jobs.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Supporters say they are vital for the future and could bring billions of pounds in investment, as well as thousands of jobs.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Why are data centres such a big deal in Scotland?",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Why are data centres such a big deal in Scotland?",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3063,6 +3071,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_39799230216857169",
+    "title": "McIlroy goes close to hole-in-one with putter",
+    "subtitle": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T17:33:46Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 103,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Rory McIlroy is renowned for having his fair collection of spectacular shots in his locker.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Rory McIlroy is renowned for having his fair collection of spectacular shots in his locker.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Trademark long drives are a part and parcel of the six-time major winner's game, but almost holing a 150-yard tee-shot with a putter is on a different level, even for the prodigiously talented back-to-back Masters champion.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Trademark long drives are a part and parcel of the six-time major winner's game, but almost holing a 150-yard tee-shot with a putter is on a different level, even for the prodigiously talented back-to-back Masters champion.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The 37-year-old from Northern Ireland was participating in the Optum Golf Channel Games in Jupiter, Florida on Wednesday when he went close to achieving a remarkable ace.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The 37-year-old from Northern Ireland was participating in the Optum Golf Channel Games in Jupiter, Florida on Wednesday when he went close to achieving a remarkable ace.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It happened during the skills competition's \"14-Club Challenge\", in which players from two teams draw a club from a single bag in a closest-to-the-pin competition.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It happened during the skills competition's \"14-Club Challenge\", in which players from two teams draw a club from a single bag in a closest-to-the-pin competition.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: McIlroy goes close to hole-in-one with putter",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "McIlroy goes close to hole-in-one with putter",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_1010950580830680205",
     "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
     "subtitle": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-fina...",
@@ -3134,84 +3220,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
-  },
-  {
-    "id": "auto_sports_808591634686500953",
-    "title": "Welsh teams 'not a serious option' to join Prem",
-    "subtitle": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-16",
-    "addedAt": "2026-12-16T20:42:12Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 117,
-    "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "Callum Sheedy's Cardiff and Ollie Lawrence's Bath played out an 11-try Champions Cup thriller on Saturday, with the English side prevailing 40-35",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Callum Sheedy's Cardiff and Ollie Lawrence's Bath played out an 11-try Champions Cup thriller on Saturday, with the English side prevailing 40-35",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Ospreys, Cardiff, Scarlets and Dragons currently play in the United Rugby Championship (URC), alongside teams from Scotland, Ireland, Italy and South Africa.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Ospreys, Cardiff, Scarlets and Dragons currently play in the United Rugby Championship (URC), alongside teams from Scotland, Ireland, Italy and South Africa.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "However, with the Prem seeking to expand to 12 teams for the 2029-30 season and the Welsh Rugby Union (WRU) attempting to cut its number of professional sides from four to three, converting the Prem into an Anglo-Welsh tournament has been raised as a possible solution to issues on both sides of the border.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "However, with the Prem seeking to expand to 12 teams for the 2029-30 season and the Welsh Rugby Union (WRU) attempting to cut its number of professional sides from four to three, converting the Prem into an Anglo-Welsh tournament has been raised as a possible solution to issues on both sides of the border.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Welsh teams 'not a serious option' to join Prem",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Welsh teams 'not a serious option' to join Prem",
           "Historical retrospective",
           "Unrelated general weather"
         ],
