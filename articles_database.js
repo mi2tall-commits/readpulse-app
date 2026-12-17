@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_2938481678555652",
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "subtitle": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T04:23:38Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 111,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It is likely to intensify scrutiny of Huang weeks after he was reinstated as the AI giant's chief executive after resigning in November amid revelations of an affair with an alleged Chinese spy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It is likely to intensify scrutiny of Huang weeks after he was reinstated as the AI giant's chief executive after resigning in November amid revelations of an affair with an alleged Chinese spy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The additional sexual encounters were first reported by the New York Times, external and then by other US media outlets and Reuters.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The additional sexual encounters were first reported by the New York Times, external and then by other US media outlets and Reuters.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The timing of the relationships are unclear, but Huang's spokesperson said his testimony at other committees that he'd not had any other affairs with foreign nationals after January 2023 was accurate.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The timing of the relationships are unclear, but Huang's spokesperson said his testimony at other committees that he'd not had any other affairs with foreign nationals after January 2023 was accurate.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_907134733652224101",
     "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
     "subtitle": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause....",
@@ -714,66 +791,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_715763100936338516",
-    "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
-    "subtitle": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-08T01:07:48Z",
-    "category": "tech",
+    "id": "auto_science_644810748910041202",
+    "title": "2026 will be warmest year ever for UK, Met Office says",
+    "subtitle": "This year is expected to beat the record average annual temperature for the second year in a row....",
+    "speaker": "BBC Science",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T04:23:39Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 104,
+    "wordCount": 82,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
+        "en": "There were 1350 wildfires across England and Wales in 2026, including near Ebbw Vale in August (pictured)",
         "ko": "",
         "sentences": [
           {
-            "en": "Tim Teter is Nvidia's top lawyer and has become a crucial witness as lawmakers dig into the company's operations.",
+            "en": "There were 1350 wildfires across England and Wales in 2026, including near Ebbw Vale in August (pictured)",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+        "en": "The Met Office has said 2026 will be the warmest year on record for the UK.",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia's top lawyer said he did not know about Jensen Huang's affair with an alleged Chinese spy until it was reported in the media, adding that finding out that way was \"not good\".",
+            "en": "The Met Office has said 2026 will be the warmest year on record for the UK.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
+        "en": "Based on provisional figures, external, this year will beat the record set in 2025, making it the second year in a row that it has been broken.",
         "ko": "",
         "sentences": [
           {
-            "en": "Tim Teter, who has worked for Nvidia for a decade, was questioned for several hours last week by a Congressional committee just one day after his boss, Huang, had done the same.",
+            "en": "Based on provisional figures, external, this year will beat the record set in 2025, making it the second year in a row that it has been broken.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
+        "en": "England, in particular, has seen significantly higher temperatures than average - Met Office scientists have said its previous record would be \"smashed\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Teter's testimony contradicted or weakened various parts of Huang's own appearance, including undermining his explanations and at times vague answers.",
+            "en": "England, in particular, has seen significantly higher temperatures than average - Met Office scientists have said its previous record would be \"smashed\".",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+      "글로벌 최신 소식: 2026 will be warmest year ever for UK, Met Office says",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -781,7 +858,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+          "2026 will be warmest year ever for UK, Met Office says",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1500,66 +1577,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_1013210130083909133",
-    "title": "Five celestial events to look out for this winter",
-    "subtitle": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter....",
-    "speaker": "BBC Science",
-    "date": "2026-12-06",
-    "addedAt": "2026-12-06T05:28:53Z",
-    "category": "science",
+    "id": "auto_economy_983688145576094352",
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "subtitle": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on....",
+    "speaker": "BBC Business",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T04:23:39Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 83,
+    "wordCount": 99,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Long, dark winter nights in the northern hemisphere can provide the best conditions for observing what is going on in the night sky.",
+        "en": "The Bank of England will reveal later if it will raise or hold interest rates in what is expected to be a knife-edge decision.",
         "ko": "",
         "sentences": [
           {
-            "en": "Long, dark winter nights in the northern hemisphere can provide the best conditions for observing what is going on in the night sky.",
+            "en": "The Bank of England will reveal later if it will raise or hold interest rates in what is expected to be a knife-edge decision.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "As we head further into meteorological winter, there is plenty to look out for in the skies above the UK.",
+        "en": "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.",
         "ko": "",
         "sentences": [
           {
-            "en": "As we head further into meteorological winter, there is plenty to look out for in the skies above the UK.",
+            "en": "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.",
+            "ko": ""
+          },
+          {
+            "en": "25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "You can expect a raft of meteor showers, multiple supermoons and an appearance by Comet 2P/Encke.",
+        "en": "But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.",
         "ko": "",
         "sentences": [
           {
-            "en": "You can expect a raft of meteor showers, multiple supermoons and an appearance by Comet 2P/Encke.",
+            "en": "But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Of course getting to enjoy them generally depends on clear weather conditions so keep checking the viewing potential where you live at BBC Weather.",
+        "en": "The decision, which is expected to split rate-setters whichever way it goes, will be announced at midday.",
         "ko": "",
         "sentences": [
           {
-            "en": "Of course getting to enjoy them generally depends on clear weather conditions so keep checking the viewing potential where you live at BBC Weather.",
+            "en": "The decision, which is expected to split rate-setters whichever way it goes, will be announced at midday.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Five celestial events to look out for this winter",
+      "글로벌 최신 소식: Interest rate vote on knife-edge ahead of decision",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1567,7 +1648,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Five celestial events to look out for this winter",
+          "Interest rate vote on knife-edge ahead of decision",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2302,83 +2383,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_591584317180635302",
-    "title": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-    "subtitle": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia....",
-    "speaker": "BBC Business",
-    "date": "2026-12-08",
-    "addedAt": "2026-12-08T22:58:25Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 105,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Two men have been indicted by the US DOJ for illegally diverting Nvidia computer chips to China.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Two men have been indicted by the US DOJ for illegally diverting Nvidia computer chips to China.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Nvidia computer chips were illegally sent on to China by an executive working for the Singaporean firm Megaspeed, according to a new legal filing.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia computer chips were illegally sent on to China by an executive working for the Singaporean firm Megaspeed, according to a new legal filing.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The US Department of Justice on Tuesday said a tech executive from China worked to get computer servers containing some of Nvidia's chips into the country in violation of US export restrictions.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Megaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Megaspeed is the firm at the heart of the ongoing scandal surrounding Nvidia's chief executive, Jensen Huang, who had an affair with a Megaspeed executive suspected of being a Chinese intelligence asset.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_53137363381136361",
     "title": "Former tennis chief banned for 18 years for match-fixing",
     "subtitle": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament sched...",
@@ -2695,6 +2699,101 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
+    "id": "auto_sports_155518599370125198",
+    "title": "State of the NL West: Is Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
+    "subtitle": "As our weeklong series continues, we dive into a division that has been won by L.A. 13 of the past 14 years....",
+    "speaker": "ESPN MLB",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T04:23:40Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 114,
+    "keywords": [
+      "#MLB",
+      "#메이저리그",
+      "#야구소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "The Los Angeles Dodgers looked broken when their season came to a crashing halt in the middle of October.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Los Angeles Dodgers looked broken when their season came to a crashing halt in the middle of October.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Their hitters seemed old. Their best player, Shohei Ohtani, appeared to be worn out. Their resolve felt unsteady.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Their hitters seemed old.",
+            "ko": ""
+          },
+          {
+            "en": "Their best player, Shohei Ohtani, appeared to be worn out.",
+            "ko": ""
+          },
+          {
+            "en": "Their resolve felt unsteady.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Suddenly, there was widespread belief that the Dodgers' dynasty had essentially ended. The architect, Dodgers president of baseball operations Andrew Friedman, was asked about that during his end-of-season news conference.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Suddenly, there was widespread belief that the Dodgers' dynasty had essentially ended.",
+            "ko": ""
+          },
+          {
+            "en": "The architect, Dodgers president of baseball operations Andrew Friedman, was asked about that during his end-of-season news conference.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "For the past three years, the Dodgers dominated the sport in a way few teams ever have, spending lavishly while becoming the first team in a quarter century to win back-to-back championships. League officials practically sold their salary cap proposal around the idea of taking them down.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "For the past three years, the Dodgers dominated the sport in a way few teams ever have, spending lavishly while becoming the first team in a quarter century to win back-to-back championships.",
+            "ko": ""
+          },
+          {
+            "en": "League officials practically sold their salary cap proposal around the idea of taking them down.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: State of the NL West: Is Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "State of the NL West: Is Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "mlb",
+    "sportPriority": 2
+  },
+  {
     "id": "auto_sports_124418907783053166",
     "title": "Introducing our 2026 MLB All-Prospect Team",
     "subtitle": "Which minor leaguers stood out most this season? Let's go around the diamond....",
@@ -2791,113 +2890,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Introducing our 2026 MLB All-Prospect Team",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "mlb",
-    "sportPriority": 2
-  },
-  {
-    "id": "auto_sports_486780060132889319",
-    "title": "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
-    "subtitle": "Next best move for Mets? Best free agency timing? We have a yearbook's worth of awards for the top free agents....",
-    "speaker": "ESPN MLB",
-    "date": "2026-11-26",
-    "addedAt": "2026-11-28T05:58:31Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 189,
-    "keywords": [
-      "#MLB",
-      "#메이저리그",
-      "#야구소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "We still have a week left of potential chaos before the expected lockout freezes all moves, so while we still have time, let's dig in to the MLB offseason with our annual free agent superlatives.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "We still have a week left of potential chaos before the expected lockout freezes all moves, so while we still have time, let's dig in to the MLB offseason with our annual free agent superlatives.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Not included: Tarik Skubal, the most superlative in this class. He's headed to the New York Mets, who will pay him, Juan Soto and Bo Bichette about the same as what the Milwaukee Brewers paid for their entire World Series-winning roster in 2026.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Not included: Tarik Skubal, the most superlative in this class.",
-            "ko": ""
-          },
-          {
-            "en": "He's headed to the New York Mets, who will pay him, Juan Soto and Bo Bichette about the same as what the Milwaukee Brewers paid for their entire World Series-winning roster in 2026.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In a weak year for position players, the top two are similar-looking outfielders: Suzuki and Randy Arozarena. Both will be entering their age-32 seasons, are coming off their best seasons (5.1 WAR for Suzuki, 5.7 for Arozarena), hit right-handed, received qualifying offers and are projected to receive four-year, $90 million contracts.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In a weak year for position players, the top two are similar-looking outfielders: Suzuki and Randy Arozarena.",
-            "ko": ""
-          },
-          {
-            "en": "Both will be entering their age-32 seasons, are coming off their best seasons (5.",
-            "ko": ""
-          },
-          {
-            "en": "1 WAR for Suzuki, 5.",
-            "ko": ""
-          },
-          {
-            "en": "7 for Arozarena), hit right-handed, received qualifying offers and are projected to receive four-year, $90 million contracts.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Among the teams possibly looking for a corner outfielder: the Philadelphia Phillies (25th in OPS from their corner outfielders), Baltimore Orioles (26th), Toronto Blue Jays (27th), Houston Astros (30th) and San Diego Padres (17th, but they would move Fernando Tatis Jr. to second base). The Seattle Mariners might look to replace Arozarena with Suzuki. Which one would you rather have?",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Among the teams possibly looking for a corner outfielder: the Philadelphia Phillies (25th in OPS from their corner outfielders), Baltimore Orioles (26th), Toronto Blue Jays (27th), Houston Astros (30th) and San Diego Padres (17th, but they would move Fernando Tatis Jr.",
-            "ko": ""
-          },
-          {
-            "en": "to second base).",
-            "ko": ""
-          },
-          {
-            "en": "The Seattle Mariners might look to replace Arozarena with Suzuki.",
-            "ko": ""
-          },
-          {
-            "en": "Which one would you rather have?",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Superlatives for this MLB free agent class, from Brandon Lowe to Kevin Gausman",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3071,6 +3063,88 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_1010950580830680205",
+    "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+    "subtitle": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-fina...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-16",
+    "addedAt": "2026-12-17T04:23:41Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 119,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Trey Nyoni scored his second Liverpool goal and his first at Anfield",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Trey Nyoni scored his second Liverpool goal and his first at Anfield",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It was the kind of goal that most Liverpool players dream of - dancing past three players before finding the back of the net in front of the Kop.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It was the kind of goal that most Liverpool players dream of - dancing past three players before finding the back of the net in front of the Kop.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Trey Nyoni is having a breakout season at Liverpool but, under the lights, the 19-year-old had his first real Anfield moment as the rampant Reds powered past Bournemouth and into the Carabao Cup semi-finals.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Trey Nyoni is having a breakout season at Liverpool but, under the lights, the 19-year-old had his first real Anfield moment as the rampant Reds powered past Bournemouth and into the Carabao Cup semi-finals.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "With Liverpool leading 3-0, Nyoni picked up the ball on the edge of the box. His first touch saw him go past Rayan and then Ryan Christie and Tyler Adams, before side-footing the ball into the bottom corner to the acclaim of the Kop.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "With Liverpool leading 3-0, Nyoni picked up the ball on the edge of the box.",
+            "ko": ""
+          },
+          {
+            "en": "His first touch saw him go past Rayan and then Ryan Christie and Tyler Adams, before side-footing the ball into the bottom corner to the acclaim of the Kop.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: 'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_808591634686500953",
     "title": "Welsh teams 'not a serious option' to join Prem",
     "subtitle": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor....",
@@ -3149,65 +3223,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_895778662330687597",
-    "title": "Cherki's perfect response serves as reminder of magical talent",
-    "subtitle": "After a spell on the sidelines, Rayan Cherki showcased his talent as holders Manchester City swept Bradford City aside to reach th...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-15",
-    "addedAt": "2026-12-16T05:30:02Z",
-    "category": "sports",
+    "id": "auto_culture_975789936933057197",
+    "title": "Robert Pattinson will be 'a rock star James Bond', director says",
+    "subtitle": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\"....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-17T04:23:41Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 113,
+    "wordCount": 108,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Rayan Cherki took his tally to 10 goals in all competitions this season",
+        "en": "Robert Pattinson will be \"a rock star James Bond\", the director of the next film in the 007 franchise has said.",
         "ko": "",
         "sentences": [
           {
-            "en": "Rayan Cherki took his tally to 10 goals in all competitions this season",
+            "en": "Robert Pattinson will be \"a rock star James Bond\", the director of the next film in the 007 franchise has said.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday night.",
+        "en": "Denis Villeneuve told the BBC that one of the reasons he chose the British actor for the 26th Bond film was his \"extraordinary ability to bring humour and unexpected moments with lines\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Rayan Cherki has been more accustomed to warming the bench than gracing the pitch in recent weeks but the mercurial Frenchman served a timely reminder of his undoubted talent on Tuesday night.",
+            "en": "Denis Villeneuve told the BBC that one of the reasons he chose the British actor for the 26th Bond film was his \"extraordinary ability to bring humour and unexpected moments with lines\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manager Enzo Maresca made a huge statement by dropping Cherki for the Premier League trip to Arsenal on 29 November, and explained he made the decision because he \"didn't like how he was training\".",
+        "en": "Pattinson is known for films such as Twilight and The Batman and he has said that being cast as the new Bond \"doesn't feel real yet\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Manager Enzo Maresca made a huge statement by dropping Cherki for the Premier League trip to Arsenal on 29 November, and explained he made the decision because he \"didn't like how he was training\".",
+            "en": "Pattinson is known for films such as Twilight and The Batman and he has said that being cast as the new Bond \"doesn't feel real yet\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The 23-year-old has seemingly improved his workrate since and has made two appearances from the bench against Brentford and Barcelona, but was handed a start in the Carabao Cup quarter-final thrashing of Bradford City.",
+        "en": "The next film in the spy franchise will be written by Steven Knight, whose TV credits include Peaky Blinders and House of Guinness, and films including Locke and Serenity.",
         "ko": "",
         "sentences": [
           {
-            "en": "The 23-year-old has seemingly improved his workrate since and has made two appearances from the bench against Brentford and Barcelona, but was handed a start in the Carabao Cup quarter-final thrashing of Bradford City.",
+            "en": "The next film in the spy franchise will be written by Steven Knight, whose TV credits include Peaky Blinders and House of Guinness, and films including Locke and Serenity.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Cherki's perfect response serves as reminder of magical talent",
+      "글로벌 최신 소식: Robert Pattinson will be 'a rock star James Bond', director says",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3215,16 +3290,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Cherki's perfect response serves as reminder of magical talent",
+          "Robert Pattinson will be 'a rock star James Bond', director says",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_575933602154256221",
@@ -3919,83 +3992,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Lauren Laverne to step down as Desert Island Discs host",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_1099511392534379680",
-    "title": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-    "subtitle": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-07",
-    "addedAt": "2026-12-08T01:07:55Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 83,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Snubs and surprises from this year's Golden Globe nominations",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Snubs and surprises from this year's Golden Globe nominations",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Christopher Nolan's film epic The Odyssey leads the race for the Golden Globes with nine nominations, as Hollywood's awards season gets fully under way.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Christopher Nolan's film epic The Odyssey leads the race for the Golden Globes with nine nominations, as Hollywood's awards season gets fully under way.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Odyssey's nominations include best drama film, best director, best lead actor for Matt Damon and best supporting actress nods for Anne Hathaway and British star Samantha Morton.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Odyssey's nominations include best drama film, best director, best lead actor for Matt Damon and best supporting actress nods for Anne Hathaway and British star Samantha Morton.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Olivia Wilde's comedy-drama The Invite and Spanish gay war epic La Bola Negra are hot on its heels with seven nominations apiece.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Olivia Wilde's comedy-drama The Invite and Spanish gay war epic La Bola Negra are hot on its heels with seven nominations apiece.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
           "Historical retrospective",
           "Unrelated general weather"
         ],
