@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_496492086955077422",
+    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+    "subtitle": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-18T17:16:55Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 109,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But High Court judges handed down a ruling in Ofcom's favour on Friday, concluding it was within the regulator's powers to issue such a fine and recover costs of running its regime through fees based on a firm's worldwide revenue.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But High Court judges handed down a ruling in Ofcom's favour on Friday, concluding it was within the regulator's powers to issue such a fine and recover costs of running its regime through fees based on a firm's worldwide revenue.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "A Meta spokesperson said the company was \"disappointed by the outcome\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "A Meta spokesperson said the company was \"disappointed by the outcome\".",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_2938481678555652",
     "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
     "subtitle": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive....",
@@ -714,66 +791,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_51360873998454149",
-    "title": "World on borrowed time with AI safety, Microsoft warns",
-    "subtitle": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-08",
-    "addedAt": "2026-12-08T22:58:25Z",
-    "category": "tech",
+    "id": "auto_science_645833808549736191",
+    "title": "Eight people die as floods hit Tanzania's main city",
+    "subtitle": "Weather agencies have warned that more rainfall is expected in the country in the coming days....",
+    "speaker": "BBC Science",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-18T17:16:55Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 104,
+    "wordCount": 81,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Watch: 'Are we going to wait for something catastrophic to happen?' - Microsoft boss on AI",
+        "en": "Homes were submerged as heavy rainfall hit parts of Dar es Salaam this week",
         "ko": "",
         "sentences": [
           {
-            "en": "Watch: 'Are we going to wait for something catastrophic to happen?",
+            "en": "Homes were submerged as heavy rainfall hit parts of Dar es Salaam this week",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.",
+        "en": "Eight people have died after days of heavy rainfall and flooding this week in parts of Tanzania, authorities say.",
         "ko": "",
         "sentences": [
           {
-            "en": "Microsoft is calling for urgent global action to reduce the risks posed by AI, warning the BBC that, unchecked, the tech could cause problems such as a cyber-attack on a city's water supply as soon as 2027.",
+            "en": "Eight people have died after days of heavy rainfall and flooding this week in parts of Tanzania, authorities say.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "This year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.",
+        "en": "The floods affected several parts of the country's main city Dar es Salaam as well as the neighbouring Coast Region and disrupted transport and business activities.",
         "ko": "",
         "sentences": [
           {
-            "en": "This year has seen concerns about AI rapidly escalate, with fears it could break the encryption that protects data online, fuel a new wave of damaging cyber-attacks or even end humanity itself.",
+            "en": "The floods affected several parts of the country's main city Dar es Salaam as well as the neighbouring Coast Region and disrupted transport and business activities.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The leading AI firms have indicated they favour tighter regulation but US President Donald Trump has dismissed the idea.",
+        "en": "Dar es Salaam Regional Commissioner Albert Chalamila reported five deaths in a statement on Wednesday, while police confirmed three more on Friday.",
         "ko": "",
         "sentences": [
           {
-            "en": "The leading AI firms have indicated they favour tighter regulation but US President Donald Trump has dismissed the idea.",
+            "en": "Dar es Salaam Regional Commissioner Albert Chalamila reported five deaths in a statement on Wednesday, while police confirmed three more on Friday.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: World on borrowed time with AI safety, Microsoft warns",
+      "글로벌 최신 소식: Eight people die as floods hit Tanzania's main city",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -781,7 +858,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "World on borrowed time with AI safety, Microsoft warns",
+          "Eight people die as floods hit Tanzania's main city",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1504,70 +1581,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_761795658097540547",
-    "title": "Elephant grave offers rare glimpse into life of early humans",
-    "subtitle": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans....",
-    "speaker": "BBC Science",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-10T02:12:55Z",
-    "category": "science",
+    "id": "auto_economy_927067606797419358",
+    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+    "subtitle": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found....",
+    "speaker": "BBC Business",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-18T17:16:56Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
     "wordCount": 99,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Archaeologists excavate an elephant skeleton in the Afar region of Ethiopia",
+        "en": "Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, according to provisional findings by the competition regulator.",
         "ko": "",
         "sentences": [
           {
-            "en": "Archaeologists excavate an elephant skeleton in the Afar region of Ethiopia",
+            "en": "Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, according to provisional findings by the competition regulator.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A trove of elephant bones has revealed the grisly secrets of our early relatives, who used stone tools to butcher and dine on the spoils of a huge elephant, more than 2.5 million years ago.",
+        "en": "The Competition and Markets Authority (CMA) said an investigation found bids were rigged \"on a massive scale\", affecting more than 1,100 tenders, including work on care homes, universities, shopping centres and housing.",
         "ko": "",
         "sentences": [
           {
-            "en": "A trove of elephant bones has revealed the grisly secrets of our early relatives, who used stone tools to butcher and dine on the spoils of a huge elephant, more than 2.",
-            "ko": ""
-          },
-          {
-            "en": "5 million years ago.",
+            "en": "The Competition and Markets Authority (CMA) said an investigation found bids were rigged \"on a massive scale\", affecting more than 1,100 tenders, including work on care homes, universities, shopping centres and housing.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "According to archaeologists, the discovery in Ethiopia is the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
+        "en": "Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said.",
         "ko": "",
         "sentences": [
           {
-            "en": "According to archaeologists, the discovery in Ethiopia is the earliest evidence of elephant butchery in Africa, pushing back the date of such finds by more than half a million years.",
+            "en": "Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Preparing meat from an elephant would have been no easy task, requiring weighty tools and teamwork, with the reward of a protein feast.",
+        "en": "The firms went to \"significant lengths\" to conceal activities, it added, using encrypted messaging services and burner phones.",
         "ko": "",
         "sentences": [
           {
-            "en": "Preparing meat from an elephant would have been no easy task, requiring weighty tools and teamwork, with the reward of a protein feast.",
+            "en": "The firms went to \"significant lengths\" to conceal activities, it added, using encrypted messaging services and burner phones.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Elephant grave offers rare glimpse into life of early humans",
+      "글로벌 최신 소식: Cartel of building firms overcharged for schools and hospitals, regulator says",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1575,7 +1648,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Elephant grave offers rare glimpse into life of early humans",
+          "Cartel of building firms overcharged for schools and hospitals, regulator says",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2326,87 +2399,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_952624928717700851",
-    "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-    "subtitle": "Huang's conduct has led to several investigations into Nvidia's operations....",
-    "speaker": "BBC Business",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-10T02:12:55Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 116,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.",
-            "ko": ""
-          },
-          {
-            "en": "5m, and receive no bonuses until 2028.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_53137363381136361",
     "title": "Former tennis chief banned for 18 years for match-fixing",
     "subtitle": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament sched...",
@@ -3087,6 +3079,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_1098237026580490453",
+    "title": "Pochettino happy with Rashford talks over nightclub appearance",
+    "subtitle": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-18T17:16:58Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 133,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Manchester United boss Mauricio Pochettino said he had a \"very good\" conversation with Marcus Rashford after he was pictured at a London nightclub in the early hours of Monday morning.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester United boss Mauricio Pochettino said he had a \"very good\" conversation with Marcus Rashford after he was pictured at a London nightclub in the early hours of Monday morning.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The England forward had returned from a two-month absence with a hip problem during the 2-1 defeat at the Premier League's bottom club Crystal Palace on Sunday.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The England forward had returned from a two-month absence with a hip problem during the 2-1 defeat at the Premier League's bottom club Crystal Palace on Sunday.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The meeting on Tuesday morning at United's Carrington training ground is described as normal by United sources and that Pochettino makes a point of speaking with up to five players before training every day.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The meeting on Tuesday morning at United's Carrington training ground is described as normal by United sources and that Pochettino makes a point of speaking with up to five players before training every day.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "While Pochettino refused to outline the detail of the conversation, and confirmed Monday was a scheduled day off for his squad, it seems significant the Argentine said he thinks it is important to drive home the standards he demands from his players.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "While Pochettino refused to outline the detail of the conversation, and confirmed Monday was a scheduled day off for his squad, it seems significant the Argentine said he thinks it is important to drive home the standards he demands from his players.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Pochettino happy with Rashford talks over nightclub appearance",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Pochettino happy with Rashford talks over nightclub appearance",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_697277148184596242",
     "title": "How debutant Tribe seized the day in the Bullring",
     "subtitle": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - th...",
@@ -3177,65 +3247,74 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_39799230216857169",
-    "title": "McIlroy goes close to hole-in-one with putter",
-    "subtitle": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-17T17:33:46Z",
-    "category": "sports",
+    "id": "auto_culture_309872457781671608",
+    "title": "Justin Timberlake tells documentary he was abused as a toddler",
+    "subtitle": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-18T17:16:58Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 103,
+    "wordCount": 115,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Rory McIlroy is renowned for having his fair collection of spectacular shots in his locker.",
+        "en": "Justin Timberlake has told a documentary he was abused as a toddler.",
         "ko": "",
         "sentences": [
           {
-            "en": "Rory McIlroy is renowned for having his fair collection of spectacular shots in his locker.",
+            "en": "Justin Timberlake has told a documentary he was abused as a toddler.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Trademark long drives are a part and parcel of the six-time major winner's game, but almost holing a 150-yard tee-shot with a putter is on a different level, even for the prodigiously talented back-to-back Masters champion.",
+        "en": "\"I don't even know how far I want to go into detail about the bits and pieces of what I remember,\" the US singer said in the latest episode of an Apple TV series, titled Timberlake.",
         "ko": "",
         "sentences": [
           {
-            "en": "Trademark long drives are a part and parcel of the six-time major winner's game, but almost holing a 150-yard tee-shot with a putter is on a different level, even for the prodigiously talented back-to-back Masters champion.",
+            "en": "\"I don't even know how far I want to go into detail about the bits and pieces of what I remember,\" the US singer said in the latest episode of an Apple TV series, titled Timberlake.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The 37-year-old from Northern Ireland was participating in the Optum Golf Channel Games in Jupiter, Florida on Wednesday when he went close to achieving a remarkable ace.",
+        "en": "\"What I do know is there was an incident that sent a shockwave through our family. And that incident was that I was abused at a... well, I was abused.\"",
         "ko": "",
         "sentences": [
           {
-            "en": "The 37-year-old from Northern Ireland was participating in the Optum Golf Channel Games in Jupiter, Florida on Wednesday when he went close to achieving a remarkable ace.",
+            "en": "\"What I do know is there was an incident that sent a shockwave through our family.",
+            "ko": ""
+          },
+          {
+            "en": "And that incident was that I was abused at a...",
+            "ko": ""
+          },
+          {
+            "en": "well, I was abused.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It happened during the skills competition's \"14-Club Challenge\", in which players from two teams draw a club from a single bag in a closest-to-the-pin competition.",
+        "en": "Timberlake did not specify who he alleges abused him or where it happened, but the programme identified a day care centre operated by the Baptist church in Memphis, which was the subject of allegations in the 1980s.",
         "ko": "",
         "sentences": [
           {
-            "en": "It happened during the skills competition's \"14-Club Challenge\", in which players from two teams draw a club from a single bag in a closest-to-the-pin competition.",
+            "en": "Timberlake did not specify who he alleges abused him or where it happened, but the programme identified a day care centre operated by the Baptist church in Memphis, which was the subject of allegations in the 1980s.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: McIlroy goes close to hole-in-one with putter",
+      "글로벌 최신 소식: Justin Timberlake tells documentary he was abused as a toddler",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3243,16 +3322,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "McIlroy goes close to hole-in-one with putter",
+          "Justin Timberlake tells documentary he was abused as a toddler",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_975789936933057197",
@@ -3947,83 +4024,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Batman and Daredevil comic book author Frank Miller dies at 69",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_141390069160322680",
-    "title": "Lauren Laverne to step down as Desert Island Discs host",
-    "subtitle": "After eight years as presenter, she is due to host her last edition on 20 December....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-08",
-    "addedAt": "2026-12-08T22:58:27Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 81,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Lauren Laverne has decided to step down as presenter of Desert Island Discs, the BBC has announced.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Lauren Laverne has decided to step down as presenter of Desert Island Discs, the BBC has announced.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "She presented the show, one of Radio 4's most popular programmes, for eight years.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "She presented the show, one of Radio 4's most popular programmes, for eight years.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Her final episode will be on 20 December with actress Sigourney Weaver.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Her final episode will be on 20 December with actress Sigourney Weaver.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"After... hundreds of trips to the island with some unforgettable castaways, I have decided it's time to say goodbye to Desert Island Discs and to move on to a new chapter,\" Laverne said in a post on Instagram.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "hundreds of trips to the island with some unforgettable castaways, I have decided it's time to say goodbye to Desert Island Discs and to move on to a new chapter,\" Laverne said in a post on Instagram.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Lauren Laverne to step down as Desert Island Discs host",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Lauren Laverne to step down as Desert Island Discs host",
           "Historical retrospective",
           "Unrelated general weather"
         ],
