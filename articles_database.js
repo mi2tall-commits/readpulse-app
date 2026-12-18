@@ -791,6 +791,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_470084862710500855",
+    "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+    "subtitle": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027....",
+    "speaker": "BBC Science",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-18T03:42:01Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 88,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Wet wipes with plastic are banned in Wales, even though the ban cannot be fully enforced",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Wet wipes with plastic are banned in Wales, even though the ban cannot be fully enforced",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Wales has become the first part of the UK to ban wet wipes containing plastic, even though the Welsh government admits it cannot fully enforce the law until the product is banned across the rest of the UK.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Wales has become the first part of the UK to ban wet wipes containing plastic, even though the Welsh government admits it cannot fully enforce the law until the product is banned across the rest of the UK.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "From Friday, the supply of plastic-containing wet wipes to consumers in Wales is prohibited, with exemptions for medical use.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "From Friday, the supply of plastic-containing wet wipes to consumers in Wales is prohibited, with exemptions for medical use.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The ban aims to reduce plastic pollution and the environmental damage caused by disposable products.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The ban aims to reduce plastic pollution and the environmental damage caused by disposable products.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_731227235871395205",
     "title": "Why it matters that 2026 will become UK's warmest year on record",
     "subtitle": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead...",
@@ -1508,66 +1585,82 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_1040284255135887389",
-    "title": "Scotland's climate risk outpacing preparedness, advisors warn",
-    "subtitle": "The Climate Change Committee says progress is being made but not quickly enough to meet the growing threat....",
-    "speaker": "BBC Science",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-09T09:12:04Z",
-    "category": "science",
+    "id": "auto_economy_491202992746623089",
+    "title": "Why some cyclists run red lights - and what could stop them",
+    "subtitle": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science....",
+    "speaker": "BBC Business",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-18T03:42:01Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 104,
+    "wordCount": 205,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "A report calls for a rapid review of Scotland's wildfire emergency response capabilities before the start of the next wildfire season",
+        "en": "It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London. For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.",
         "ko": "",
         "sentences": [
           {
-            "en": "A report calls for a rapid review of Scotland's wildfire emergency response capabilities before the start of the next wildfire season",
+            "en": "It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London.",
+            "ko": ""
+          },
+          {
+            "en": "For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Actions to tackle the impact of climate change in Scotland are being outpaced by the growing risk, independent advisors have warned.",
+        "en": "It's not difficult to see why. A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.",
         "ko": "",
         "sentences": [
           {
-            "en": "Actions to tackle the impact of climate change in Scotland are being outpaced by the growing risk, independent advisors have warned.",
+            "en": "It's not difficult to see why.",
+            "ko": ""
+          },
+          {
+            "en": "A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Climate Change Committee (CCC) says Scotland is already being hit by worsening extreme weather but is \"not prepared for conditions now, let alone in the future.\"",
+        "en": "And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Climate Change Committee (CCC) says Scotland is already being hit by worsening extreme weather but is \"not prepared for conditions now, let alone in the future.",
+            "en": "And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Heatwaves, drought, wildfires and flooding are all expected to have a more significant impact in the years ahead but a report says progress adapting to the changes \"remains stalled\" or is \"not changing fast enough.\"",
+        "en": "It might seem extraordinary that so many would take this risk so close to a notorious blackspot. But here \"it's just an everyday thing\", says Shanice Khan, outside a nearby pub. She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, \"but would just give up trying after a while\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Heatwaves, drought, wildfires and flooding are all expected to have a more significant impact in the years ahead but a report says progress adapting to the changes \"remains stalled\" or is \"not changing fast enough.",
+            "en": "It might seem extraordinary that so many would take this risk so close to a notorious blackspot.",
+            "ko": ""
+          },
+          {
+            "en": "But here \"it's just an everyday thing\", says Shanice Khan, outside a nearby pub.",
+            "ko": ""
+          },
+          {
+            "en": "She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, \"but would just give up trying after a while\".",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Scotland's climate risk outpacing preparedness, advisors warn",
+      "글로벌 최신 소식: Why some cyclists run red lights - and what could stop them",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1575,7 +1668,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Scotland's climate risk outpacing preparedness, advisors warn",
+          "Why some cyclists run red lights - and what could stop them",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2314,83 +2407,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_1052779885428656874",
-    "title": "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-    "subtitle": "Nearly 19 million people will receive a small amount of free money from the government in the run-up Christmas....",
-    "speaker": "BBC Business",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-09T09:12:04Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 86,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It's the £10 Christmas bonus that was introduced in 1972 by the then-Prime Minister Edward Heath.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It's the £10 Christmas bonus that was introduced in 1972 by the then-Prime Minister Edward Heath.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "But how do you know if you're eligible and when will you receive it?",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "But how do you know if you're eligible and when will you receive it?",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In order to qualify for the payment you need to be in receipt of one of around 24 benefits in the first full week of December - this year that's the week commencing Monday 7 December.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In order to qualify for the payment you need to be in receipt of one of around 24 benefits in the first full week of December - this year that's the week commencing Monday 7 December.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Millions of people will get a £10 Christmas bonus - who gets it and when?",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Millions of people will get a £10 Christmas bonus - who gets it and when?",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_53137363381136361",
     "title": "Former tennis chief banned for 18 years for match-fixing",
     "subtitle": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament sched...",
@@ -3071,6 +3087,96 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_697277148184596242",
+    "title": "How debutant Tribe seized the day in the Bullring",
+    "subtitle": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - th...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-17",
+    "addedAt": "2026-12-18T03:42:03Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 106,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Asa Tribe had played international cricket for Jersey before making his T20 debut for England earlier this month",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Asa Tribe had played international cricket for Jersey before making his T20 debut for England earlier this month",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "On a sweaty afternoon in Johannesburg, there was a moment that snapped Asa Tribe back to reality.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "On a sweaty afternoon in Johannesburg, there was a moment that snapped Asa Tribe back to reality.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The previous 24 hours must have felt like the most vivid cheese dream. A late call-up to the England squad as a replacement for a replacement, then rushed straight into the team for the first Test against South Africa.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The previous 24 hours must have felt like the most vivid cheese dream.",
+            "ko": ""
+          },
+          {
+            "en": "A late call-up to the England squad as a replacement for a replacement, then rushed straight into the team for the first Test against South Africa.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The surreality only grew with an England opening stand of 173 – a collector's item. Lunch was taken to the soundtrack of Grease and Abba. There was nothing normal about the situation.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The surreality only grew with an England opening stand of 173 – a collector's item.",
+            "ko": ""
+          },
+          {
+            "en": "Lunch was taken to the soundtrack of Grease and Abba.",
+            "ko": ""
+          },
+          {
+            "en": "There was nothing normal about the situation.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: How debutant Tribe seized the day in the Bullring",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "How debutant Tribe seized the day in the Bullring",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_39799230216857169",
     "title": "McIlroy goes close to hole-in-one with putter",
     "subtitle": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida....",
@@ -3138,88 +3244,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "McIlroy goes close to hole-in-one with putter",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
-  },
-  {
-    "id": "auto_sports_1010950580830680205",
-    "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-    "subtitle": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-fina...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-16",
-    "addedAt": "2026-12-17T04:23:41Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 119,
-    "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "Trey Nyoni scored his second Liverpool goal and his first at Anfield",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Trey Nyoni scored his second Liverpool goal and his first at Anfield",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It was the kind of goal that most Liverpool players dream of - dancing past three players before finding the back of the net in front of the Kop.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It was the kind of goal that most Liverpool players dream of - dancing past three players before finding the back of the net in front of the Kop.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Trey Nyoni is having a breakout season at Liverpool but, under the lights, the 19-year-old had his first real Anfield moment as the rampant Reds powered past Bournemouth and into the Carabao Cup semi-finals.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Trey Nyoni is having a breakout season at Liverpool but, under the lights, the 19-year-old had his first real Anfield moment as the rampant Reds powered past Bournemouth and into the Carabao Cup semi-finals.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "With Liverpool leading 3-0, Nyoni picked up the ball on the edge of the box. His first touch saw him go past Rayan and then Ryan Christie and Tyler Adams, before side-footing the ball into the bottom corner to the acclaim of the Kop.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "With Liverpool leading 3-0, Nyoni picked up the ball on the edge of the box.",
-            "ko": ""
-          },
-          {
-            "en": "His first touch saw him go past Rayan and then Ryan Christie and Tyler Adams, before side-footing the ball into the bottom corner to the acclaim of the Kop.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
           "Historical retrospective",
           "Unrelated general weather"
         ],
