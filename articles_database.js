@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_209399350501918241",
+    "title": "007 will return - James Bond game sequel revealed to be in the works",
+    "subtitle": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-19T03:38:11Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 122,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Hakan Abrak, chief executive of the Danish studio, told the BBC it had been a \"great honour\" to work on the first game and that the team were \"very excited\" to work on the sequel.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Hakan Abrak, chief executive of the Danish studio, told the BBC it had been a \"great honour\" to work on the first game and that the team were \"very excited\" to work on the sequel.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story. It was a hit, selling five million copies since its launch in May.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story.",
+            "ko": ""
+          },
+          {
+            "en": "It was a hit, selling five million copies since its launch in May.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Abrak said the studio \"would love\" to have the actor return and he hoped to have \"crazier and more spectacular\" action set pieces in the new game - which will be another original story.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Abrak said the studio \"would love\" to have the actor return and he hoped to have \"crazier and more spectacular\" action set pieces in the new game - which will be another original story.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: 007 will return - James Bond game sequel revealed to be in the works",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "007 will return - James Bond game sequel revealed to be in the works",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_496492086955077422",
     "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
     "subtitle": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"....",
@@ -705,83 +786,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_556663248216811761",
-    "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
-    "subtitle": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-09T09:12:04Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 86,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The families of Mathias Habib and Sam Nelson both say they want more people to be aware of the dangers that could be faced if young people treat AI as a mentor, therapist, doctor or friend",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Warning: This article contains details some readers may find distressing",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Warning: This article contains details some readers may find distressing",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Senior doctors have warned of their \"real concerns\" about people using AI to get advice on physical or mental health.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The president of the Royal College of GPs said chatbots can give \"seemingly convincing\" diagnoses that are inaccurate or harmful.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The president of the Royal College of GPs said chatbots can give \"seemingly convincing\" diagnoses that are inaccurate or harmful.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: AI warning from doctors as families blame ChatGPT for sons' deaths",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "AI warning from doctors as families blame ChatGPT for sons' deaths",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3079,6 +3083,92 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_252163266615131463",
+    "title": "A day later, England show glimpses of new era",
+    "subtitle": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Roo...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-18",
+    "addedAt": "2026-12-19T03:38:14Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 116,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Joe Root is in his 69th Test as England captain, and his first working with coach Stephen Fleming",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Joe Root is in his 69th Test as England captain, and his first working with coach Stephen Fleming",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "If you were searching for changes from the Bazball era, day one of England's first Test in South Africa was not the place to find them.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "If you were searching for changes from the Bazball era, day one of England's first Test in South Africa was not the place to find them.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "England's performance was typical of the Bazballers. Some drama, some chaos, a rollicking opening stand followed by a maddening collapse.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "England's performance was typical of the Bazballers.",
+            "ko": ""
+          },
+          {
+            "en": "Some drama, some chaos, a rollicking opening stand followed by a maddening collapse.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "No, for signs of evolution under coach Stephen Fleming and captain Joe Root, you had to wait until day two in Johannesburg, when the new England revealed a little about themselves. The tourists ran through South Africa for 150 and ended with what surely will be a match-winning lead of 310 runs.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "No, for signs of evolution under coach Stephen Fleming and captain Joe Root, you had to wait until day two in Johannesburg, when the new England revealed a little about themselves.",
+            "ko": ""
+          },
+          {
+            "en": "The tourists ran through South Africa for 150 and ended with what surely will be a match-winning lead of 310 runs.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: A day later, England show glimpses of new era",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "A day later, England show glimpses of new era",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_1098237026580490453",
     "title": "Pochettino happy with Rashford talks over nightclub appearance",
     "subtitle": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford....",
@@ -3146,96 +3236,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Pochettino happy with Rashford talks over nightclub appearance",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
-  },
-  {
-    "id": "auto_sports_697277148184596242",
-    "title": "How debutant Tribe seized the day in the Bullring",
-    "subtitle": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - th...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-18T03:42:03Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 106,
-    "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "Asa Tribe had played international cricket for Jersey before making his T20 debut for England earlier this month",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Asa Tribe had played international cricket for Jersey before making his T20 debut for England earlier this month",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "On a sweaty afternoon in Johannesburg, there was a moment that snapped Asa Tribe back to reality.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "On a sweaty afternoon in Johannesburg, there was a moment that snapped Asa Tribe back to reality.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The previous 24 hours must have felt like the most vivid cheese dream. A late call-up to the England squad as a replacement for a replacement, then rushed straight into the team for the first Test against South Africa.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The previous 24 hours must have felt like the most vivid cheese dream.",
-            "ko": ""
-          },
-          {
-            "en": "A late call-up to the England squad as a replacement for a replacement, then rushed straight into the team for the first Test against South Africa.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The surreality only grew with an England opening stand of 173 – a collector's item. Lunch was taken to the soundtrack of Grease and Abba. There was nothing normal about the situation.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The surreality only grew with an England opening stand of 173 – a collector's item.",
-            "ko": ""
-          },
-          {
-            "en": "Lunch was taken to the soundtrack of Grease and Abba.",
-            "ko": ""
-          },
-          {
-            "en": "There was nothing normal about the situation.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: How debutant Tribe seized the day in the Bullring",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "How debutant Tribe seized the day in the Bullring",
           "Historical retrospective",
           "Unrelated general weather"
         ],
