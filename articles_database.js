@@ -2719,6 +2719,117 @@ const READPULSE_ARTICLES = [
     "sportPriority": 1
   },
   {
+    "id": "auto_sports_465736061345322737",
+    "title": "'That division stinks': State of the AL West, from best moves to biggest needs",
+    "subtitle": "To wrap up our state of the division series, we take a look at a group that finished under .500 -- and what it means for the futur...",
+    "speaker": "ESPN MLB",
+    "date": "2026-12-19",
+    "addedAt": "2026-12-19T16:26:29Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 236,
+    "keywords": [
+      "#MLB",
+      "#메이저리그",
+      "#야구소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "If you want to be nice, you could say the American League West mostly comprises teams in transition. The Los Angeles Angels are in the process of being sold, the Athletics are preparing for a move to Las Vegas (we think), and the Houston Astros appear to be pivoting after a decade-long dynasty.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "If you want to be nice, you could say the American League West mostly comprises teams in transition.",
+            "ko": ""
+          },
+          {
+            "en": "The Los Angeles Angels are in the process of being sold, the Athletics are preparing for a move to Las Vegas (we think), and the Houston Astros appear to be pivoting after a decade-long dynasty.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Or you could be blunt, as one high-ranking front office staffer was earlier this week: \"That division stinks,\" he said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Or you could be blunt, as one high-ranking front office staffer was earlier this week: \"That division stinks,\" he said.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "His is a stance supported by data. No team finished above .500 in 2026, the first time in MLB history that a division winner failed to surpass that low benchmark. Every AL West club compiled a negative run differential, and their collective run differential was minus-471, which sort of makes the division the Shohei Ohtani of terrible.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "His is a stance supported by data.",
+            "ko": ""
+          },
+          {
+            "en": "No team finished above .",
+            "ko": ""
+          },
+          {
+            "en": "500 in 2026, the first time in MLB history that a division winner failed to surpass that low benchmark.",
+            "ko": ""
+          },
+          {
+            "en": "Every AL West club compiled a negative run differential, and their collective run differential was minus-471, which sort of makes the division the Shohei Ohtani of terrible.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It goes without saying that all AL West teams are in need of improvement, but in the month of transaction opportunity before the lockout began, the division was largely inactive in roster signings and trades except for the Seattle Mariners. The Astros replaced their manager and general manager. The Angels allowed the contract of their interim general manager to expire, and sometime between now and the end of the universe, they are expected to find a replacement. The A's hired Cam Castro as their new general manager and Taylor Smith as head of baseball operations. The Texas Rangers talked about big stuff, again, but did little.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It goes without saying that all AL West teams are in need of improvement, but in the month of transaction opportunity before the lockout began, the division was largely inactive in roster signings and trades except for the Seattle Mariners.",
+            "ko": ""
+          },
+          {
+            "en": "The Astros replaced their manager and general manager.",
+            "ko": ""
+          },
+          {
+            "en": "The Angels allowed the contract of their interim general manager to expire, and sometime between now and the end of the universe, they are expected to find a replacement.",
+            "ko": ""
+          },
+          {
+            "en": "The A's hired Cam Castro as their new general manager and Taylor Smith as head of baseball operations.",
+            "ko": ""
+          },
+          {
+            "en": "The Texas Rangers talked about big stuff, again, but did little.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: 'That division stinks': State of the AL West, from best moves to biggest needs",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "'That division stinks': State of the AL West, from best moves to biggest needs",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "mlb",
+    "sportPriority": 2
+  },
+  {
     "id": "auto_sports_155518599370125198",
     "title": "State of the NL West: Is Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
     "subtitle": "As our weeklong series continues, we dive into a division that has been won by L.A. 13 of the past 14 years....",
@@ -2803,113 +2914,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "State of the NL West: Is Dodgers' dynasty over? Plus, big moves by Padres ... and Rockies?",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "mlb",
-    "sportPriority": 2
-  },
-  {
-    "id": "auto_sports_124418907783053166",
-    "title": "Introducing our 2026 MLB All-Prospect Team",
-    "subtitle": "Which minor leaguers stood out most this season? Let's go around the diamond....",
-    "speaker": "ESPN MLB",
-    "date": "2026-12-16",
-    "addedAt": "2026-12-16T20:42:12Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 189,
-    "keywords": [
-      "#MLB",
-      "#메이저리그",
-      "#야구소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "For the first time, I'm making an all-prospect team. The guidelines are to make it a realistic 26-man roster (13 position players, 13 pitchers) with each position on the diamond covered by choosing from true prospects (think at least a 40 FV) primarily based on their on-field performance with age vs. level considered heavily. So, you'll see lots of top prospects listed, but only those who had the best seasons.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "For the first time, I'm making an all-prospect team.",
-            "ko": ""
-          },
-          {
-            "en": "The guidelines are to make it a realistic 26-man roster (13 position players, 13 pitchers) with each position on the diamond covered by choosing from true prospects (think at least a 40 FV) primarily based on their on-field performance with age vs.",
-            "ko": ""
-          },
-          {
-            "en": "level considered heavily.",
-            "ko": ""
-          },
-          {
-            "en": "So, you'll see lots of top prospects listed, but only those who had the best seasons.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Rainiel Rodriguez, C, St. Louis Cardinals, age 19\nCaden Bodine, C, Tampa Bay Rays, age 23",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Rainiel Rodriguez, C, St.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "I have to carry two catchers, and these two made it easy; they're both among the top 50 prospects in baseball with loud offensive performances while being young for their levels. Rodriguez hit 27 home runs and just missed a 1.000 OPS while spending most of the year in Double-A, and he's still a teenager. Bodine was a 2025 first-rounder out of Coastal Carolina, but in his first full pro season he reached Triple-A, hitting 17 homers, stealing 10 bases and batting .342 with a minuscule 6% strikeout rate.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "I have to carry two catchers, and these two made it easy; they're both among the top 50 prospects in baseball with loud offensive performances while being young for their levels.",
-            "ko": ""
-          },
-          {
-            "en": "Rodriguez hit 27 home runs and just missed a 1.",
-            "ko": ""
-          },
-          {
-            "en": "000 OPS while spending most of the year in Double-A, and he's still a teenager.",
-            "ko": ""
-          },
-          {
-            "en": "Bodine was a 2025 first-rounder out of Coastal Carolina, but in his first full pro season he reached Triple-A, hitting 17 homers, stealing 10 bases and batting .",
-            "ko": ""
-          },
-          {
-            "en": "342 with a minuscule 6% strikeout rate.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Ralphy Velazquez, 1B, Cleveland Guardians, age 21\nJosiah Hartshorn, 1B/OF, Chicago Cubs, age 19",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Ralphy Velazquez, 1B, Cleveland Guardians, age 21\nJosiah Hartshorn, 1B/OF, Chicago Cubs, age 19",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Introducing our 2026 MLB All-Prospect Team",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Introducing our 2026 MLB All-Prospect Team",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3083,6 +3087,88 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_771812785567371119",
+    "title": "Funeral home worker Sevada aiming to shock Littler",
+    "subtitle": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the seco...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-19",
+    "addedAt": "2026-12-19T16:26:30Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 105,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Adam Sevada would get £25,000 for reaching the second round of the PDC World Darts Championship",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Adam Sevada would get £25,000 for reaching the second round of the PDC World Darts Championship",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Sevada, nicknamed The Reaper, was ranked 158 in the world prior to his first-round win against Maik Kuivenhoven, which set up his meeting with world champion and world number one Littler.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Sevada, nicknamed The Reaper, was ranked 158 in the world prior to his first-round win against Maik Kuivenhoven, which set up his meeting with world champion and world number one Littler.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"We all believe in ourselves and if we don't what are we doing up there in the first place?\" said the 41-year-old from Arizona.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"We all believe in ourselves and if we don't what are we doing up there in the first place?",
+            "ko": ""
+          },
+          {
+            "en": "\" said the 41-year-old from Arizona.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Funeral home worker Sevada aiming to shock Littler",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Funeral home worker Sevada aiming to shock Littler",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_252163266615131463",
     "title": "A day later, England show glimpses of new era",
     "subtitle": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Roo...",
@@ -3169,65 +3255,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_1098237026580490453",
-    "title": "Pochettino happy with Rashford talks over nightclub appearance",
-    "subtitle": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-18T17:16:58Z",
-    "category": "sports",
+    "id": "auto_culture_733722246076678622",
+    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+    "subtitle": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-19",
+    "addedAt": "2026-12-19T16:26:30Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 133,
+    "wordCount": 115,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Manchester United boss Mauricio Pochettino said he had a \"very good\" conversation with Marcus Rashford after he was pictured at a London nightclub in the early hours of Monday morning.",
+        "en": "A dozen former Married at First Sight UK cast members have signed an open letter to the media watchdog, urging it to launch a full independent investigation into the show.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United boss Mauricio Pochettino said he had a \"very good\" conversation with Marcus Rashford after he was pictured at a London nightclub in the early hours of Monday morning.",
+            "en": "A dozen former Married at First Sight UK cast members have signed an open letter to the media watchdog, urging it to launch a full independent investigation into the show.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The England forward had returned from a two-month absence with a hip problem during the 2-1 defeat at the Premier League's bottom club Crystal Palace on Sunday.",
+        "en": "The hit Channel 4 reality TV show was recently axed, six months after BBC Panorama revealed rape allegations from two female cast members on the show, while a third woman alleged a non-consensual sex act - allegations the men involved deny.",
         "ko": "",
         "sentences": [
           {
-            "en": "The England forward had returned from a two-month absence with a hip problem during the 2-1 defeat at the Premier League's bottom club Crystal Palace on Sunday.",
+            "en": "The hit Channel 4 reality TV show was recently axed, six months after BBC Panorama revealed rape allegations from two female cast members on the show, while a third woman alleged a non-consensual sex act - allegations the men involved deny.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The meeting on Tuesday morning at United's Carrington training ground is described as normal by United sources and that Pochettino makes a point of speaking with up to five players before training every day.",
+        "en": "But in the letter to Ofcom, seen by BBC News, cast members said cancelling the show was \"not accountability\" and that important questions remained unanswered.",
         "ko": "",
         "sentences": [
           {
-            "en": "The meeting on Tuesday morning at United's Carrington training ground is described as normal by United sources and that Pochettino makes a point of speaking with up to five players before training every day.",
+            "en": "But in the letter to Ofcom, seen by BBC News, cast members said cancelling the show was \"not accountability\" and that important questions remained unanswered.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "While Pochettino refused to outline the detail of the conversation, and confirmed Monday was a scheduled day off for his squad, it seems significant the Argentine said he thinks it is important to drive home the standards he demands from his players.",
+        "en": "Ofcom said it recently strengthened its guidance to broadcasters on protecting the welfare of participants in reality TV shows.",
         "ko": "",
         "sentences": [
           {
-            "en": "While Pochettino refused to outline the detail of the conversation, and confirmed Monday was a scheduled day off for his squad, it seems significant the Argentine said he thinks it is important to drive home the standards he demands from his players.",
+            "en": "Ofcom said it recently strengthened its guidance to broadcasters on protecting the welfare of participants in reality TV shows.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Pochettino happy with Rashford talks over nightclub appearance",
+      "글로벌 최신 소식: Married at First Sight UK cast members urge Ofcom to investigate show",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3235,16 +3322,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Pochettino happy with Rashford talks over nightclub appearance",
+          "Married at First Sight UK cast members urge Ofcom to investigate show",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_309872457781671608",
@@ -3947,83 +4032,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Authorities warn adding BBC levy to council tax could see non-payment rise",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_699396472668232718",
-    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "subtitle": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, h...",
-    "speaker": "BBC Arts",
-    "date": "2026-12-08",
-    "addedAt": "2026-12-09T09:12:05Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 92,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Frank Miller, the acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series, has died aged 69.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Frank Miller, the acclaimed cartoonist and comic book writer who wrote stories for the Batman and Daredevil series, has died aged 69.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Miller, best known for his works including Sin City and 300, died from atherosclerotic cardiovascular disease, a condition affecting the heart and blood vessels, his family said in a statement.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Miller, best known for his works including Sin City and 300, died from atherosclerotic cardiovascular disease, a condition affecting the heart and blood vessels, his family said in a statement.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"My little brother showed me how dreams are accomplished,\" his brother, Steve Miller, wrote.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"My little brother showed me how dreams are accomplished,\" his brother, Steve Miller, wrote.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Tributes have poured in across social media, with one fellow comic book writer describing him as \"the most singular, dynamic and influential creator of an era\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Tributes have poured in across social media, with one fellow comic book writer describing him as \"the most singular, dynamic and influential creator of an era\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Batman and Daredevil comic book author Frank Miller dies at 69",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Batman and Daredevil comic book author Frank Miller dies at 69",
           "Historical retrospective",
           "Unrelated general weather"
         ],
