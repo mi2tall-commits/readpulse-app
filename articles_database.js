@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_258721750006006956",
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "subtitle": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-20",
+    "addedAt": "2026-12-20T03:21:43Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 100,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "All a human has to do is type out a few instructions, and the AI gets to work.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "All a human has to do is type out a few instructions, and the AI gets to work.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: I asked an AI bot to make my phone calls. Here's what happened",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "I asked an AI bot to make my phone calls. Here's what happened",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_209399350501918241",
     "title": "007 will return - James Bond game sequel revealed to be in the works",
     "subtitle": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"....",
@@ -705,87 +782,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Why packaging is becoming collectable",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_952624928717700851",
-    "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-    "subtitle": "Huang's conduct has led to several investigations into Nvidia's operations....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-10T02:12:55Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 116,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia has cut Jensen Huang's salary to $1 after reinstating him as chief executive and warned it may face large fines for potential breaches of US export restrictions, new filings show.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The chip giant said he also forfeited $189m (£145m) worth of share awards when he quit after his extramarital affairs became public, one of which was with a suspected Chinese spy.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.5m, and receive no bonuses until 2028.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "After returning to lead the company he founded, Huang agreed to have his base salary cut down from a previous salary of $1.",
-            "ko": ""
-          },
-          {
-            "en": "5m, and receive no bonuses until 2028.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia added a warning that it may owe large fines and have to revise its past financial statements as it reviews chip shipments in Taiwan.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2925,6 +2921,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_399713921932669709",
+    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+    "subtitle": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League....",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-19",
+    "addedAt": "2026-12-20T03:21:46Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 89,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two  Video, 00:10:28Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two  Video, 00:10:28Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Up Next. Root reacts to Baker becoming IPL's most expensive England player. Video, 00:00:48Root reacts to Baker becoming IPL's most expensive England player",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Root reacts to Baker becoming IPL's most expensive England player.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The teen sprinter whose unusual style went viral. Video, 00:01:30The teen sprinter whose unusual style went viral",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The teen sprinter whose unusual style went viral.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_902960519043166307",
     "title": "Hull punish Spurs' early errors to extend unbeaten run",
     "subtitle": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbea...",
@@ -2997,85 +3072,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Hull punish Spurs' early errors to extend unbeaten run",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
-  },
-  {
-    "id": "auto_sports_27287711111053825",
-    "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
-    "subtitle": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League,...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-12",
-    "addedAt": "2026-12-13T03:46:52Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 97,
-    "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Man City draw with Chelsea in six-goal thriller after late own goal. Video, 00:12:32Man City draw with Chelsea in six-goal thriller after late own goal",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Man City draw with Chelsea in six-goal thriller after late own goal.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Up Next. Entire world needs VAR explanation - Maresca. Video, 00:01:10Entire world needs VAR explanation - Maresca",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Entire world needs VAR explanation - Maresca.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury. Video, 00:02:46'That hurts a lot' - Emotional Joshua reflects on beating Fury",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Man City draw with Chelsea in six-goal thriller after late own goal",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Man City draw with Chelsea in six-goal thriller after late own goal",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3253,6 +3249,83 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "other",
     "sportPriority": 4
+  },
+  {
+    "id": "auto_culture_1055068863554481445",
+    "title": "Strictly Come Dancing crowns its latest winner",
+    "subtitle": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-19",
+    "addedAt": "2026-12-20T03:21:47Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 81,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Watch: Moment winners of 2026 Strictly Come Dancing announced",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: Moment winners of 2026 Strictly Come Dancing announced",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Spoiler warning: This story reveals the outcome of the Strictly Come Dancing final",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Spoiler warning: This story reveals the outcome of the Strictly Come Dancing final",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Tabby Stoecker, who started the year by winning a gold medal at the Winter Olympics, has ended it by scooping another major honour - the Strictly Come Dancing glitterball trophy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Tabby Stoecker, who started the year by winning a gold medal at the Winter Olympics, has ended it by scooping another major honour - the Strictly Come Dancing glitterball trophy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Skeleton racer Stoecker, 26, was voted the winner of the BBC One contest in Saturday's final, alongside professional dance partner Mark Karmalita in his first year on the show.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Skeleton racer Stoecker, 26, was voted the winner of the BBC One contest in Saturday's final, alongside professional dance partner Mark Karmalita in his first year on the show.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Strictly Come Dancing crowns its latest winner",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Strictly Come Dancing crowns its latest winner",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_733722246076678622",
@@ -3955,83 +4028,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_673816878565090696",
-    "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
-    "subtitle": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-10T02:12:56Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 89,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Watch: Matt Brittin defends his handling of TV licence debate",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Watch: Matt Brittin defends his handling of TV licence debate",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Authorities have warned against adding a levy to fund the BBC to council tax bills, claiming the move could lead to a rise in non-payment.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Authorities have warned against adding a levy to fund the BBC to council tax bills, claiming the move could lead to a rise in non-payment.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Local Government Association (LGA), which represents councils across England, said the council tax system should not be used to collect charges that are unrelated to local government services.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Local Government Association (LGA), which represents councils across England, said the council tax system should not be used to collect charges that are unrelated to local government services.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "At PMQs on Wednesday, Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a fixed charge to household bills.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "At PMQs on Wednesday, Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a fixed charge to household bills.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Authorities warn adding BBC levy to council tax could see non-payment rise",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Authorities warn adding BBC levy to council tax could see non-payment rise",
           "Historical retrospective",
           "Unrelated general weather"
         ],
