@@ -1581,6 +1581,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_economy_258721750006006956",
+    "title": "I asked an AI bot to make my phone calls. Here's what happened",
+    "subtitle": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning....",
+    "speaker": "BBC Business",
+    "date": "2026-12-20",
+    "addedAt": "2026-12-20T16:42:25Z",
+    "category": "economy",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 100,
+    "keywords": [
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
+    ],
+    "paragraphs": [
+      {
+        "en": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "All a human has to do is type out a few instructions, and the AI gets to work.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "All a human has to do is type out a few instructions, and the AI gets to work.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: I asked an AI bot to make my phone calls. Here's what happened",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "I asked an AI bot to make my phone calls. Here's what happened",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_economy_927067606797419358",
     "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
     "subtitle": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found....",
@@ -2322,83 +2399,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_1048971364142928846",
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "subtitle": "The competition regulator said garages charged more in areas where there were fewer retailers competing....",
-    "speaker": "BBC Business",
-    "date": "2026-12-11",
-    "addedAt": "2026-12-11T05:09:15Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 97,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Drivers are being charged 10 to 12 pence more per litre of petrol in parts of the country where there were fewer retailers to choose from, the competition regulator has warned.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Drivers are being charged 10 to 12 pence more per litre of petrol in parts of the country where there were fewer retailers to choose from, the competition regulator has warned.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Competition and Markets Authority (CMA) found retailers were setting higher prices in some \"blackspots\" where there were fewer options for drivers, describing it as a \"postcode lottery\" for drivers.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Competition and Markets Authority (CMA) found retailers were setting higher prices in some \"blackspots\" where there were fewer options for drivers, describing it as a \"postcode lottery\" for drivers.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The regulator advised that some drivers could save up to £200 per year by using fuel price comparison tools.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The regulator advised that some drivers could save up to £200 per year by using fuel price comparison tools.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Motoring organisation, the AA, said the report was a \"devastating indictment\" of the way the industry operated.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Motoring organisation, the AA, said the report was a \"devastating indictment\" of the way the industry operated.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_53137363381136361",
     "title": "Former tennis chief banned for 18 years for match-fixing",
     "subtitle": "A former Croatian tennis chief helped a criminal network manipulate matches by allocating wildcards and arranging tournament sched...",
@@ -3083,6 +3083,88 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_188734613640161743",
+    "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+    "subtitle": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing st...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-20",
+    "addedAt": "2026-12-20T16:42:26Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 180,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "That was my answer to one chairman who asked me what I needed from the players I wanted to bring into a struggling club - and exactly the same will apply to Manchester United in the January transfer window.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "That was my answer to one chairman who asked me what I needed from the players I wanted to bring into a struggling club - and exactly the same will apply to Manchester United in the January transfer window.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It was never easy finding players with the right mentality to come into a relegation battle - and they are hard to find today, too - but they would still be worth their weight in gold to Mauricio Pochettino.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It was never easy finding players with the right mentality to come into a relegation battle - and they are hard to find today, too - but they would still be worth their weight in gold to Mauricio Pochettino.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "One thing is already clear to me from Pochettino's first five Premier League games in charge. With this group of players an open, possession-based strategy will just not work, irrespective of some people connected to the club still believing it is the right direction to take.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "One thing is already clear to me from Pochettino's first five Premier League games in charge.",
+            "ko": ""
+          },
+          {
+            "en": "With this group of players an open, possession-based strategy will just not work, irrespective of some people connected to the club still believing it is the right direction to take.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "In fact, I am not sure those individuals realise this United team just aren't up to it, even though by trying to play total football from back to front, they have conceded more goals in all competitions by the start of this weekend - 46 - than any club side in Europe's top-five leagues this season.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "In fact, I am not sure those individuals realise this United team just aren't up to it, even though by trying to play total football from back to front, they have conceded more goals in all competitions by the start of this weekend - 46 - than any club side in Europe's top-five leagues this season.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Man Utd's January signings need 'mentality for a relegation battle'",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Man Utd's January signings need 'mentality for a relegation battle'",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_771812785567371119",
     "title": "Funeral home worker Sevada aiming to shock Littler",
     "subtitle": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the seco...",
@@ -3154,92 +3236,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Funeral home worker Sevada aiming to shock Littler",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
-  },
-  {
-    "id": "auto_sports_252163266615131463",
-    "title": "A day later, England show glimpses of new era",
-    "subtitle": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Roo...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-19T03:38:14Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 116,
-    "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "Joe Root is in his 69th Test as England captain, and his first working with coach Stephen Fleming",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Joe Root is in his 69th Test as England captain, and his first working with coach Stephen Fleming",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "If you were searching for changes from the Bazball era, day one of England's first Test in South Africa was not the place to find them.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "If you were searching for changes from the Bazball era, day one of England's first Test in South Africa was not the place to find them.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "England's performance was typical of the Bazballers. Some drama, some chaos, a rollicking opening stand followed by a maddening collapse.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "England's performance was typical of the Bazballers.",
-            "ko": ""
-          },
-          {
-            "en": "Some drama, some chaos, a rollicking opening stand followed by a maddening collapse.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "No, for signs of evolution under coach Stephen Fleming and captain Joe Root, you had to wait until day two in Johannesburg, when the new England revealed a little about themselves. The tourists ran through South Africa for 150 and ended with what surely will be a match-winning lead of 310 runs.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "No, for signs of evolution under coach Stephen Fleming and captain Joe Root, you had to wait until day two in Johannesburg, when the new England revealed a little about themselves.",
-            "ko": ""
-          },
-          {
-            "en": "The tourists ran through South Africa for 150 and ended with what surely will be a match-winning lead of 310 runs.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: A day later, England show glimpses of new era",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "A day later, England show glimpses of new era",
           "Historical retrospective",
           "Unrelated general weather"
         ],
