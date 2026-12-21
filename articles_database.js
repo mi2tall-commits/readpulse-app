@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_290272656387481184",
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "subtitle": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T20:43:08Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 104,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "China says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "China says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: China vows measures against US laws to restrict AI chip exports",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "China vows measures against US laws to restrict AI chip exports",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_258721750006006956",
     "title": "I asked an AI bot to make my phone calls. Here's what happened",
     "subtitle": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning....",
@@ -710,70 +787,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_761245246898264210",
-    "title": "Why packaging is becoming collectable",
-    "subtitle": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-11",
-    "addedAt": "2026-12-11T05:09:15Z",
-    "category": "tech",
+    "id": "auto_science_937074304531722813",
+    "title": "How to spot the peak of the Ursid meteor shower this week",
+    "subtitle": "The peak of the last meteor shower of the year is set to light up the night sky this week....",
+    "speaker": "BBC Science",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T20:43:08Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 93,
+    "wordCount": 103,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "For some biscuits the packaging is as important as the contents",
+        "en": "If you're fascinated by the night sky, then a pre-Christmas treat might be on the cards as the annual Ursid meteor shower makes an appearance.",
         "ko": "",
         "sentences": [
           {
-            "en": "For some biscuits the packaging is as important as the contents",
+            "en": "If you're fascinated by the night sky, then a pre-Christmas treat might be on the cards as the annual Ursid meteor shower makes an appearance.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Steve Goodman and his team at novelty biscuit tin company Silvercrane won't be getting much of a break around Christmas.",
+        "en": "Often overlooked in the bustle of the festive season, the Ursids are the last major meteor shower to peak this year. They are active between 17 and 26 December, with peak activity expected on 22 December.",
         "ko": "",
         "sentences": [
           {
-            "en": "Steve Goodman and his team at novelty biscuit tin company Silvercrane won't be getting much of a break around Christmas.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Not only is it their busiest time of year, but they also need to get back to work on the new tin designs for Christmas 2027.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Not only is it their busiest time of year, but they also need to get back to work on the new tin designs for Christmas 2027.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"I lose my mind in terms of where we are sometimes. We typically start looking at Christmas the following year from February onwards - so in February 2026, we'd have started on Christmas 2027,\" says Goodman.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"I lose my mind in terms of where we are sometimes.",
+            "en": "Often overlooked in the bustle of the festive season, the Ursids are the last major meteor shower to peak this year.",
             "ko": ""
           },
           {
-            "en": "We typically start looking at Christmas the following year from February onwards - so in February 2026, we'd have started on Christmas 2027,\" says Goodman.",
+            "en": "They are active between 17 and 26 December, with peak activity expected on 22 December.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Ursids originate from dust left behind by Comet 8P/Tuttle, which takes roughly 13.5 years to orbit the Sun.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Ursids originate from dust left behind by Comet 8P/Tuttle, which takes roughly 13.",
+            "ko": ""
+          },
+          {
+            "en": "5 years to orbit the Sun.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Unlike some other meteor showers that have been observed for centuries, the Ursids were only identified around the turn of the 20th century.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Unlike some other meteor showers that have been observed for centuries, the Ursids were only identified around the turn of the 20th century.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Why packaging is becoming collectable",
+      "글로벌 최신 소식: How to spot the peak of the Ursid meteor shower this week",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -781,7 +862,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Why packaging is becoming collectable",
+          "How to spot the peak of the Ursid meteor shower this week",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1504,66 +1585,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_652264337716836331",
-    "title": "Rare bats get £260k home renovation to protect species",
-    "subtitle": "A stone building and an old cottage are being renovated to make them better homes for rare bats....",
-    "speaker": "BBC Science",
-    "date": "2026-12-11",
-    "addedAt": "2026-12-12T04:58:56Z",
-    "category": "science",
+    "id": "auto_economy_290272656387481184",
+    "title": "China vows measures against US laws to restrict AI chip exports",
+    "subtitle": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....",
+    "speaker": "BBC Business",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T20:43:08Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 94,
+    "wordCount": 104,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "The rare type of bat is known to forage widely in north Wales",
+        "en": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy",
         "ko": "",
         "sentences": [
           {
-            "en": "The rare type of bat is known to forage widely in north Wales",
+            "en": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A £257,000 scheme to protect rare bats will see them housed in specially-renovated buildings in north Wales.",
+        "en": "China says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.",
         "ko": "",
         "sentences": [
           {
-            "en": "A £257,000 scheme to protect rare bats will see them housed in specially-renovated buildings in north Wales.",
+            "en": "China says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Rhinolophus hipposideros, also known as the lesser horseshoe bat, are found in Eryri national park, also known as Snowdonia.",
+        "en": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
         "ko": "",
         "sentences": [
           {
-            "en": "Rhinolophus hipposideros, also known as the lesser horseshoe bat, are found in Eryri national park, also known as Snowdonia.",
+            "en": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A project aimed at enhancing key habitats for nocturnal wildlife within the national park will see a new roof being put on a traditional stone building, improvement works to a listed cottage, and a temporary wooden hut built, to create better homes for the bats.",
+        "en": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.",
         "ko": "",
         "sentences": [
           {
-            "en": "A project aimed at enhancing key habitats for nocturnal wildlife within the national park will see a new roof being put on a traditional stone building, improvement works to a listed cottage, and a temporary wooden hut built, to create better homes for the bats.",
+            "en": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Rare bats get £260k home renovation to protect species",
+      "글로벌 최신 소식: China vows measures against US laws to restrict AI chip exports",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1571,7 +1652,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Rare bats get £260k home renovation to protect species",
+          "China vows measures against US laws to restrict AI chip exports",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2322,66 +2403,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_218591113594919060",
-    "title": "Ryanair reports data breach, affecting half a million passengers",
-    "subtitle": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information....",
-    "speaker": "BBC Business",
-    "date": "2026-12-12",
-    "addedAt": "2026-12-12T04:58:56Z",
-    "category": "economy",
+    "id": "auto_sports_416070600388214687",
+    "title": "Wimbledon expansion plans survive legal challenge",
+    "subtitle": "The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon....",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T20:43:09Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 107,
+    "wordCount": 117,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
+        "en": "The All England Club wants to build an extra 38 tennis courts",
         "ko": "",
         "sentences": [
           {
-            "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
+            "en": "The All England Club wants to build an extra 38 tennis courts",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
+        "en": "A project to almost triple the size of the Wimbledon tennis site is set to continue after the Court of Appeal dismissed a second challenge against the Greater London Authority's (GLA) decision to grant planning permission.",
         "ko": "",
         "sentences": [
           {
-            "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
+            "en": "A project to almost triple the size of the Wimbledon tennis site is set to continue after the Court of Appeal dismissed a second challenge against the Greater London Authority's (GLA) decision to grant planning permission.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
+        "en": "Campaign group Save Wimbledon Park (SWP) also lost a High Court challenge in July last year against the decision, made by London's deputy mayor for planning Jules Pipe in September 2024.",
         "ko": "",
         "sentences": [
           {
-            "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
+            "en": "Campaign group Save Wimbledon Park (SWP) also lost a High Court challenge in July last year against the decision, made by London's deputy mayor for planning Jules Pipe in September 2024.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
+        "en": "The move gave the All England Club the go-ahead to build 38 new tennis courts and an 8,000-seat stadium on the grounds of the former Wimbledon Park Golf Club, which will allow it to host Wimbledon qualifiers on-site.",
         "ko": "",
         "sentences": [
           {
-            "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
+            "en": "The move gave the All England Club the go-ahead to build 38 new tennis courts and an 8,000-seat stadium on the grounds of the former Wimbledon Park Golf Club, which will allow it to host Wimbledon qualifiers on-site.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Ryanair reports data breach, affecting half a million passengers",
+      "글로벌 최신 소식: Wimbledon expansion plans survive legal challenge",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2389,14 +2470,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Ryanair reports data breach, affecting half a million passengers",
+          "Wimbledon expansion plans survive legal challenge",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_53137363381136361",
@@ -2625,85 +2708,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
-    "id": "auto_sports_867167282475069100",
-    "title": "Raducanu set for Grand Slam return in Australia",
-    "subtitle": "Former British number one Emma Raducanu is named on the entry list for the Australian Open in January....",
-    "speaker": "BBC Tennis",
-    "date": "2026-12-09",
-    "addedAt": "2026-12-10T02:12:55Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 84,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Emma Raducanu practiced at Wimbledon in June before having to withdraw on the eve of her home Grand Slam",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Emma Raducanu practiced at Wimbledon in June before having to withdraw on the eve of her home Grand Slam",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Former British number one Emma Raducanu has been named on the entry list for the Australian Open in January.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Former British number one Emma Raducanu has been named on the entry list for the Australian Open in January.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Ten-time champion Novak Djokovic will make his 22nd appearance in the main draw, a record for the Open era.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Ten-time champion Novak Djokovic will make his 22nd appearance in the main draw, a record for the Open era.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "And although there is currently no spot for Serena Williams or Australia's Nick Kyrgios, they could be handed wildcards as five more are still to be awarded.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "And although there is currently no spot for Serena Williams or Australia's Nick Kyrgios, they could be handed wildcards as five more are still to be awarded.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Raducanu set for Grand Slam return in Australia",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Raducanu set for Grand Slam return in Australia",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3083,6 +3087,92 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_947888434194270305",
+    "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+    "subtitle": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T20:43:10Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 114,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "England striker Ollie Watkins is among the players attracting interest from Manchester United",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "England striker Ollie Watkins is among the players attracting interest from Manchester United",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Mauricio Pochettino has not said that precise phrase, but he has used the word 'reality' enough times over the past five weeks that he might as well have done.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Mauricio Pochettino has not said that precise phrase, but he has used the word 'reality' enough times over the past five weeks that he might as well have done.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Manchester United's reality is they will be bottom of the table on Christmas Day for the first time since 1936. In the Premier League era only four clubs out of 34 have survived from the position United now occupy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manchester United's reality is they will be bottom of the table on Christmas Day for the first time since 1936.",
+            "ko": ""
+          },
+          {
+            "en": "In the Premier League era only four clubs out of 34 have survived from the position United now occupy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "United have won two games in the Premier League all season, at home to newly promoted Ipswich and Coventry. Pochettino has secured three points in six games since replacing Michael Carrick last month.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "United have won two games in the Premier League all season, at home to newly promoted Ipswich and Coventry.",
+            "ko": ""
+          },
+          {
+            "en": "Pochettino has secured three points in six games since replacing Michael Carrick last month.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_188734613640161743",
     "title": "Man Utd's January signings need 'mentality for a relegation battle'",
     "subtitle": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing st...",
@@ -3165,69 +3255,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_771812785567371119",
-    "title": "Funeral home worker Sevada aiming to shock Littler",
-    "subtitle": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the seco...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-19",
-    "addedAt": "2026-12-19T16:26:30Z",
-    "category": "sports",
+    "id": "auto_culture_979887001220386050",
+    "title": "Aliens and Terminator actor Lance Henriksen dies at 86",
+    "subtitle": "The US actor also starred in Steven Spielberg's Close Encounters of the Third Kind in 1977....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T20:43:10Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 105,
+    "wordCount": 117,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Adam Sevada would get £25,000 for reaching the second round of the PDC World Darts Championship",
+        "en": "The actor, photographed in 1987, had more than 250 credits on the Internet Movie Database",
         "ko": "",
         "sentences": [
           {
-            "en": "Adam Sevada would get £25,000 for reaching the second round of the PDC World Darts Championship",
+            "en": "The actor, photographed in 1987, had more than 250 credits on the Internet Movie Database",
             "ko": ""
           }
         ]
       },
       {
-        "en": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
+        "en": "Actor Lance James Henriksen, whose roles included two James Cameron films - as loyal android Bishop in 1986 Aliens film and as Detective Vukovich 1984's The Terminator - has died at 86.",
         "ko": "",
         "sentences": [
           {
-            "en": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
+            "en": "Actor Lance James Henriksen, whose roles included two James Cameron films - as loyal android Bishop in 1986 Aliens film and as Detective Vukovich 1984's The Terminator - has died at 86.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Sevada, nicknamed The Reaper, was ranked 158 in the world prior to his first-round win against Maik Kuivenhoven, which set up his meeting with world champion and world number one Littler.",
+        "en": "Henriksen also starred the TV series Millennium, as an ex-FBI  profiler able to look inside the mind of a killer, which ran from 1996 to 1999, and was created by X-Files creator Chris Carter.",
         "ko": "",
         "sentences": [
           {
-            "en": "Sevada, nicknamed The Reaper, was ranked 158 in the world prior to his first-round win against Maik Kuivenhoven, which set up his meeting with world champion and world number one Littler.",
+            "en": "Henriksen also starred the TV series Millennium, as an ex-FBI  profiler able to look inside the mind of a killer, which ran from 1996 to 1999, and was created by X-Files creator Chris Carter.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"We all believe in ourselves and if we don't what are we doing up there in the first place?\" said the 41-year-old from Arizona.",
+        "en": "The actor, who has more than 250 credits on the Internet Movie Database, external (IMDB) died in Washington state on Thursday, his his ex-wife and manager after their divorce, Jane Henriksen, told The Associated Press, external.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"We all believe in ourselves and if we don't what are we doing up there in the first place?",
-            "ko": ""
-          },
-          {
-            "en": "\" said the 41-year-old from Arizona.",
+            "en": "The actor, who has more than 250 credits on the Internet Movie Database, external (IMDB) died in Washington state on Thursday, his his ex-wife and manager after their divorce, Jane Henriksen, told The Associated Press, external.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Funeral home worker Sevada aiming to shock Littler",
+      "글로벌 최신 소식: Aliens and Terminator actor Lance Henriksen dies at 86",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3235,16 +3322,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Funeral home worker Sevada aiming to shock Littler",
+          "Aliens and Terminator actor Lance Henriksen dies at 86",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_233710798040536637",
@@ -3951,83 +4036,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Lacey Turner forced to withdraw from Strictly after injury",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_225523905565364869",
-    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-    "subtitle": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-11",
-    "addedAt": "2026-12-12T04:58:57Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 144,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Don McLean's American Pie is one of the most enduring songs in popular music, and its mysterious lyrics about kings, jesters and the death of the American dream have sparked fevered speculation for decades - but McLean did reveal the truth of their meaning before his death.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Don McLean's American Pie is one of the most enduring songs in popular music, and its mysterious lyrics about kings, jesters and the death of the American dream have sparked fevered speculation for decades - but McLean did reveal the truth of their meaning before his death.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "McLean, who died on Thursday at the age of 81, will be best remembered for the anthem - a US number one for a month in 1972, which now sits in the Grammy Hall of Fame and was voted among the top five songs of the 20th Century, external.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "McLean, who died on Thursday at the age of 81, will be best remembered for the anthem - a US number one for a month in 1972, which now sits in the Grammy Hall of Fame and was voted among the top five songs of the 20th Century, external.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Over eight-and-a-half minutes, it's an evocative and poignant (and very catchy) trip through a turbulent time in US society, during which we encounter enigmatic characters and cryptic references to religion, royalty and rock stars.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Over eight-and-a-half minutes, it's an evocative and poignant (and very catchy) trip through a turbulent time in US society, during which we encounter enigmatic characters and cryptic references to religion, royalty and rock stars.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The US singer wanted it to be \"kaleidoscopic, dreamlike, impressionistic, yet understandable\", he said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The US singer wanted it to be \"kaleidoscopic, dreamlike, impressionistic, yet understandable\", he said.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
           "Historical retrospective",
           "Unrelated general weather"
         ],
