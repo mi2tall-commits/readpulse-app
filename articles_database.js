@@ -791,6 +791,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_888699036841681450",
+    "title": "US braces for storm that could bring Christmas travel disruption",
+    "subtitle": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas....",
+    "speaker": "BBC Science",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-21T03:42:31Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 89,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Watch: Storm to cause 'problems with Christmas travel' in the US",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Watch: Storm to cause 'problems with Christmas travel' in the US",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "People in the US travelling over the Christmas holidays could face disruption with a powerful winter storm on the horizon, forecasters warn.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "People in the US travelling over the Christmas holidays could face disruption with a powerful winter storm on the horizon, forecasters warn.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and is expected to last until Friday, Christmas Day.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and is expected to last until Friday, Christmas Day.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"This warmth will help foster the severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"This warmth will help foster the severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: US braces for storm that could bring Christmas travel disruption",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "US braces for storm that could bring Christmas travel disruption",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_645833808549736191",
     "title": "Eight people die as floods hit Tanzania's main city",
     "subtitle": "Weather agencies have warned that more rainfall is expected in the country in the coming days....",
@@ -1495,83 +1572,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Rare bats get £260k home renovation to protect species",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_99682936503802557",
-    "title": "Second terminal to reopen at Holyhead Port in the new year",
-    "subtitle": "The UK's second largest port has faced disruption for more than two years, partly due to weather damage....",
-    "speaker": "BBC Science",
-    "date": "2026-12-10",
-    "addedAt": "2026-12-11T05:09:15Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 92,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "There has been more than two years of disruption at Holyhead Port on Anglesey",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "There has been more than two years of disruption at Holyhead Port on Anglesey",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The UK's second busiest passenger ferry port will return to two-berth operations in the new year after more than two years of disruption following storm damage and a \"berthing incident\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The UK's second busiest passenger ferry port will return to two-berth operations in the new year after more than two years of disruption following storm damage and a \"berthing incident\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Stena Line, owner and operator of Holyhead Port on Anglesey, said its second berth would resume from 4 January 2027, describing it as an \"important milestone\" in ongoing maintenance work.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Stena Line, owner and operator of Holyhead Port on Anglesey, said its second berth would resume from 4 January 2027, describing it as an \"important milestone\" in ongoing maintenance work.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The company said the move was agreed with Irish Ferries, the other firm which sails from the port.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The company said the move was agreed with Irish Ferries, the other firm which sails from the port.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Second terminal to reopen at Holyhead Port in the new year",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Second terminal to reopen at Holyhead Port in the new year",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2921,6 +2921,89 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_791528259159366502",
+    "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+    "subtitle": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier ...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-20",
+    "addedAt": "2026-12-21T03:42:32Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 103,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas. Video, 00:10:17Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Up Next. Man Utd fan: 'Something I never thought I'd say!' Video, 00:01:20Man Utd fan: 'Something I never thought I'd say!'",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Man Utd fan: 'Something I never thought I'd say!",
+            "ko": ""
+          },
+          {
+            "en": "' Video, 00:01:20Man Utd fan: 'Something I never thought I'd say!",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Fans will start to trust me when Man Utd win games - Pochettino. Video, 00:01:40Fans will start to trust me when Man Utd win games - Pochettino",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Fans will start to trust me when Man Utd win games - Pochettino.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_399713921932669709",
     "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
     "subtitle": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League....",
@@ -2989,89 +3072,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
-  },
-  {
-    "id": "auto_sports_902960519043166307",
-    "title": "Hull punish Spurs' early errors to extend unbeaten run",
-    "subtitle": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbea...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-14",
-    "addedAt": "2026-12-15T09:21:33Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 108,
-    "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches.",
-            "ko": ""
-          },
-          {
-            "en": "Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Hull punish Spurs' early errors to extend unbeaten run. Video, 00:09:38Hull punish Spurs' early errors to extend unbeaten run",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Hull punish Spurs' early errors to extend unbeaten run.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Up Next. Wasted chances put Man Utd in relegation threat - Rooney. Video, 00:01:25Wasted chances put Man Utd in relegation threat - Rooney",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Wasted chances put Man Utd in relegation threat - Rooney.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury. Video, 00:02:46'That hurts a lot' - Emotional Joshua reflects on beating Fury",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "'That hurts a lot' - Emotional Joshua reflects on beating Fury.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Hull punish Spurs' early errors to extend unbeaten run",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Hull punish Spurs' early errors to extend unbeaten run",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3245,6 +3245,87 @@ const READPULSE_ARTICLES = [
     ],
     "sportSubcat": "other",
     "sportPriority": 4
+  },
+  {
+    "id": "auto_culture_233710798040536637",
+    "title": "'Dunesday' helps smash US box office record with $465m weekend",
+    "subtitle": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite ...",
+    "speaker": "BBC Arts",
+    "date": "2026-12-20",
+    "addedAt": "2026-12-21T03:42:33Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 117,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Combined, the pair brought in $443m of the overall sales in the US and Canadian market this weekend.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Combined, the pair brought in $443m of the overall sales in the US and Canadian market this weekend.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Disney's Doomsday follows on from the highest-grossing movie of all time, Avengers: Endgame, while Dune concludes a sweeping science-fiction trilogy from director Denis Villeneuve. Audiences could see both films from this week - an event dubbed Dunesday by fans.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Disney's Doomsday follows on from the highest-grossing movie of all time, Avengers: Endgame, while Dune concludes a sweeping science-fiction trilogy from director Denis Villeneuve.",
+            "ko": ""
+          },
+          {
+            "en": "Audiences could see both films from this week - an event dubbed Dunesday by fans.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The duel was compared to 2023's \"Barbenheimer\" battle - a clash between the comedy Barbie and historical drama \"Oppenheimer\", which pulled in almost $225m in the US on their opening weekend.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The duel was compared to 2023's \"Barbenheimer\" battle - a clash between the comedy Barbie and historical drama \"Oppenheimer\", which pulled in almost $225m in the US on their opening weekend.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: 'Dunesday' helps smash US box office record with $465m weekend",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "'Dunesday' helps smash US box office record with $465m weekend",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
   },
   {
     "id": "auto_culture_1055068863554481445",
@@ -3947,83 +4028,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_954464165883662148",
-    "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
-    "subtitle": "The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-11",
-    "addedAt": "2026-12-11T05:09:17Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 102,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Justice are one of the biggest dance acts in the world. This is their first venture into the world of video game soundtracks (L-R: Gaspard Augé and Xavier de Rosnay)",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Justice are one of the biggest dance acts in the world.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It's a chilly, overcast November afternoon in Paris, and Xavier de Rosnay and Gaspard Augé of Justice arrive at the synth-strewn Motorbass Studio determinedly wearing sunglasses.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It's a chilly, overcast November afternoon in Paris, and Xavier de Rosnay and Gaspard Augé of Justice arrive at the synth-strewn Motorbass Studio determinedly wearing sunglasses.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "You'd expect nothing less from the stylishly nonchalant duo - one of the biggest dance acts in the world.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "You'd expect nothing less from the stylishly nonchalant duo - one of the biggest dance acts in the world.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "But today they have good reason to shield their eyes, having just flown in from a festival in Miami marking the launch of Grand Theft Auto Vl.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "But today they have good reason to shield their eyes, having just flown in from a festival in Miami marking the launch of Grand Theft Auto Vl.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Justice: 'We made more music for GTA 6 than all our previous albums combined'",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
           "Historical retrospective",
           "Unrelated general weather"
         ],
