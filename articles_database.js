@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_9385259403549088",
+    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "subtitle": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22T05:16:01Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 111,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_290272656387481184",
     "title": "China vows measures against US laws to restrict AI chip exports",
     "subtitle": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....",
@@ -701,83 +778,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_218591113594919060",
-    "title": "Ryanair reports data breach, affecting half a million passengers",
-    "subtitle": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-12",
-    "addedAt": "2026-12-12T04:58:56Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 107,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Ryanair, Gumtree, and Wizz Air have become the latest companies to report that customer data has been compromised in a cyber-security incident.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The low-cost Irish airline Ryanair said on Friday that a data breach at third-party payment service APEXX had affected the personal information of up to half a million passengers, but no payment information had been accessed, it said.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "UK sales platform Gumtree also reported a \"cyber-security incident\" on Friday affecting private customer information.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The breaches follow multiple similar problems, including several days of disruption at the Department for Work and Pensions last month, and a string of other events in the UK and worldwide since.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Ryanair reports data breach, affecting half a million passengers",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Ryanair reports data breach, affecting half a million passengers",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1585,6 +1585,83 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_economy_947404253594788192",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "subtitle": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip tec...",
+    "speaker": "BBC Business",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22T05:16:04Z",
+    "category": "economy",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 111,
+    "keywords": [
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
+    ],
+    "paragraphs": [
+      {
+        "en": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with a suspected Chinese spy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The legislation comes after Nvidia's Jensen Huang admitted having an affair with a suspected Chinese spy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips,  and requiring firms to track semiconductors to prevent smuggling to restricted nations.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The US Congress has passed export legislation imposing controls on countries that manufacture equipment using American-made AI chips,  and requiring firms to track semiconductors to prevent smuggling to restricted nations.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed that he had an affair with a businesswoman suspected of being a Chinese spy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Lawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Lawmakers have become increasingly concerned in recent weeks about whether the US can maintain its edge over China in chip technology.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_economy_290272656387481184",
     "title": "China vows measures against US laws to restrict AI chip exports",
     "subtitle": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....",
@@ -2322,87 +2399,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_52531986941611966",
-    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "subtitle": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" im...",
-    "speaker": "BBC Business",
-    "date": "2026-12-12",
-    "addedAt": "2026-12-13T03:46:51Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 104,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed. Virgin Atlantic had about 100 customers affected.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed.",
-            "ko": ""
-          },
-          {
-            "en": "Virgin Atlantic had about 100 customers affected.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Ryanair and Jet2 hit by data breach on 575,000 passengers",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_416070600388214687",
     "title": "Wimbledon expansion plans survive legal challenge",
     "subtitle": "The All England Club wants to build 38 new tennis courts and an 8,000-seat stadium in Wimbledon....",
@@ -2925,6 +2921,93 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_149791262859092516",
+    "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "subtitle": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dra...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22T05:16:06Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 121,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea at Stamford Bridge. Second-half goals from Chelsea's Danny Welbeck and Joao Pedro are ruled out for offside following VAR reviews, while Villa's Joao Gomes is sent off for a second bookable offence.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea at Stamford Bridge.",
+            "ko": ""
+          },
+          {
+            "en": "Second-half goals from Chelsea's Danny Welbeck and Joao Pedro are ruled out for offside following VAR reviews, while Villa's Joao Gomes is sent off for a second bookable offence.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run. Video, 00:10:09Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Up Next. Buzz off! Swarm of bees stops game in Benin. Video, 00:01:19Buzz off! Swarm of bees stops game in Benin",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Swarm of bees stops game in Benin.",
+            "ko": ""
+          },
+          {
+            "en": "Video, 00:01:19Buzz off!",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Man Utd need to realise they are in relegation scrap - Rooney. Video, 00:02:55Man Utd need to realise they are in relegation scrap - Rooney",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Man Utd need to realise they are in relegation scrap - Rooney.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_791528259159366502",
     "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
     "subtitle": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier ...",
@@ -3008,66 +3091,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_399713921932669709",
-    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-    "subtitle": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League....",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-19",
-    "addedAt": "2026-12-20T03:21:46Z",
+    "id": "auto_sports_948410168172718799",
+    "title": "One rushed and one overturned - Aston Villa's red card chaos",
+    "subtitle": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22T05:16:07Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 89,
+    "wordCount": 114,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+        "en": "Alysson double helps ten-man Villa beat Chelsea to extend unbeaten run",
         "ko": "",
         "sentences": [
           {
-            "en": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+            "en": "Alysson double helps ten-man Villa beat Chelsea to extend unbeaten run",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two  Video, 00:10:28Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+        "en": "Unai Emery described Aston Villa's win at Chelsea as \"my Christmas\" - although that's probably not quite how his midfielder Joao Gomes will see it.",
         "ko": "",
         "sentences": [
           {
-            "en": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two  Video, 00:10:28Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+            "en": "Unai Emery described Aston Villa's win at Chelsea as \"my Christmas\" - although that's probably not quite how his midfielder Joao Gomes will see it.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Up Next. Root reacts to Baker becoming IPL's most expensive England player. Video, 00:00:48Root reacts to Baker becoming IPL's most expensive England player",
+        "en": "Alysson's two goals in the first half ultimately proved enough for Villa to extend their unbeaten Premier League run to 12 matches, but the second half became a story of one red card that was but arguably shouldn't have been, and one that initially was but ultimately wasn't.",
         "ko": "",
         "sentences": [
           {
-            "en": "Root reacts to Baker becoming IPL's most expensive England player.",
+            "en": "Alysson's two goals in the first half ultimately proved enough for Villa to extend their unbeaten Premier League run to 12 matches, but the second half became a story of one red card that was but arguably shouldn't have been, and one that initially was but ultimately wasn't.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The teen sprinter whose unusual style went viral. Video, 00:01:30The teen sprinter whose unusual style went viral",
+        "en": "It all happened during a whirlwind 10-minute spell, with Gomes the first to be sent for an early bath after receiving a second booking for a clash with Moises Caicedo.",
         "ko": "",
         "sentences": [
           {
-            "en": "The teen sprinter whose unusual style went viral.",
+            "en": "It all happened during a whirlwind 10-minute spell, with Gomes the first to be sent for an early bath after receiving a second booking for a clash with Moises Caicedo.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "글로벌 최신 소식: One rushed and one overturned - Aston Villa's red card chaos",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3075,7 +3157,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+          "One rushed and one overturned - Aston Villa's red card chaos",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3083,8 +3165,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_947888434194270305",
@@ -3173,69 +3255,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_188734613640161743",
-    "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-    "subtitle": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing st...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-20",
-    "addedAt": "2026-12-20T16:42:26Z",
-    "category": "sports",
+    "id": "auto_culture_1016201076614799427",
+    "title": "Four Seasons singer Frankie Valli dies aged 92",
+    "subtitle": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-21",
+    "addedAt": "2026-12-22T05:16:09Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 180,
+    "wordCount": 91,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "That was my answer to one chairman who asked me what I needed from the players I wanted to bring into a struggling club - and exactly the same will apply to Manchester United in the January transfer window.",
+        "en": "Watch: Moment Frankie Valli awarded star on Hollywood Walk of Fame",
         "ko": "",
         "sentences": [
           {
-            "en": "That was my answer to one chairman who asked me what I needed from the players I wanted to bring into a struggling club - and exactly the same will apply to Manchester United in the January transfer window.",
+            "en": "Watch: Moment Frankie Valli awarded star on Hollywood Walk of Fame",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It was never easy finding players with the right mentality to come into a relegation battle - and they are hard to find today, too - but they would still be worth their weight in gold to Mauricio Pochettino.",
+        "en": "Frankie Valli, the Four Seasons singer who inspired the musical Jersey Boys, has died at the age of 92.",
         "ko": "",
         "sentences": [
           {
-            "en": "It was never easy finding players with the right mentality to come into a relegation battle - and they are hard to find today, too - but they would still be worth their weight in gold to Mauricio Pochettino.",
+            "en": "Frankie Valli, the Four Seasons singer who inspired the musical Jersey Boys, has died at the age of 92.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "One thing is already clear to me from Pochettino's first five Premier League games in charge. With this group of players an open, possession-based strategy will just not work, irrespective of some people connected to the club still believing it is the right direction to take.",
+        "en": "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website, where they described Valli as \"a voice that became part of the soundtrack of generations\".",
         "ko": "",
         "sentences": [
           {
-            "en": "One thing is already clear to me from Pochettino's first five Premier League games in charge.",
-            "ko": ""
-          },
-          {
-            "en": "With this group of players an open, possession-based strategy will just not work, irrespective of some people connected to the club still believing it is the right direction to take.",
+            "en": "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website, where they described Valli as \"a voice that became part of the soundtrack of generations\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "In fact, I am not sure those individuals realise this United team just aren't up to it, even though by trying to play total football from back to front, they have conceded more goals in all competitions by the start of this weekend - 46 - than any club side in Europe's top-five leagues this season.",
+        "en": "\"Our hearts are broken, but we are filled with gratitude for the years we shared with him and for the extraordinary gift he leaves behind,\" it read.",
         "ko": "",
         "sentences": [
           {
-            "en": "In fact, I am not sure those individuals realise this United team just aren't up to it, even though by trying to play total football from back to front, they have conceded more goals in all competitions by the start of this weekend - 46 - than any club side in Europe's top-five leagues this season.",
+            "en": "\"Our hearts are broken, but we are filled with gratitude for the years we shared with him and for the extraordinary gift he leaves behind,\" it read.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Man Utd's January signings need 'mentality for a relegation battle'",
+      "글로벌 최신 소식: Four Seasons singer Frankie Valli dies aged 92",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3243,16 +3322,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Man Utd's January signings need 'mentality for a relegation battle'",
+          "Four Seasons singer Frankie Valli dies aged 92",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_979887001220386050",
@@ -3951,91 +4028,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Lacey Turner quit Strictly with suspected broken rib",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_117923552394041889",
-    "title": "Lacey Turner forced to withdraw from Strictly after injury",
-    "subtitle": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-12",
-    "addedAt": "2026-12-13T03:46:52Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 104,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "EastEnders star Lacey Turner has withdrawn from Strictly Come Dancing after sustaining an injury.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "EastEnders star Lacey Turner has withdrawn from Strictly Come Dancing after sustaining an injury.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The actress and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show alongside four other couples.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The actress and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show alongside four other couples.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Strictly hosts Emma Willis, Josh Widdicombe and Johannes Radebe announced the withdrawal at the beginning of the show, saying it had been taken following medical advice.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Strictly hosts Emma Willis, Josh Widdicombe and Johannes Radebe announced the withdrawal at the beginning of the show, saying it had been taken following medical advice.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Willis told viewers: \"As you may have noticed, we are very sadly missing one of our semi-finalists. Earlier today Lacey sustained an injury... she is unable to dance, which means that - absolutely heartbreakingly - Lacey and Vito are out of the competition.\"",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Willis told viewers: \"As you may have noticed, we are very sadly missing one of our semi-finalists.",
-            "ko": ""
-          },
-          {
-            "en": "Earlier today Lacey sustained an injury...",
-            "ko": ""
-          },
-          {
-            "en": "she is unable to dance, which means that - absolutely heartbreakingly - Lacey and Vito are out of the competition.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Lacey Turner forced to withdraw from Strictly after injury",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Lacey Turner forced to withdraw from Strictly after injury",
           "Historical retrospective",
           "Unrelated general weather"
         ],
