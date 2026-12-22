@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_519677254795447638",
+    "title": "Major Xbox outage stops some gamers from logging in and playing games",
+    "subtitle": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22T18:39:44Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 117,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "A major Xbox outage which left some gamers unable to sign in to their Xbox Live account and play digital games has now been resolved.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "A major Xbox outage which left some gamers unable to sign in to their Xbox Live account and play digital games has now been resolved.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "According to outage tracker Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with launching games and logging in.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "According to outage tracker Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with launching games and logging in.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"Sign-in and other online services have now recovered. Thank you for your patience today, and we're sorry for the disruption,\" said Xbox support said in its latest update on X, external.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"Sign-in and other online services have now recovered.",
+            "ko": ""
+          },
+          {
+            "en": "Thank you for your patience today, and we're sorry for the disruption,\" said Xbox support said in its latest update on X, external.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"Any chance you can let us play the games we own offline,\" one gamer, external posted after the initial disruption, highlighting how such issues can leave players locked out of digital-only titles like GTA 6.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"Any chance you can let us play the games we own offline,\" one gamer, external posted after the initial disruption, highlighting how such issues can leave players locked out of digital-only titles like GTA 6.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Major Xbox outage stops some gamers from logging in and playing games",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Major Xbox outage stops some gamers from logging in and playing games",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_9385259403549088",
     "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
     "subtitle": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals....",
@@ -706,70 +787,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_52531986941611966",
-    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "subtitle": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" im...",
-    "speaker": "BBC Technology",
-    "date": "2026-12-12",
-    "addedAt": "2026-12-13T03:46:50Z",
-    "category": "tech",
+    "id": "auto_science_1131624745881292349",
+    "title": "Festive 1p supermarket veg sale causes farmer fury",
+    "subtitle": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs....",
+    "speaker": "BBC Science",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22T18:39:44Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
     "wordCount": 104,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
+        "en": "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
         "ko": "",
         "sentences": [
           {
-            "en": "Ryanair and Jet2 are among the latest companies to have been hit a cyber-security incident where customer data has been compromised.",
+            "en": "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed. Virgin Atlantic had about 100 customers affected.",
+        "en": "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
         "ko": "",
         "sentences": [
           {
-            "en": "Ryanair said on Friday a data breach at third-party payment service Apexx had affected the personal information of about 500,000 passengers, but no payment information had been accessed.",
-            "ko": ""
-          },
-          {
-            "en": "Virgin Atlantic had about 100 customers affected.",
+            "en": "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
+        "en": "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Jet2 said 75,000 customers had their \"limited personal data\" impacted, while 23 customers - who have all been contacted - had payment details accessed.",
+            "en": "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
+        "en": "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p.",
         "ko": "",
         "sentences": [
           {
-            "en": "Apexx confirmed to the BBC it had identified a \"security incident\" that had affected Ryanair and Jet2 customers, but said it was \"quickly contained\".",
+            "en": "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Ryanair and Jet2 hit by data breach on 575,000 passengers",
+      "글로벌 최신 소식: Festive 1p supermarket veg sale causes farmer fury",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -777,7 +854,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+          "Festive 1p supermarket veg sale causes farmer fury",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1508,66 +1585,82 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_453156951515297427",
-    "title": "Escaped tiger recaptured alive in India after a week on loose",
-    "subtitle": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats....",
-    "speaker": "BBC Science",
-    "date": "2026-12-13",
-    "addedAt": "2026-12-13T03:46:51Z",
-    "category": "science",
+    "id": "auto_economy_528013715100760795",
+    "title": "UK government borrows less than expected in November",
+    "subtitle": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down....",
+    "speaker": "BBC Business",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22T18:39:45Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 108,
+    "wordCount": 113,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "A Bengal tiger that escaped from a wildlife rescue centre near Chennai in southern India has been recaptured alive, officials say.",
+        "en": "The UK government borrowed less than forecast in November, official figures show.",
         "ko": "",
         "sentences": [
           {
-            "en": "A Bengal tiger that escaped from a wildlife rescue centre near Chennai in southern India has been recaptured alive, officials say.",
+            "en": "The UK government borrowed less than forecast in November, official figures show.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Forest minister of the state of Tamil Nadu, Ranjith Kumar, confirmed on Sunday the 12-year-old male tiger, officially identified as GFD22, was healthy and active.",
+        "en": "Net borrowing - the difference between tax receipts and government spending - reached £8.7bn, the Office for National Statistics said, which is lower than the same month last year.",
         "ko": "",
         "sentences": [
           {
-            "en": "Forest minister of the state of Tamil Nadu, Ranjith Kumar, confirmed on Sunday the 12-year-old male tiger, officially identified as GFD22, was healthy and active.",
+            "en": "Net borrowing - the difference between tax receipts and government spending - reached £8.",
+            "ko": ""
+          },
+          {
+            "en": "7bn, the Office for National Statistics said, which is lower than the same month last year.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The animal - which officials say killed two plantation workers in the past - triggered an intensive search using elephants, armed commandos, thermal drones and even live goats after escaping the rehabilitation centre on 5 December.",
+        "en": "It is better than economists and the Office for Budget Responsibility (OBR) predicted but it is mainly because of a change in the way that the government accounts for student loans. Other data shows the government paid £8.1bn in interest on its debt, a record figure for November.",
         "ko": "",
         "sentences": [
           {
-            "en": "The animal - which officials say killed two plantation workers in the past - triggered an intensive search using elephants, armed commandos, thermal drones and even live goats after escaping the rehabilitation centre on 5 December.",
+            "en": "It is better than economists and the Office for Budget Responsibility (OBR) predicted but it is mainly because of a change in the way that the government accounts for student loans.",
+            "ko": ""
+          },
+          {
+            "en": "Other data shows the government paid £8.",
+            "ko": ""
+          },
+          {
+            "en": "1bn in interest on its debt, a record figure for November.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Minister Kumar said they would conduct a detailed review of how the tiger escaped and security at the rescue centre in Vandalur would be fully upgraded.",
+        "en": "Meanwhile, UK economic growth between July and September was revised down from 0.7% to 0.6%, mainly because of declining activity in the construction sector.",
         "ko": "",
         "sentences": [
           {
-            "en": "Minister Kumar said they would conduct a detailed review of how the tiger escaped and security at the rescue centre in Vandalur would be fully upgraded.",
+            "en": "Meanwhile, UK economic growth between July and September was revised down from 0.",
+            "ko": ""
+          },
+          {
+            "en": "6%, mainly because of declining activity in the construction sector.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Escaped tiger recaptured alive in India after a week on loose",
+      "글로벌 최신 소식: UK government borrows less than expected in November",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1575,7 +1668,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Escaped tiger recaptured alive in India after a week on loose",
+          "UK government borrows less than expected in November",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2314,74 +2407,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_889447807062915149",
-    "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-    "subtitle": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happe...",
-    "speaker": "BBC Business",
-    "date": "2026-12-13",
-    "addedAt": "2026-12-14T03:06:17Z",
-    "category": "economy",
+    "id": "auto_sports_854599121443405222",
+    "title": "Trotman succeeds Smith as GB's Davis Cup captain",
+    "subtitle": "James Trotman succeeds the long-serving Leon Smith as Great Britain's Davis Cup captain....",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22T18:39:45Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 95,
+    "wordCount": 84,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "The renewed search has brought fresh hope that the mystery may finally be solved, as families continue to endure more than a decade of uncertainty while awaiting answers about the aircraft's disappearance",
+        "en": "Trotman (left) has worked with Smith (right) for a number of years",
         "ko": "",
         "sentences": [
           {
-            "en": "The renewed search has brought fresh hope that the mystery may finally be solved, as families continue to endure more than a decade of uncertainty while awaiting answers about the aircraft's disappearance",
+            "en": "Trotman (left) has worked with Smith (right) for a number of years",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"Goodnight, Malaysian Three Seven Zero.\" Those words sparked one of the most enduring mysteries the aviation industry has ever known.",
+        "en": "James Trotman has succeeded the long-serving Leon Smith as Great Britain's Davis Cup captain.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"Goodnight, Malaysian Three Seven Zero.",
-            "ko": ""
-          },
-          {
-            "en": "\" Those words sparked one of the most enduring mysteries the aviation industry has ever known.",
+            "en": "James Trotman has succeeded the long-serving Leon Smith as Great Britain's Davis Cup captain.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014. There were 239 people on board.",
+        "en": "Smith stepped down in November after 16 years in charge, during which time he ended Britain's 79-year wait to win the Davis Cup with victory in the 2015 final against Belgium.",
         "ko": "",
         "sentences": [
           {
-            "en": "They formed the final radio transmission from Malaysia Airlines flight MH370 before it disappeared, on 8 March 2014.",
-            "ko": ""
-          },
-          {
-            "en": "There were 239 people on board.",
+            "en": "Smith stepped down in November after 16 years in charge, during which time he ended Britain's 79-year wait to win the Davis Cup with victory in the 2015 final against Belgium.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.",
+        "en": "Trotman, the Lawn Tennis Association men's national coach, has been with the LTA since 2011 and has worked closely with Smith, 50, for a number of years.",
         "ko": "",
         "sentences": [
           {
-            "en": "Four years later, the accident investigation team in Malaysia released a 500-page report, external, filled with data and analysis.",
+            "en": "Trotman, the Lawn Tennis Association men's national coach, has been with the LTA since 2011 and has worked closely with Smith, 50, for a number of years.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+      "글로벌 최신 소식: Trotman succeeds Smith as GB's Davis Cup captain",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2389,14 +2474,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+          "Trotman succeeds Smith as GB's Davis Cup captain",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_416070600388214687",
@@ -2625,85 +2712,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
-    "id": "auto_sports_306672527933835164",
-    "title": "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
-    "subtitle": "Jamie Murray has confirms his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspiration...",
-    "speaker": "BBC Tennis",
-    "date": "2026-12-11",
-    "addedAt": "2026-12-12T04:58:56Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 85,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Jamie and Andy Murray have both retired from competitive tennis",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Jamie and Andy Murray have both retired from competitive tennis",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Jamie Murray has confirmed his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspirational\" brother Andy's to take should he ever decide he wants it.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Jamie Murray has confirmed his interest in becoming Great Britain's Davis Cup captain but believes the job is probably \"inspirational\" brother Andy's to take should he ever decide he wants it.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 40-year-old nevertheless understands why James Trotman may get the nod to replace Leon Smith.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 40-year-old nevertheless understands why James Trotman may get the nod to replace Leon Smith.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Smith stepped down after 16 years following last month's semi-final defeat by Spain in Bologna and a replacement must be confirmed soon before a tie with Peru in February.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Smith stepped down after 16 years following last month's semi-final defeat by Spain in Bologna and a replacement must be confirmed soon before a tie with Peru in February.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Jamie Murray seeks Davis Cup captaincy but defers to Andy",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Jamie Murray seeks Davis Cup captaincy but defers to Andy",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3091,6 +3099,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_601587942668548247",
+    "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+    "subtitle": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22T18:39:47Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 126,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The 30-year-old England forward left Villa to join Saudi Arabian club Al-Hilal in the summer and has been linked with moves to Manchester United and Tottenham Hotspur in January.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The 30-year-old England forward left Villa to join Saudi Arabian club Al-Hilal in the summer and has been linked with moves to Manchester United and Tottenham Hotspur in January.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "United are bottom of the Premier League, while Spurs have scored just 17 goals - the joint third worst tally - in the top flight this season.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "United are bottom of the Premier League, while Spurs have scored just 17 goals - the joint third worst tally - in the top flight this season.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"I don't think [the reports] said I want to leave, I think it said the teams are interested in me - and they are, but I am happy here,\" said Watkins after scoring his 11th league goal of the season for top-of-the-table Al-Hilal in a 4-0 win against Al-Riyadh on Monday.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"I don't think [the reports] said I want to leave, I think it said the teams are interested in me - and they are, but I am happy here,\" said Watkins after scoring his 11th league goal of the season for top-of-the-table Al-Hilal in a 4-0 win against Al-Riyadh on Monday.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Man Utd target Watkins has 'no interest' in Premier League return",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Man Utd target Watkins has 'no interest' in Premier League return",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_948410168172718799",
     "title": "One rushed and one overturned - Aston Villa's red card chaos",
     "subtitle": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?...",
@@ -3169,73 +3255,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_947888434194270305",
-    "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-    "subtitle": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-21",
-    "addedAt": "2026-12-21T20:43:10Z",
-    "category": "sports",
+    "id": "auto_culture_998428958712744785",
+    "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+    "subtitle": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-22T18:39:47Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 114,
+    "wordCount": 102,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "England striker Ollie Watkins is among the players attracting interest from Manchester United",
+        "en": "Avengers: Doomsday made almost $1bn at box offices around the world at the weekend",
         "ko": "",
         "sentences": [
           {
-            "en": "England striker Ollie Watkins is among the players attracting interest from Manchester United",
+            "en": "Avengers: Doomsday made almost $1bn at box offices around the world at the weekend",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Mauricio Pochettino has not said that precise phrase, but he has used the word 'reality' enough times over the past five weeks that he might as well have done.",
+        "en": "Disney has allowed all cinemas to show Avengers: Doomsday's post-credits scene, not just venues screening the movie in its premium format, following a backlash from fans.",
         "ko": "",
         "sentences": [
           {
-            "en": "Mauricio Pochettino has not said that precise phrase, but he has used the word 'reality' enough times over the past five weeks that he might as well have done.",
+            "en": "Disney has allowed all cinemas to show Avengers: Doomsday's post-credits scene, not just venues screening the movie in its premium format, following a backlash from fans.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manchester United's reality is they will be bottom of the table on Christmas Day for the first time since 1936. In the Premier League era only four clubs out of 34 have survived from the position United now occupy.",
+        "en": "The post-credits scene is a much-anticipated part of Marvel films, but when Doomsday was released last week many viewers were angered to discover it was only included on screens branded as Disney's Infinity Vision.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manchester United's reality is they will be bottom of the table on Christmas Day for the first time since 1936.",
-            "ko": ""
-          },
-          {
-            "en": "In the Premier League era only four clubs out of 34 have survived from the position United now occupy.",
+            "en": "The post-credits scene is a much-anticipated part of Marvel films, but when Doomsday was released last week many viewers were angered to discover it was only included on screens branded as Disney's Infinity Vision.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "United have won two games in the Premier League all season, at home to newly promoted Ipswich and Coventry. Pochettino has secured three points in six games since replacing Michael Carrick last month.",
+        "en": "Infinity Vision is Disney's alternative to Imax, for bigger screens with higher picture and sound quality, but it isn't available in all cinemas and tickets can cost extra.",
         "ko": "",
         "sentences": [
           {
-            "en": "United have won two games in the Premier League all season, at home to newly promoted Ipswich and Coventry.",
-            "ko": ""
-          },
-          {
-            "en": "Pochettino has secured three points in six games since replacing Michael Carrick last month.",
+            "en": "Infinity Vision is Disney's alternative to Imax, for bigger screens with higher picture and sound quality, but it isn't available in all cinemas and tickets can cost extra.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+      "글로벌 최신 소식: Avengers: Doomsday post-credits scene added to all screenings after outcry",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3243,16 +3322,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
+          "Avengers: Doomsday post-credits scene added to all screenings after outcry",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_1016201076614799427",
@@ -3951,83 +4028,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_164834322093972899",
-    "title": "Lacey Turner quit Strictly with suspected broken rib",
-    "subtitle": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-13",
-    "addedAt": "2026-12-14T03:06:21Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 97,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "EastEnders star Lacey Turner withdrew from Strictly Come Dancing after sustaining a suspected broken rib, her agent has said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "EastEnders star Lacey Turner withdrew from Strictly Come Dancing after sustaining a suspected broken rib, her agent has said.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In a statement, Scott Mitchell said the actress suffered the injury during the show's dress rehearsal on Saturday afternoon and \"after an X-ray and medical advice it was decided that Lacey should not continue with her performance\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In a statement, Scott Mitchell said the actress suffered the injury during the show's dress rehearsal on Saturday afternoon and \"after an X-ray and medical advice it was decided that Lacey should not continue with her performance\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"There will be more scans to determine the exact nature of the incident,\" he added.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"There will be more scans to determine the exact nature of the incident,\" he added.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Turner and her professional dance partner Vito Coppola were due to appear in Saturday evening's semi-final show being filmed at Elstree Studios alongside four other couples.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Turner and her professional dance partner Vito Coppola were due to appear in Saturday evening's semi-final show being filmed at Elstree Studios alongside four other couples.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Lacey Turner quit Strictly with suspected broken rib",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Lacey Turner quit Strictly with suspected broken rib",
           "Historical retrospective",
           "Unrelated general weather"
         ],
