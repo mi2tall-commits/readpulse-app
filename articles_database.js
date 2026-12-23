@@ -1,6 +1,107 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_903878209071334036",
+    "title": "Why TV prices are beating inflation",
+    "subtitle": "When most things are getting more expensive, televisions have become better value. Why is that?...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T04:32:24Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 114,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, \"Appliances – Electronics – Mattresses.\" Televisions are just one of many diverse products jostling for your attention here.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, \"Appliances – Electronics – Mattresses.",
+            "ko": ""
+          },
+          {
+            "en": "\" Televisions are just one of many diverse products jostling for your attention here.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Manager Tony Ray has sold TVs for 30 years. He remembers chunky, cathode-ray tube models. Plasma screens. And, more recently, the emergence of truly gigantic TVs.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Manager Tony Ray has sold TVs for 30 years.",
+            "ko": ""
+          },
+          {
+            "en": "He remembers chunky, cathode-ray tube models.",
+            "ko": ""
+          },
+          {
+            "en": "Plasma screens.",
+            "ko": ""
+          },
+          {
+            "en": "And, more recently, the emergence of truly gigantic TVs.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"Ten years ago… most people couldn't afford a 100-inch TV,\" says Ray. But now? \"The average person, if they have the space for a larger screen, they can get the larger screen.\"",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"Ten years ago… most people couldn't afford a 100-inch TV,\" says Ray.",
+            "ko": ""
+          },
+          {
+            "en": "\"The average person, if they have the space for a larger screen, they can get the larger screen.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "\"I've sold TVs for a long time,\" he adds. \"It's never been like this.\"",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "\"I've sold TVs for a long time,\" he adds.",
+            "ko": ""
+          },
+          {
+            "en": "\"It's never been like this.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Why TV prices are beating inflation",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Why TV prices are beating inflation",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_519677254795447638",
     "title": "Major Xbox outage stops some gamers from logging in and playing games",
     "subtitle": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"....",
@@ -706,70 +807,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_144902678713340689",
-    "title": "Should India's bank customers be worried about their money?",
-    "subtitle": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-13",
-    "addedAt": "2026-12-14T03:06:16Z",
-    "category": "tech",
+    "id": "auto_science_817817760846178793",
+    "title": "SpaceX completes first full recovery of Starship rocket",
+    "subtitle": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered....",
+    "speaker": "BBC Science",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T04:32:24Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 106,
+    "wordCount": 101,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Governments worldwide are stepping up warnings over cyber-attacks, online scams and threats to critical infrastructure",
+        "en": "SpaceX has completed its first-ever double catch after successfully catching Starship Flight 16’s upper stage on Tuesday afternoon. SpaceX recovered the Super Heavy booster minutes after liftoff on Monday. Tuesday's catch marks the first time both stages of an orbital rocket have been recovered.",
         "ko": "",
         "sentences": [
           {
-            "en": "Governments worldwide are stepping up warnings over cyber-attacks, online scams and threats to critical infrastructure",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"The news about cyber-threats and scams from around the world is worrying. I wonder how safe our money is in the banks,\" said Navin (name changed), a retired banker himself.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"The news about cyber-threats and scams from around the world is worrying.",
+            "en": "SpaceX has completed its first-ever double catch after successfully catching Starship Flight 16’s upper stage on Tuesday afternoon.",
             "ko": ""
           },
           {
-            "en": "I wonder how safe our money is in the banks,\" said Navin (name changed), a retired banker himself.",
+            "en": "SpaceX recovered the Super Heavy booster minutes after liftoff on Monday.",
+            "ko": ""
+          },
+          {
+            "en": "Tuesday's catch marks the first time both stages of an orbital rocket have been recovered.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "While many of his peers opted to consolidate their banking with a single institution after retirement for convenience, Navin has retained accounts with several banks as a safeguard against unforeseen eventualities.",
+        "en": "In previous launches, SpaceX has caught the Super Heavy booster and the upper stage, but never both from the same launch.",
         "ko": "",
         "sentences": [
           {
-            "en": "While many of his peers opted to consolidate their banking with a single institution after retirement for convenience, Navin has retained accounts with several banks as a safeguard against unforeseen eventualities.",
+            "en": "In previous launches, SpaceX has caught the Super Heavy booster and the upper stage, but never both from the same launch.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"The realisation that cyber-threats to banks and digital scams are real is happening to people now…I wonder if our banking system is strong enough to withstand these risks,\" he said.",
+        "en": "SpaceX completes first full recovery of Starship rocket. Video, 00:00:28SpaceX completes first full recovery of Starship rocket",
         "ko": "",
         "sentences": [
           {
-            "en": "\"The realisation that cyber-threats to banks and digital scams are real is happening to people now…I wonder if our banking system is strong enough to withstand these risks,\" he said.",
+            "en": "SpaceX completes first full recovery of Starship rocket.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Up Next. SpaceX makes historic double catch of Starship rocket. Video, 00:01:09SpaceX makes historic double catch of Starship rocket",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "SpaceX makes historic double catch of Starship rocket.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Should India's bank customers be worried about their money?",
+      "글로벌 최신 소식: SpaceX completes first full recovery of Starship rocket",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -777,7 +882,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Should India's bank customers be worried about their money?",
+          "SpaceX completes first full recovery of Starship rocket",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1496,78 +1601,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_629089935060818830",
-    "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-    "subtitle": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag....",
-    "speaker": "BBC Science",
-    "date": "2026-12-14",
-    "addedAt": "2026-12-14T03:06:17Z",
-    "category": "science",
+    "id": "auto_economy_1131624745881292349",
+    "title": "Festive 1p supermarket veg sale causes farmer fury",
+    "subtitle": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs....",
+    "speaker": "BBC Business",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-23T04:32:24Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 127,
+    "wordCount": 104,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+        "en": "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
         "ko": "",
         "sentences": [
           {
-            "en": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+            "en": "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
             "ko": ""
           }
         ]
       },
       {
-        "en": "In a sterile room in Stevenage hangs a machine that was built to reach another world. It is a squat, dark drum of carbon fibre, its decks edged in blue and studded with bolt holes. Patches of crinkled silver foil catch the light, like scales.",
+        "en": "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
         "ko": "",
         "sentences": [
           {
-            "en": "In a sterile room in Stevenage hangs a machine that was built to reach another world.",
-            "ko": ""
-          },
-          {
-            "en": "It is a squat, dark drum of carbon fibre, its decks edged in blue and studded with bolt holes.",
-            "ko": ""
-          },
-          {
-            "en": "Patches of crinkled silver foil catch the light, like scales.",
+            "en": "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "This is the Orbit Insertion Module. It was designed for one decisive purpose - to help manoeuvre the European Space Agency's (ESA) Earth Return Orbiter, the biggest spacecraft to enter Mars's orbit, as it neared the planet so Martian gravity could catch it.",
+        "en": "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
         "ko": "",
         "sentences": [
           {
-            "en": "This is the Orbit Insertion Module.",
-            "ko": ""
-          },
-          {
-            "en": "It was designed for one decisive purpose - to help manoeuvre the European Space Agency's (ESA) Earth Return Orbiter, the biggest spacecraft to enter Mars's orbit, as it neared the planet so Martian gravity could catch it.",
+            "en": "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Its job done, the module would cast itself off like a spent rocket stage and then circle the Red Planet for more than 50 years.",
+        "en": "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p.",
         "ko": "",
         "sentences": [
           {
-            "en": "Its job done, the module would cast itself off like a spent rocket stage and then circle the Red Planet for more than 50 years.",
+            "en": "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+      "글로벌 최신 소식: Festive 1p supermarket veg sale causes farmer fury",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1575,7 +1668,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+          "Festive 1p supermarket veg sale causes farmer fury",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2326,87 +2419,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_179705203401898",
-    "title": "US signs trade deals with Vietnam and India at G20",
-    "subtitle": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace....",
-    "speaker": "BBC Business",
-    "date": "2026-12-15",
-    "addedAt": "2026-12-15T09:21:30Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 111,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "US President Donald Trump has announced interim trade agreements with India and Vietnam on the sidelines of the G20 summit in Miami.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "US President Donald Trump has announced interim trade agreements with India and Vietnam on the sidelines of the G20 summit in Miami.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Few details of the deal with India were released at the signing, but Trump said  it was worth \"at least $500 billion\", and included Indian purchases of new Boeing  aircraft.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Few details of the deal with India were released at the signing, but Trump said  it was worth \"at least $500 billion\", and included Indian purchases of new Boeing  aircraft.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Signing the deal with Vietnam, Trump said it would eliminate Vietnamese tariffs on most US exports and deepen ties between the two countries. The deal also includes Vietnamese purchases of US agricultural products and Boeing aircraft.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Signing the deal with Vietnam, Trump said it would eliminate Vietnamese tariffs on most US exports and deepen ties between the two countries.",
-            "ko": ""
-          },
-          {
-            "en": "The deal also includes Vietnamese purchases of US agricultural products and Boeing aircraft.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Trump did not specify the tariff rate Washington intends to impose on Vietnamese goods, following last month's warning that duties could reach 35%.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Trump did not specify the tariff rate Washington intends to impose on Vietnamese goods, following last month's warning that duties could reach 35%.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: US signs trade deals with Vietnam and India at G20",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "US signs trade deals with Vietnam and India at G20",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_854599121443405222",
     "title": "Trotman succeeds Smith as GB's Davis Cup captain",
     "subtitle": "James Trotman succeeds the long-serving Leon Smith as Great Britain's Davis Cup captain....",
@@ -3099,6 +3111,92 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_301326440049093198",
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "subtitle": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-22",
+    "addedAt": "2026-12-23T04:32:25Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 80,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Argentina won the 2022 World Cup with a 4-2 penalty shootout victory over France, after a 3-3 draw",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Argentina won the 2022 World Cup with a 4-2 penalty shootout victory over France, after a 3-3 draw",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "No-one associates the World Cup with dark nights and the cold of winter. Well, not until four years ago.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "No-one associates the World Cup with dark nights and the cold of winter.",
+            "ko": ""
+          },
+          {
+            "en": "Well, not until four years ago.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Back in 2010, when Qatar won the right to host the 2022 edition, there was no mention the tournament might move from the summer.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Back in 2010, when Qatar won the right to host the 2022 edition, there was no mention the tournament might move from the summer.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "That soon changed. The oppressive heat left little option but to switch the World Cup to November and December.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "That soon changed.",
+            "ko": ""
+          },
+          {
+            "en": "The oppressive heat left little option but to switch the World Cup to November and December.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_601587942668548247",
     "title": "Man Utd target Watkins has 'no interest' in Premier League return",
     "subtitle": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester...",
@@ -3166,84 +3264,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Man Utd target Watkins has 'no interest' in Premier League return",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
-  },
-  {
-    "id": "auto_sports_948410168172718799",
-    "title": "One rushed and one overturned - Aston Villa's red card chaos",
-    "subtitle": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-22",
-    "addedAt": "2026-12-22T05:16:07Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 114,
-    "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
-    ],
-    "paragraphs": [
-      {
-        "en": "Alysson double helps ten-man Villa beat Chelsea to extend unbeaten run",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Alysson double helps ten-man Villa beat Chelsea to extend unbeaten run",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Unai Emery described Aston Villa's win at Chelsea as \"my Christmas\" - although that's probably not quite how his midfielder Joao Gomes will see it.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Unai Emery described Aston Villa's win at Chelsea as \"my Christmas\" - although that's probably not quite how his midfielder Joao Gomes will see it.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Alysson's two goals in the first half ultimately proved enough for Villa to extend their unbeaten Premier League run to 12 matches, but the second half became a story of one red card that was but arguably shouldn't have been, and one that initially was but ultimately wasn't.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Alysson's two goals in the first half ultimately proved enough for Villa to extend their unbeaten Premier League run to 12 matches, but the second half became a story of one red card that was but arguably shouldn't have been, and one that initially was but ultimately wasn't.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It all happened during a whirlwind 10-minute spell, with Gomes the first to be sent for an early bath after receiving a second booking for a clash with Moises Caicedo.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It all happened during a whirlwind 10-minute spell, with Gomes the first to be sent for an early bath after receiving a second booking for a clash with Moises Caicedo.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: One rushed and one overturned - Aston Villa's red card chaos",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "One rushed and one overturned - Aston Villa's red card chaos",
           "Historical retrospective",
           "Unrelated general weather"
         ],
