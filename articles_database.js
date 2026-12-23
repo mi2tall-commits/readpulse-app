@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_994051789042077697",
+    "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+    "subtitle": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T18:34:41Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 107,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\".",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_903878209071334036",
     "title": "Why TV prices are beating inflation",
     "subtitle": "When most things are getting more expensive, televisions have become better value. Why is that?...",
@@ -726,70 +803,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_425904220143323874",
-    "title": "Watch: Trying out South Korea's free official AI chatbot",
-    "subtitle": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-15",
-    "addedAt": "2026-12-16T05:30:01Z",
-    "category": "tech",
+    "id": "auto_science_685473677146561024",
+    "title": "Severe weather threatens busy US holiday travel",
+    "subtitle": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas....",
+    "speaker": "BBC Science",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T18:34:41Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 107,
+    "wordCount": 101,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "South Korea has just launched an official government-backed AI chatbot for anyone living in the country. It can help you book a holiday, purchase train tickets or call your friends.",
+        "en": "BBC forecaster Sarah Keith-Lucas looks at the storm in detail",
         "ko": "",
         "sentences": [
           {
-            "en": "South Korea has just launched an official government-backed AI chatbot for anyone living in the country.",
+            "en": "BBC forecaster Sarah Keith-Lucas looks at the storm in detail",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Stormy weather is sweeping across the US, disrupting Christmas travel arrangements for millions of Americans - with Wednesday expected to be one of the year's busiest travel days.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Stormy weather is sweeping across the US, disrupting Christmas travel arrangements for millions of Americans - with Wednesday expected to be one of the year's busiest travel days.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Days of snow and rain have already left many people without power on the West Coast - a number that earlier peaked at hundreds of thousands.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Days of snow and rain have already left many people without power on the West Coast - a number that earlier peaked at hundreds of thousands.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The severe weather includes thunderstorms and tornadoes - one of which killed at least one person in Texas - in the Southeast and Midwest. It also includes blizzard conditions in the central US, affecting states including Minnesota.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The severe weather includes thunderstorms and tornadoes - one of which killed at least one person in Texas - in the Southeast and Midwest.",
             "ko": ""
           },
           {
-            "en": "It can help you book a holiday, purchase train tickets or call your friends.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Watch: Trying out South Korea's free official AI chatbot. Video, 00:01:06Watch: Trying out South Korea's free official AI chatbot",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Watch: Trying out South Korea's free official AI chatbot.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Up Next. How South Korea tackles cheating on its college exam. Video, 00:01:20How South Korea tackles cheating on its college exam",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "How South Korea tackles cheating on its college exam.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30. Video, 00:03:39Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30.",
+            "en": "It also includes blizzard conditions in the central US, affecting states including Minnesota.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Watch: Trying out South Korea's free official AI chatbot",
+      "글로벌 최신 소식: Severe weather threatens busy US holiday travel",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -797,7 +874,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Watch: Trying out South Korea's free official AI chatbot",
+          "Severe weather threatens busy US holiday travel",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1524,66 +1601,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_82688272314987614",
-    "title": "Europe votes to develop independent astronaut programme",
-    "subtitle": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX....",
-    "speaker": "BBC Science",
-    "date": "2026-12-15",
-    "addedAt": "2026-12-16T05:30:01Z",
-    "category": "science",
+    "id": "auto_economy_188249783352723216",
+    "title": "Pet owners given more information on vet costs as reforms kick in",
+    "subtitle": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans...",
+    "speaker": "BBC Business",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T18:34:42Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 108,
+    "wordCount": 111,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "The idea is to send European astronauts into space and eventually to the Moon independently of Nasa and SpaceX",
+        "en": "Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.",
         "ko": "",
         "sentences": [
           {
-            "en": "The idea is to send European astronauts into space and eventually to the Moon independently of Nasa and SpaceX",
+            "en": "Large vet practices in the UK must now publish price lists for common treatments and clearer breakdowns of pet care plans under new rules.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.",
+        "en": "The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said. The watchdog hopes this will boost competition and drive down prices.",
         "ko": "",
         "sentences": [
           {
-            "en": "European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space.",
+            "en": "The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said.",
+            "ko": ""
+          },
+          {
+            "en": "The watchdog hopes this will boost competition and drive down prices.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets.",
+        "en": "They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.",
         "ko": "",
         "sentences": [
           {
-            "en": "Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets.",
+            "en": "They are the first major reforms introduced by the CMA after its investigation into the sector found prices had been rising at nearly twice the rate of inflation.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "On Tuesday, ministers said the aim is to give ESA \"autonomy\" - Europe currently depends on Nasa and Elon Musk's SpaceX for access to space, and has recently seen a number of its joint projects cancelled by its US counterparts.",
+        "en": "Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.",
         "ko": "",
         "sentences": [
           {
-            "en": "On Tuesday, ministers said the aim is to give ESA \"autonomy\" - Europe currently depends on Nasa and Elon Musk's SpaceX for access to space, and has recently seen a number of its joint projects cancelled by its US counterparts.",
+            "en": "Critics have warned the measures will hit independent vets hardest and benefit the six firms that own more than two-thirds of practices.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Europe votes to develop independent astronaut programme",
+      "글로벌 최신 소식: Pet owners given more information on vet costs as reforms kick in",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1591,7 +1672,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Europe votes to develop independent astronaut programme",
+          "Pet owners given more information on vet costs as reforms kick in",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2334,74 +2415,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_333752981930932059",
-    "title": "Tesco plans grocery deliveries by drone",
-    "subtitle": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries....",
-    "speaker": "BBC Business",
-    "date": "2026-12-16",
-    "addedAt": "2026-12-16T05:30:01Z",
-    "category": "economy",
+    "id": "auto_sports_622001332378397769",
+    "title": "Santillan given record ban for doping offences",
+    "subtitle": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences....",
+    "speaker": "BBC Tennis",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T18:34:42Z",
+    "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 99,
+    "wordCount": 111,
     "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
+      "#테니스",
+      "#그랜드슬램",
+      "#스포츠속보"
     ],
     "paragraphs": [
       {
-        "en": "A drone shown on a test run from the Chorley Tesco store going to a local fire station",
+        "en": "Santillan reached the boys doubles final at the French Open in 2014 and Wimbledon the following year",
         "ko": "",
         "sentences": [
           {
-            "en": "A drone shown on a test run from the Chorley Tesco store going to a local fire station",
+            "en": "Santillan reached the boys doubles final at the French Open in 2014 and Wimbledon the following year",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Tesco is planning to deliver groceries by drone to customers' homes in a trial in Lancashire.",
+        "en": "Japan's Akira Santillan has been given a record seven-year suspension by the International Tennis Integrity Agency for doping offences.",
         "ko": "",
         "sentences": [
           {
-            "en": "Tesco is planning to deliver groceries by drone to customers' homes in a trial in Lancashire.",
+            "en": "Japan's Akira Santillan has been given a record seven-year suspension by the International Tennis Integrity Agency for doping offences.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The UK's biggest retailer has submitted a planning application to Chorley Borough Council for a drone base at its Tesco Extra supermarket on the outskirts of the town.",
+        "en": "The 29-year-old admitted to the use and possession of clenbuterol - a prohibited substance with potential performance-enhancing effects - and the use of prohibited intravenous infusions (IV) between September and December 2019.",
         "ko": "",
         "sentences": [
           {
-            "en": "The UK's biggest retailer has submitted a planning application to Chorley Borough Council for a drone base at its Tesco Extra supermarket on the outskirts of the town.",
+            "en": "The 29-year-old admitted to the use and possession of clenbuterol - a prohibited substance with potential performance-enhancing effects - and the use of prohibited intravenous infusions (IV) between September and December 2019.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Orders would be flown directly to customers living within 3km of the store. The drones would carry packages weighing up to 1.25kg, with customers able to order items such as meal deals, milk, bread, fruit and medicines.",
+        "en": "Santillan, who reached a career-high singles ranking of 144 in November 2017, also admitted to tampering with the doping control process by using false, inaccurate or misleading medical information to obtain a retroactive therapeutic use exemption (TUE) for one of the IV infusions.",
         "ko": "",
         "sentences": [
           {
-            "en": "Orders would be flown directly to customers living within 3km of the store.",
-            "ko": ""
-          },
-          {
-            "en": "The drones would carry packages weighing up to 1.",
-            "ko": ""
-          },
-          {
-            "en": "25kg, with customers able to order items such as meal deals, milk, bread, fruit and medicines.",
+            "en": "Santillan, who reached a career-high singles ranking of 144 in November 2017, also admitted to tampering with the doping control process by using false, inaccurate or misleading medical information to obtain a retroactive therapeutic use exemption (TUE) for one of the IV infusions.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Tesco plans grocery deliveries by drone",
+      "글로벌 최신 소식: Santillan given record ban for doping offences",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -2409,14 +2482,16 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Tesco plans grocery deliveries by drone",
+          "Santillan given record ban for doping offences",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ]
+    ],
+    "sportSubcat": "tennis",
+    "sportPriority": 1
   },
   {
     "id": "auto_sports_854599121443405222",
@@ -2645,85 +2720,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Former tennis chief banned for 18 years for match-fixing",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ],
-    "sportSubcat": "tennis",
-    "sportPriority": 1
-  },
-  {
-    "id": "auto_sports_538597681135114849",
-    "title": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
-    "subtitle": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open af...",
-    "speaker": "BBC Tennis",
-    "date": "2026-12-14",
-    "addedAt": "2026-12-15T09:21:32Z",
-    "category": "sports",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 92,
-    "keywords": [
-      "#테니스",
-      "#그랜드슬램",
-      "#스포츠속보"
-    ],
-    "paragraphs": [
-      {
-        "en": "Cruz Hewitt claimed his first victory on the ATP Tour at this year's Washington Open",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Cruz Hewitt claimed his first victory on the ATP Tour at this year's Washington Open",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The 18-year-old enjoyed a successful 2026 season which included reaching the Wimbledon junior final and achieving his first wins on the ATP Tour.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The 18-year-old enjoyed a successful 2026 season which included reaching the Wimbledon junior final and achieving his first wins on the ATP Tour.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Hewitt lost in the first round of qualifying this year at his home slam, where his father made 20 main draw appearances and finished runner-up in 2005.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Hewitt lost in the first round of qualifying this year at his home slam, where his father made 20 main draw appearances and finished runner-up in 2005.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3111,6 +3107,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_547421441038313304",
+    "title": "Robinson ranked best bowler in world - two years after nearly retiring",
+    "subtitle": "England’s Ollie Robinson is ranked as the number one Test bowler in the world little more than two years after considering retirin...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T18:34:42Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 99,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Ollie Robinson has taken 33 wickets in five Tests since being recalled by England",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Ollie Robinson has taken 33 wickets in five Tests since being recalled by England",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "England's Ollie Robinson has been ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "England's Ollie Robinson has been ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The seam bowler was dropped by England in 2024 and lost his central contract later in the year amid concerns about his fitness and ability to perform at the highest level.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The seam bowler was dropped by England in 2024 and lost his central contract later in the year amid concerns about his fitness and ability to perform at the highest level.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But Robinson has made a sensational return to the international game since being recalled by England in June, claiming 33 wickets at an average of 11 in five Tests.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But Robinson has made a sensational return to the international game since being recalled by England in June, claiming 33 wickets at an average of 11 in five Tests.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Robinson ranked best bowler in world - two years after nearly retiring",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Robinson ranked best bowler in world - two years after nearly retiring",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_301326440049093198",
     "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
     "subtitle": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?...",
@@ -3197,65 +3271,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_601587942668548247",
-    "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-    "subtitle": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-22",
-    "addedAt": "2026-12-22T18:39:47Z",
-    "category": "sports",
+    "id": "auto_culture_976896338809976334",
+    "title": "Clint Eastwood: The Man with No Name who became a giant of American cinema",
+    "subtitle": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-23T18:34:43Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 126,
+    "wordCount": 83,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League.",
+        "en": "Dirty Harry to Million Dollar Baby, the BBC looks back at Clint Eastwood's acting and directing highlights",
         "ko": "",
         "sentences": [
           {
-            "en": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League.",
+            "en": "Dirty Harry to Million Dollar Baby, the BBC looks back at Clint Eastwood's acting and directing highlights",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The 30-year-old England forward left Villa to join Saudi Arabian club Al-Hilal in the summer and has been linked with moves to Manchester United and Tottenham Hotspur in January.",
+        "en": "He barely said a word in those low-budget spaghetti westerns, and created a role that would forever be his: the silent, driven, morally ambiguous crusader.",
         "ko": "",
         "sentences": [
           {
-            "en": "The 30-year-old England forward left Villa to join Saudi Arabian club Al-Hilal in the summer and has been linked with moves to Manchester United and Tottenham Hotspur in January.",
+            "en": "He barely said a word in those low-budget spaghetti westerns, and created a role that would forever be his: the silent, driven, morally ambiguous crusader.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "United are bottom of the Premier League, while Spurs have scored just 17 goals - the joint third worst tally - in the top flight this season.",
+        "en": "Later, in the Dirty Harry movies, he trampled over due process in single-minded pursuit of the soon-to-be-dead bad guy.",
         "ko": "",
         "sentences": [
           {
-            "en": "United are bottom of the Premier League, while Spurs have scored just 17 goals - the joint third worst tally - in the top flight this season.",
+            "en": "Later, in the Dirty Harry movies, he trampled over due process in single-minded pursuit of the soon-to-be-dead bad guy.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"I don't think [the reports] said I want to leave, I think it said the teams are interested in me - and they are, but I am happy here,\" said Watkins after scoring his 11th league goal of the season for top-of-the-table Al-Hilal in a 4-0 win against Al-Riyadh on Monday.",
+        "en": "As an actor, Eastwood, who died on Tuesday 22 December at the age of 96, was cinema's best gunslinger since John Wayne.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"I don't think [the reports] said I want to leave, I think it said the teams are interested in me - and they are, but I am happy here,\" said Watkins after scoring his 11th league goal of the season for top-of-the-table Al-Hilal in a 4-0 win against Al-Riyadh on Monday.",
+            "en": "As an actor, Eastwood, who died on Tuesday 22 December at the age of 96, was cinema's best gunslinger since John Wayne.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Man Utd target Watkins has 'no interest' in Premier League return",
+      "글로벌 최신 소식: Clint Eastwood: The Man with No Name who became a giant of American cinema",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3263,16 +3338,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Man Utd target Watkins has 'no interest' in Premier League return",
+          "Clint Eastwood: The Man with No Name who became a giant of American cinema",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_998428958712744785",
@@ -3971,83 +4044,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Clare Balding named as new Desert Island Discs presenter",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_281730919613524849",
-    "title": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
-    "subtitle": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-15",
-    "addedAt": "2026-12-15T09:21:34Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 90,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Glastonbury organiser Emily Eavis says the festival has expanded as it returns from a fallow year",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Glastonbury organiser Emily Eavis says the festival has expanded as it returns from a fallow year",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The headliners for next year's Glastonbury festival may already have been announced, but organiser Emily Eavis says there are \"some huge surprises\" still to come.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The headliners for next year's Glastonbury festival may already have been announced, but organiser Emily Eavis says there are \"some huge surprises\" still to come.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The festival returns from a fallow year next June with Billie Eilish, Sam Fender and Harry Styles at the top of the bill.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The festival returns from a fallow year next June with Billie Eilish, Sam Fender and Harry Styles at the top of the bill.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "They will be supported by the likes of Lily Allen, Little Simz, Chase and Status, Ezra Collective, Kraftwerk, Slovakian pop star Adéla and breakout singer-songwriter Sombr.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "They will be supported by the likes of Lily Allen, Little Simz, Chase and Status, Ezra Collective, Kraftwerk, Slovakian pop star Adéla and breakout singer-songwriter Sombr.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: 'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
           "Historical retrospective",
           "Unrelated general weather"
         ],
