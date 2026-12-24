@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_279875352582392878",
+    "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "subtitle": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-24T04:39:08Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 110,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Elon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Elon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service Starlink in Ukraine in October, saying the country had violated the terms of its contract with the US government.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity during its war with Russia.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "SpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "SpaceX said the US Air Force had confirmed that imposing caps on the speed of the service in Ukraine was \"consistent with our contractual obligations,\" a claim the BBC has asked the US Department of Defense to confirm.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_994051789042077697",
     "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
     "subtitle": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents....",
@@ -726,66 +803,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_907134733652224101",
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "subtitle": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-16",
-    "addedAt": "2026-12-16T20:42:11Z",
-    "category": "tech",
+    "id": "auto_science_447365086743231915",
+    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+    "subtitle": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018....",
+    "speaker": "BBC Science",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-24T04:39:09Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 111,
+    "wordCount": 87,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+        "en": "The last and biggest supermoon of the year has lit up the night sky around the world as it approached its nearest point to Earth.",
         "ko": "",
         "sentences": [
           {
-            "en": "Four US states have filed a joint federal complaint seeking to block major firms from developing what they call \"ultrahazardous\" AI which could hurt humans.",
+            "en": "The last and biggest supermoon of the year has lit up the night sky around the world as it approached its nearest point to Earth.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models.",
+        "en": "December's full Moon, also known as the Cold Moon, reached peak fullness in the early hours of Christmas Eve in the UK on Thursday.",
         "ko": "",
         "sentences": [
           {
-            "en": "Attorneys general from Kentucky, New Hampshire, New Mexico and Rhode Island are asking a court to mandate several safety measures, including independent oversight and for companies to be held liable for harms caused by their models.",
+            "en": "December's full Moon, also known as the Cold Moon, reached peak fullness in the early hours of Christmas Eve in the UK on Thursday.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+        "en": "It appeared larger and brighter than other supermoons as it came closer to Earth than during any other full Moon in 2026.",
         "ko": "",
         "sentences": [
           {
-            "en": "The companies named in the complaint are US firms Anthropic, Google parent Alphabet, Meta, OpenAI and SpaceX, as well as the Chinese AI companies Alibaba, DeepSeek, Moonshot AI and Z.",
+            "en": "It appeared larger and brighter than other supermoons as it came closer to Earth than during any other full Moon in 2026.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Anthropic said it agreed that AI needs strong government oversight but that it disagreed with the claims in the lawsuit.",
+        "en": "An aircraft passes in front of the full moon as it approaches Heathrow Airport in London",
         "ko": "",
         "sentences": [
           {
-            "en": "Anthropic said it agreed that AI needs strong government oversight but that it disagreed with the claims in the lawsuit.",
+            "en": "An aircraft passes in front of the full moon as it approaches Heathrow Airport in London",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "글로벌 최신 소식: Final and biggest supermoon of 2026 brightens night sky around the world",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -793,7 +870,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "Final and biggest supermoon of 2026 brightens night sky around the world",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1524,66 +1601,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_872528054826076207",
-    "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-    "subtitle": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)....",
-    "speaker": "BBC Science",
-    "date": "2026-12-16",
-    "addedAt": "2026-12-16T20:42:11Z",
-    "category": "science",
+    "id": "auto_economy_1139577097087897801",
+    "title": "US-China trade truce extended by six months",
+    "subtitle": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing....",
+    "speaker": "BBC Business",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-24T04:39:09Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 99,
+    "wordCount": 93,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "A video glossary has been created demonstrating each of the new signs",
+        "en": "Chinese leader Xi Jinping and President Donald Trump in Beijing in May",
         "ko": "",
         "sentences": [
           {
-            "en": "A video glossary has been created demonstrating each of the new signs",
+            "en": "Chinese leader Xi Jinping and President Donald Trump in Beijing in May",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"AI slop\", \"deepfakes\" and \"machine learning\" are among 100 artificial intelligence (AI) terms to be given new dedicated signs in British Sign Language (BSL).",
+        "en": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"AI slop\", \"deepfakes\" and \"machine learning\" are among 100 artificial intelligence (AI) terms to be given new dedicated signs in British Sign Language (BSL).",
+            "en": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Until now Deaf students and computer scientists have had to fingerspell out each word, of a sometimes complex technical language, letter by letter.",
+        "en": "The pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Until now Deaf students and computer scientists have had to fingerspell out each word, of a sometimes complex technical language, letter by letter.",
+            "en": "The pair said in a statement that the extension \"avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A group of Deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, have developed the signs to give BSL users a greater voice in debates about AI's risks, regulation and future development.",
+        "en": "The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.",
         "ko": "",
         "sentences": [
           {
-            "en": "A group of Deaf teachers, sign linguists and computer experts, supported by the Royal Society and the University of Edinburgh, have developed the signs to give BSL users a greater voice in debates about AI's risks, regulation and future development.",
+            "en": "The move comes as US President Donald Trump weighs whether to approve a sweeping bipartisan law to tighten restrictions on advanced American semiconductor exports - a proposal that Beijing has criticised.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: 'Deepfake' among 100 new AI terms developed for BSL users",
+      "글로벌 최신 소식: US-China trade truce extended by six months",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1591,7 +1668,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "'Deepfake' among 100 new AI terms developed for BSL users",
+          "US-China trade truce extended by six months",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2334,87 +2411,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_675629173815194645",
-    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "subtitle": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics sa...",
-    "speaker": "BBC Business",
-    "date": "2026-12-16",
-    "addedAt": "2026-12-16T20:42:11Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 98,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Inflation stayed at 3.6% in the year to November, bringing to an end four months of back to back rises.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Inflation stayed at 3.",
-            "ko": ""
-          },
-          {
-            "en": "6% in the year to November, bringing to an end four months of back to back rises.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Prices continued to rise at the same pace overall, despite sharp falls in petrol and diesel prices in November, the latest figure from the Office for National Statistics (ONS) showed.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Prices continued to rise at the same pace overall, despite sharp falls in petrol and diesel prices in November, the latest figure from the Office for National Statistics (ONS) showed.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Cheaper fuel helped temper overall price rises, making up for steeper increases in the cost of food and clothing, the ONS said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Cheaper fuel helped temper overall price rises, making up for steeper increases in the cost of food and clothing, the ONS said.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Bank of England will be looking closely at where prices were rising at it meets to decide whether to raise UK interest rates on Thursday.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Bank of England will be looking closely at where prices were rising at it meets to decide whether to raise UK interest rates on Thursday.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_622001332378397769",
     "title": "Santillan given record ban for doping offences",
     "subtitle": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences....",
@@ -3107,6 +3103,84 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_444849416476504572",
+    "title": "Van Gerwen through but seeds tumble at Ally Pally",
+    "subtitle": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are al...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-24T04:39:11Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 87,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Michael van Gerwen won the last of his three World Championship titles in 2019",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Michael van Gerwen won the last of his three World Championship titles in 2019",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Three-time winner Michael van Gerwen produced a clinical display to beat Keane Barry and move into the PDC World Championship third round.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Three-time winner Michael van Gerwen produced a clinical display to beat Keane Barry and move into the PDC World Championship third round.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Dutchman has struggled in the past four years after a near-decade of dominance, but has shown glimpses of a return to form in the past few months.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Dutchman has struggled in the past four years after a near-decade of dominance, but has shown glimpses of a return to form in the past few months.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "That was the case again here as van Gerwen wrapped up the first set in straight legs thanks to two breaks of throw.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "That was the case again here as van Gerwen wrapped up the first set in straight legs thanks to two breaks of throw.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Van Gerwen through but seeds tumble at Ally Pally",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Van Gerwen through but seeds tumble at Ally Pally",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_547421441038313304",
     "title": "Robinson ranked best bowler in world - two years after nearly retiring",
     "subtitle": "England’s Ollie Robinson is ranked as the number one Test bowler in the world little more than two years after considering retirin...",
@@ -3185,73 +3259,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_301326440049093198",
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "subtitle": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-22",
-    "addedAt": "2026-12-23T04:32:25Z",
-    "category": "sports",
+    "id": "auto_culture_395918884411797198",
+    "title": "Five of Clint Eastwood's essential films and how to watch them",
+    "subtitle": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-23",
+    "addedAt": "2026-12-24T04:39:11Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 80,
+    "wordCount": 96,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Argentina won the 2022 World Cup with a 4-2 penalty shootout victory over France, after a 3-3 draw",
+        "en": "Hollywood has been paying tribute to Clint Eastwood, regarded as one of America's greatest actors and directors, following his death at the age of 96.",
         "ko": "",
         "sentences": [
           {
-            "en": "Argentina won the 2022 World Cup with a 4-2 penalty shootout victory over France, after a 3-3 draw",
+            "en": "Hollywood has been paying tribute to Clint Eastwood, regarded as one of America's greatest actors and directors, following his death at the age of 96.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "No-one associates the World Cup with dark nights and the cold of winter. Well, not until four years ago.",
+        "en": "He was best known for playing tough guys, but his range stretched from romances to hard-hitting dramas, and he won numerous awards for his work both in front of and behind the camera.",
         "ko": "",
         "sentences": [
           {
-            "en": "No-one associates the World Cup with dark nights and the cold of winter.",
-            "ko": ""
-          },
-          {
-            "en": "Well, not until four years ago.",
+            "en": "He was best known for playing tough guys, but his range stretched from romances to hard-hitting dramas, and he won numerous awards for his work both in front of and behind the camera.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Back in 2010, when Qatar won the right to host the 2022 edition, there was no mention the tournament might move from the summer.",
+        "en": "Discover more about a selection of his most acclaimed films below.",
         "ko": "",
         "sentences": [
           {
-            "en": "Back in 2010, when Qatar won the right to host the 2022 edition, there was no mention the tournament might move from the summer.",
+            "en": "Discover more about a selection of his most acclaimed films below.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "That soon changed. The oppressive heat left little option but to switch the World Cup to November and December.",
+        "en": "Eastwood became a movie icon as the ice-cool cigar-chewing cowboy in this classic story of three desperados on the trail of buried gold in the American West.",
         "ko": "",
         "sentences": [
           {
-            "en": "That soon changed.",
-            "ko": ""
-          },
-          {
-            "en": "The oppressive heat left little option but to switch the World Cup to November and December.",
+            "en": "Eastwood became a movie icon as the ice-cool cigar-chewing cowboy in this classic story of three desperados on the trail of buried gold in the American West.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+      "글로벌 최신 소식: Five of Clint Eastwood's essential films and how to watch them",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3259,16 +3326,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+          "Five of Clint Eastwood's essential films and how to watch them",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_976896338809976334",
@@ -3967,83 +4032,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Robert Pattinson will be 'a rock star James Bond', director says",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_575933602154256221",
-    "title": "Clare Balding named as new Desert Island Discs presenter",
-    "subtitle": "The presenter will take over from Lauren Laverne, who recently stepped down, in the new year....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-15",
-    "addedAt": "2026-12-16T05:30:02Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 103,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Clare Balding has been announced as the new presenter of BBC Radio 4's Desert Island Discs.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Clare Balding has been announced as the new presenter of BBC Radio 4's Desert Island Discs.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The sports presenter will take over in January following Lauren Laverne's announcement last week that she was stepping down after eight years as host.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The sports presenter will take over in January following Lauren Laverne's announcement last week that she was stepping down after eight years as host.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Balding, 55,  said in a statement: \"Desert Island Discs is the holy grail of radio, a beloved institution, a BBC treasure and I am so honoured to be asked to look after it.\"",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Balding, 55,  said in a statement: \"Desert Island Discs is the holy grail of radio, a beloved institution, a BBC treasure and I am so honoured to be asked to look after it.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The star, who recently presented Sports Personality of the Year, appeared as a guest on Desert Island Discs back in 2013 when she was cast away by then-presenter Kirsty Young.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The star, who recently presented Sports Personality of the Year, appeared as a guest on Desert Island Discs back in 2013 when she was cast away by then-presenter Kirsty Young.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Clare Balding named as new Desert Island Discs presenter",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Clare Balding named as new Desert Island Discs presenter",
           "Historical retrospective",
           "Unrelated general weather"
         ],
