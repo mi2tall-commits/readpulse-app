@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_519404816772715164",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "subtitle": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-24T18:13:25Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 108,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Elon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service in Ukraine in October, alleging Kyiv had violated the terms of its contract by using it for drone warfare.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Elon Musk's SpaceX has confirmed it imposed speed limits on ‌its internet satellite service in Ukraine in October, alleging Kyiv had violated the terms of its contract by using it for drone warfare.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Since October, Ukraine has seen frequent disruption to its use of SpaceX services, particularly the military-grade Starshield overseen by the US military. Restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Since October, Ukraine has seen frequent disruption to its use of SpaceX services, particularly the military-grade Starshield overseen by the US military.",
+            "ko": ""
+          },
+          {
+            "en": "Restrictions remain in place in Ukrainian territories occupied by Russia, according to SpaceX and Ukraine.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "SpaceX justified its decision by accusing Ukraine in a statement of engaging in \"extensive\" and \"unauthorised\" drone use during its war with Russia.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "SpaceX justified its decision by accusing Ukraine in a statement of engaging in \"extensive\" and \"unauthorised\" drone use during its war with Russia.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Ukraine says it has asked SpaceX and the US military for clarity on the issue.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Ukraine says it has asked SpaceX and the US military for clarity on the issue.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_279875352582392878",
     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
     "subtitle": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity....",
@@ -726,66 +807,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_2938481678555652",
-    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "subtitle": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-17T04:23:38Z",
-    "category": "tech",
+    "id": "auto_science_181297663674892290",
+    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+    "subtitle": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled....",
+    "speaker": "BBC Science",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-24T18:13:26Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 111,
+    "wordCount": 98,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.",
+        "en": "Aviation authorities have urged passengers to check their flight status before heading to the airport",
         "ko": "",
         "sentences": [
           {
-            "en": "Nvidia boss Jensen Huang admitted during a classified congressional hearing last week to sexual relations with more foreign nationals than previously acknowledged, the BBC understands.",
+            "en": "Aviation authorities have urged passengers to check their flight status before heading to the airport",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It is likely to intensify scrutiny of Huang weeks after he was reinstated as the AI giant's chief executive after resigning in November amid revelations of an affair with an alleged Chinese spy.",
+        "en": "A stormy Christmas Eve is in store for tens of millions of Americans who will wake on Thursday to high winds, rain and more flight cancellations.",
         "ko": "",
         "sentences": [
           {
-            "en": "It is likely to intensify scrutiny of Huang weeks after he was reinstated as the AI giant's chief executive after resigning in November amid revelations of an affair with an alleged Chinese spy.",
+            "en": "A stormy Christmas Eve is in store for tens of millions of Americans who will wake on Thursday to high winds, rain and more flight cancellations.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The additional sexual encounters were first reported by the New York Times, external and then by other US media outlets and Reuters.",
+        "en": "The final hours before Christmas Day will present different weather threats to holiday travellers depending on where they are, with dozens of US states affected.",
         "ko": "",
         "sentences": [
           {
-            "en": "The additional sexual encounters were first reported by the New York Times, external and then by other US media outlets and Reuters.",
+            "en": "The final hours before Christmas Day will present different weather threats to holiday travellers depending on where they are, with dozens of US states affected.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The timing of the relationships are unclear, but Huang's spokesperson said his testimony at other committees that he'd not had any other affairs with foreign nationals after January 2023 was accurate.",
+        "en": "There was more rain overnight in the North East which may cause flooding on states north of New York and into Canada. Similar warnings are in place in the Pacific North West.",
         "ko": "",
         "sentences": [
           {
-            "en": "The timing of the relationships are unclear, but Huang's spokesperson said his testimony at other committees that he'd not had any other affairs with foreign nationals after January 2023 was accurate.",
+            "en": "There was more rain overnight in the North East which may cause flooding on states north of New York and into Canada.",
+            "ko": ""
+          },
+          {
+            "en": "Similar warnings are in place in the Pacific North West.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "글로벌 최신 소식: A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -793,7 +878,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+          "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1524,66 +1609,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_644810748910041202",
-    "title": "2026 will be warmest year ever for UK, Met Office says",
-    "subtitle": "This year is expected to beat the record average annual temperature for the second year in a row....",
-    "speaker": "BBC Science",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-17T04:23:39Z",
-    "category": "science",
+    "id": "auto_economy_802560407427540370",
+    "title": "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
+    "subtitle": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100....",
+    "speaker": "BBC Business",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-24T18:13:26Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 82,
+    "wordCount": 102,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "There were 1350 wildfires across England and Wales in 2026, including near Ebbw Vale in August (pictured)",
+        "en": "The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium.",
         "ko": "",
         "sentences": [
           {
-            "en": "There were 1350 wildfires across England and Wales in 2026, including near Ebbw Vale in August (pictured)",
+            "en": "The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Met Office has said 2026 will be the warmest year on record for the UK.",
+        "en": "The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Met Office has said 2026 will be the warmest year on record for the UK.",
+            "en": "The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Based on provisional figures, external, this year will beat the record set in 2025, making it the second year in a row that it has been broken.",
+        "en": "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
         "ko": "",
         "sentences": [
           {
-            "en": "Based on provisional figures, external, this year will beat the record set in 2025, making it the second year in a row that it has been broken.",
+            "en": "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "England, in particular, has seen significantly higher temperatures than average - Met Office scientists have said its previous record would be \"smashed\".",
+        "en": "Imperial said a final decision would be made by 15 January allowing time for further talks.",
         "ko": "",
         "sentences": [
           {
-            "en": "England, in particular, has seen significantly higher temperatures than average - Met Office scientists have said its previous record would be \"smashed\".",
+            "en": "Imperial said a final decision would be made by 15 January allowing time for further talks.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: 2026 will be warmest year ever for UK, Met Office says",
+      "글로벌 최신 소식: Tobacco giant Imperial Brands set to leave London in £30bn takeover",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1591,7 +1676,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "2026 will be warmest year ever for UK, Met Office says",
+          "Tobacco giant Imperial Brands set to leave London in £30bn takeover",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2321,87 +2406,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Why some cyclists run red lights - and what could stop them",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_economy_983688145576094352",
-    "title": "Interest rate vote on knife-edge ahead of decision",
-    "subtitle": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on....",
-    "speaker": "BBC Business",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-17T04:23:39Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 99,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "The Bank of England will reveal later if it will raise or hold interest rates in what is expected to be a knife-edge decision.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Bank of England will reveal later if it will raise or hold interest rates in what is expected to be a knife-edge decision.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Most analysts and traders are expecting a pre-Christmas hike in the UK's base rate from 4% to 4.",
-            "ko": ""
-          },
-          {
-            "en": "25%, which influences the rates set by banks and other lenders for mortgages, loans, credit cards and savings accounts.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "But with data this week showing inflation holding steady and price rises outpacing wages, an increase in rates is not nailed on.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The decision, which is expected to split rate-setters whichever way it goes, will be announced at midday.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The decision, which is expected to split rate-setters whichever way it goes, will be announced at midday.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Interest rate vote on knife-edge ahead of decision",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Interest rate vote on knife-edge ahead of decision",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3259,6 +3263,99 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
+    "id": "auto_culture_185229190312282450",
+    "title": "How a small audio drama studio is landing big names",
+    "subtitle": "Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-24T18:13:29Z",
+    "category": "culture",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 81,
+    "keywords": [
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
+    ],
+    "paragraphs": [
+      {
+        "en": "Billie Piper. Miriam Margolyes. Richard O'Brien. Alfred Molina. Tom Baker.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Billie Piper.",
+            "ko": ""
+          },
+          {
+            "en": "Miriam Margolyes.",
+            "ko": ""
+          },
+          {
+            "en": "Richard O'Brien.",
+            "ko": ""
+          },
+          {
+            "en": "Alfred Molina.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Those are among the star names who have recorded audio dramas for Luton-based publisher AUK Studios.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Those are among the star names who have recorded audio dramas for Luton-based publisher AUK Studios.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Founder and chief executive Paul Andrews believes that audio dramas appeal to actors as it allows them to explore roles without physical limitations. Performers can take on demanding lead roles without the constraints of television or film.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Founder and chief executive Paul Andrews believes that audio dramas appeal to actors as it allows them to explore roles without physical limitations.",
+            "ko": ""
+          },
+          {
+            "en": "Performers can take on demanding lead roles without the constraints of television or film.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "He explains: \"As an actor gets older, they don't have to age in terms of the audio drama.\"",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "He explains: \"As an actor gets older, they don't have to age in terms of the audio drama.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: How a small audio drama studio is landing big names",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "How a small audio drama studio is landing big names",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_culture_395918884411797198",
     "title": "Five of Clint Eastwood's essential films and how to watch them",
     "subtitle": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director....",
@@ -3955,83 +4052,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Justin Timberlake tells documentary he was abused as a toddler",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_975789936933057197",
-    "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-    "subtitle": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\"....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-17T04:23:41Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 108,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Robert Pattinson will be \"a rock star James Bond\", the director of the next film in the 007 franchise has said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Robert Pattinson will be \"a rock star James Bond\", the director of the next film in the 007 franchise has said.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Denis Villeneuve told the BBC that one of the reasons he chose the British actor for the 26th Bond film was his \"extraordinary ability to bring humour and unexpected moments with lines\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Denis Villeneuve told the BBC that one of the reasons he chose the British actor for the 26th Bond film was his \"extraordinary ability to bring humour and unexpected moments with lines\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Pattinson is known for films such as Twilight and The Batman and he has said that being cast as the new Bond \"doesn't feel real yet\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Pattinson is known for films such as Twilight and The Batman and he has said that being cast as the new Bond \"doesn't feel real yet\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The next film in the spy franchise will be written by Steven Knight, whose TV credits include Peaky Blinders and House of Guinness, and films including Locke and Serenity.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The next film in the spy franchise will be written by Steven Knight, whose TV credits include Peaky Blinders and House of Guinness, and films including Locke and Serenity.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Robert Pattinson will be 'a rock star James Bond', director says",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Robert Pattinson will be 'a rock star James Bond', director says",
           "Historical retrospective",
           "Unrelated general weather"
         ],
