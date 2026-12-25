@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_1027727564642294778",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "subtitle": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-25T04:20:17Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 100,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Meta said it would appeal against the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Meta said it would appeal against the interim decision, which it said was \"based on an incorrect assessment of how our products and privacy protections work\".",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Sale of Meta smart glasses banned in Netherlands",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Sale of Meta smart glasses banned in Netherlands",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_519404816772715164",
     "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
     "subtitle": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity....",
@@ -730,66 +807,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_496492086955077422",
-    "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
-    "subtitle": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\"....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-18T17:16:55Z",
-    "category": "tech",
+    "id": "auto_science_648720193061539222",
+    "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "subtitle": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut....",
+    "speaker": "BBC Science",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-25T04:20:17Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 109,
+    "wordCount": 96,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+        "en": "Streets flood in the Howard Beach neighbourhood of New York City.",
         "ko": "",
         "sentences": [
           {
-            "en": "The High Court has dismissed a legal challenge from Meta over how much Ofcom can fine tech firms for non-compliance with the Online Safety Act (OSA).",
+            "en": "Streets flood in the Howard Beach neighbourhood of New York City.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+        "en": "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
         "ko": "",
         "sentences": [
           {
-            "en": "Companies found to have breached the UK's safety rules can face fines of up to 10% of their global turnover or £18m, whichever is greater - something Meta argued to be \"disproportionate\".",
+            "en": "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But High Court judges handed down a ruling in Ofcom's favour on Friday, concluding it was within the regulator's powers to issue such a fine and recover costs of running its regime through fees based on a firm's worldwide revenue.",
+        "en": "More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware.",
         "ko": "",
         "sentences": [
           {
-            "en": "But High Court judges handed down a ruling in Ofcom's favour on Friday, concluding it was within the regulator's powers to issue such a fine and recover costs of running its regime through fees based on a firm's worldwide revenue.",
+            "en": "More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "A Meta spokesperson said the company was \"disappointed by the outcome\".",
+        "en": "Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.",
         "ko": "",
         "sentences": [
           {
-            "en": "A Meta spokesperson said the company was \"disappointed by the outcome\".",
+            "en": "Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "글로벌 최신 소식: Christmas Eve storm bring flight chaos and flood warnings to US",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -797,7 +874,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+          "Christmas Eve storm bring flight chaos and flood warnings to US",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1524,74 +1601,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_731227235871395205",
-    "title": "Why it matters that 2026 will become UK's warmest year on record",
-    "subtitle": "This year will be the UK's warmest on record, but why does that matter and what does it mean for the year ahead...",
-    "speaker": "BBC Science",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-17T17:33:43Z",
-    "category": "science",
+    "id": "auto_economy_260852425252614983",
+    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "subtitle": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100....",
+    "speaker": "BBC Business",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-25T04:20:17Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 104,
+    "wordCount": 102,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "After the hottest summer on record in the UK, it may not come as a huge surprise that the Met Office has announced 2026 will be the warmest ever recorded, according to its provisional figures.",
+        "en": "The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium.",
         "ko": "",
         "sentences": [
           {
-            "en": "After the hottest summer on record in the UK, it may not come as a huge surprise that the Met Office has announced 2026 will be the warmest ever recorded, according to its provisional figures.",
+            "en": "The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "With the exception of January and November, every month was warmer than average.",
+        "en": "The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.",
         "ko": "",
         "sentences": [
           {
-            "en": "With the exception of January and November, every month was warmer than average.",
+            "en": "The Bristol-based firm, which owns Davidoff cigarettes and Blu vapes, said it was likely to support the £40 per share bid from Altria and Japan Tobacco after rejecting four previous offers.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "For England, 2026 is expected to be around 0.4C warmer than the previous warmest year.  That may not sound like much but it is a significant margin for meteorologists like us.",
+        "en": "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
         "ko": "",
         "sentences": [
           {
-            "en": "For England, 2026 is expected to be around 0.",
-            "ko": ""
-          },
-          {
-            "en": "4C warmer than the previous warmest year.",
-            "ko": ""
-          },
-          {
-            "en": "That may not sound like much but it is a significant margin for meteorologists like us.",
+            "en": "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Wales is also expected to exceed its previous high with Scotland and Northern Ireland on track to have one of their top ten warmest years.",
+        "en": "Imperial said a final decision would be made by 15 January allowing time for further talks.",
         "ko": "",
         "sentences": [
           {
-            "en": "Wales is also expected to exceed its previous high with Scotland and Northern Ireland on track to have one of their top ten warmest years.",
+            "en": "Imperial said a final decision would be made by 15 January allowing time for further talks.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Why it matters that 2026 will become UK's warmest year on record",
+      "글로벌 최신 소식: Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1599,7 +1668,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Why it matters that 2026 will become UK's warmest year on record",
+          "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2322,99 +2391,6 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_economy_491202992746623089",
-    "title": "Why some cyclists run red lights - and what could stop them",
-    "subtitle": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science....",
-    "speaker": "BBC Business",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-18T03:42:01Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 205,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London. For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It's 08:00 on a Tuesday morning, where the Upper Tooting Road meets a side street, Ansell Road, in south London.",
-            "ko": ""
-          },
-          {
-            "en": "For the past four years, this junction has been named by the London Cycling Campaign as the most dangerous in the capital for cyclists.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It's not difficult to see why. A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It's not difficult to see why.",
-            "ko": ""
-          },
-          {
-            "en": "A steady stream of brave souls on two wheels are dicing with trouble as they weave their way along a specially installed blue cycleway - the dedicated lanes that criss-cross the capital, supposedly to keep people safer - as a succession of cars on Ansell Road cut across the bike lane to turn into the main road.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "And yet despite the notoriety of this stretch of tarmac, a few yards further along the road is a crossroads where I see cyclist after cyclist ignoring the red traffic light to carry on through.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It might seem extraordinary that so many would take this risk so close to a notorious blackspot. But here \"it's just an everyday thing\", says Shanice Khan, outside a nearby pub. She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, \"but would just give up trying after a while\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It might seem extraordinary that so many would take this risk so close to a notorious blackspot.",
-            "ko": ""
-          },
-          {
-            "en": "But here \"it's just an everyday thing\", says Shanice Khan, outside a nearby pub.",
-            "ko": ""
-          },
-          {
-            "en": "She often meets friends after work, and in the summer she says they would all try to count the cyclists jumping red lights, \"but would just give up trying after a while\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Why some cyclists run red lights - and what could stop them",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Why some cyclists run red lights - and what could stop them",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
     "id": "auto_sports_622001332378397769",
     "title": "Santillan given record ban for doping offences",
     "subtitle": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences....",
@@ -3107,6 +3083,100 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_5679192591513218",
+    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+    "subtitle": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup....",
+    "speaker": "BBC Sports",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-25T04:20:18Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 145,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "As we prepare to enter 2027, BBC Sport have asked their football reporters to predict who they think will be the big winners - and losers - come the end of the season.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "As we prepare to enter 2027, BBC Sport have asked their football reporters to predict who they think will be the big winners - and losers - come the end of the season.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Premier League winner appears a foregone conclusion if you listen to the experts below, but there are plenty of mixed opinions elsewhere. It is important to note this all comes with the caveat that we don't yet know what Manchester City's punishment is going to be.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Premier League winner appears a foregone conclusion if you listen to the experts below, but there are plenty of mixed opinions elsewhere.",
+            "ko": ""
+          },
+          {
+            "en": "It is important to note this all comes with the caveat that we don't yet know what Manchester City's punishment is going to be.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Arsenal - Will retain their title based on being the best and most consistent team in the Premier League. They may not even have to be at their best given the flaws of those who would hope to chase them.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Arsenal - Will retain their title based on being the best and most consistent team in the Premier League.",
+            "ko": ""
+          },
+          {
+            "en": "They may not even have to be at their best given the flaws of those who would hope to chase them.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Arsenal - 'Boring, boring, Arsenal!' They don't care. They'll win it by a canter if the likes of Liverpool and Manchester City keep dropping points.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Arsenal - 'Boring, boring, Arsenal!",
+            "ko": ""
+          },
+          {
+            "en": "' They don't care.",
+            "ko": ""
+          },
+          {
+            "en": "They'll win it by a canter if the likes of Liverpool and Manchester City keep dropping points.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Who will be football's winners and losers in 2027? BBC Sport predictions",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_444849416476504572",
     "title": "Van Gerwen through but seeds tumble at Ally Pally",
     "subtitle": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are al...",
@@ -3185,65 +3255,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_547421441038313304",
-    "title": "Robinson ranked best bowler in world - two years after nearly retiring",
-    "subtitle": "England’s Ollie Robinson is ranked as the number one Test bowler in the world little more than two years after considering retirin...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-23",
-    "addedAt": "2026-12-23T18:34:42Z",
-    "category": "sports",
+    "id": "auto_culture_629708917027740981",
+    "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+    "subtitle": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-24",
+    "addedAt": "2026-12-25T04:20:20Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 99,
+    "wordCount": 89,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Ollie Robinson has taken 33 wickets in five Tests since being recalled by England",
+        "en": "The Script lead singer Danny O'Donoghue leads the crowd in a sing-song in Dublin",
         "ko": "",
         "sentences": [
           {
-            "en": "Ollie Robinson has taken 33 wickets in five Tests since being recalled by England",
+            "en": "The Script lead singer Danny O'Donoghue leads the crowd in a sing-song in Dublin",
             "ko": ""
           }
         ]
       },
       {
-        "en": "England's Ollie Robinson has been ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.",
+        "en": "Some of Ireland's best-known singers came together on Christmas Eve to busk on a city centre street in Dublin in memory of the Oscar-winning singer-songwriter Glen Hansard.",
         "ko": "",
         "sentences": [
           {
-            "en": "England's Ollie Robinson has been ranked as the number one Test bowler in the world little more than two years after considering retiring from cricket.",
+            "en": "Some of Ireland's best-known singers came together on Christmas Eve to busk on a city centre street in Dublin in memory of the Oscar-winning singer-songwriter Glen Hansard.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The seam bowler was dropped by England in 2024 and lost his central contract later in the year amid concerns about his fitness and ability to perform at the highest level.",
+        "en": "Hansard, who was a successful actor as well as an acclaimed musician, died aged 56 in a motorbike crash in July.",
         "ko": "",
         "sentences": [
           {
-            "en": "The seam bowler was dropped by England in 2024 and lost his central contract later in the year amid concerns about his fitness and ability to perform at the highest level.",
+            "en": "Hansard, who was a successful actor as well as an acclaimed musician, died aged 56 in a motorbike crash in July.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But Robinson has made a sensational return to the international game since being recalled by England in June, claiming 33 wickets at an average of 11 in five Tests.",
+        "en": "Every Christmas Eve for the past 15 years, he organised a busking session in his native Dublin to raise funds for the homelessness charity, Dublin Simon Community.",
         "ko": "",
         "sentences": [
           {
-            "en": "But Robinson has made a sensational return to the international game since being recalled by England in June, claiming 33 wickets at an average of 11 in five Tests.",
+            "en": "Every Christmas Eve for the past 15 years, he organised a busking session in his native Dublin to raise funds for the homelessness charity, Dublin Simon Community.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Robinson ranked best bowler in world - two years after nearly retiring",
+      "글로벌 최신 소식: Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3251,16 +3322,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Robinson ranked best bowler in world - two years after nearly retiring",
+          "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_185229190312282450",
@@ -3967,91 +4036,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Married at First Sight UK cast members urge Ofcom to investigate show",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_309872457781671608",
-    "title": "Justin Timberlake tells documentary he was abused as a toddler",
-    "subtitle": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-18T17:16:58Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 115,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Justin Timberlake has told a documentary he was abused as a toddler.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Justin Timberlake has told a documentary he was abused as a toddler.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"I don't even know how far I want to go into detail about the bits and pieces of what I remember,\" the US singer said in the latest episode of an Apple TV series, titled Timberlake.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"I don't even know how far I want to go into detail about the bits and pieces of what I remember,\" the US singer said in the latest episode of an Apple TV series, titled Timberlake.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"What I do know is there was an incident that sent a shockwave through our family. And that incident was that I was abused at a... well, I was abused.\"",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"What I do know is there was an incident that sent a shockwave through our family.",
-            "ko": ""
-          },
-          {
-            "en": "And that incident was that I was abused at a...",
-            "ko": ""
-          },
-          {
-            "en": "well, I was abused.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Timberlake did not specify who he alleges abused him or where it happened, but the programme identified a day care centre operated by the Baptist church in Memphis, which was the subject of allegations in the 1980s.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Timberlake did not specify who he alleges abused him or where it happened, but the programme identified a day care centre operated by the Baptist church in Memphis, which was the subject of allegations in the 1980s.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Justin Timberlake tells documentary he was abused as a toddler",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Justin Timberlake tells documentary he was abused as a toddler",
           "Historical retrospective",
           "Unrelated general weather"
         ],
