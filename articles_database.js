@@ -807,6 +807,91 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_750846310654976724",
+    "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+    "subtitle": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled....",
+    "speaker": "BBC Science",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-25T18:14:23Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 108,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Winter storms are threatening Christmas celebrations across the US as gusty winds, snow and rain leave hundreds of thousands without power and disrupt travel plans.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Winter storms are threatening Christmas celebrations across the US as gusty winds, snow and rain leave hundreds of thousands without power and disrupt travel plans.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "About 203,000 customers, mainly on the East Coast, had lost power as of 12:30 EST (17:30 GMT), according to Poweroutage.us, a monitoring website.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "About 203,000 customers, mainly on the East Coast, had lost power as of 12:30 EST (17:30 GMT), according to Poweroutage.",
+            "ko": ""
+          },
+          {
+            "en": "us, a monitoring website.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "More than 1,800 flights originating from or bound for the US had been delayed as of Friday afternoon, and about 360 had been cancelled, according to the tracking service FlightAware. On Christmas Eve, nearly 800 flights were cancelled.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "More than 1,800 flights originating from or bound for the US had been delayed as of Friday afternoon, and about 360 had been cancelled, according to the tracking service FlightAware.",
+            "ko": ""
+          },
+          {
+            "en": "On Christmas Eve, nearly 800 flights were cancelled.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_648720193061539222",
     "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
     "subtitle": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut....",
@@ -1515,83 +1600,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Eight people die as floods hit Tanzania's main city",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_470084862710500855",
-    "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
-    "subtitle": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027....",
-    "speaker": "BBC Science",
-    "date": "2026-12-17",
-    "addedAt": "2026-12-18T03:42:01Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 88,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Wet wipes with plastic are banned in Wales, even though the ban cannot be fully enforced",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Wet wipes with plastic are banned in Wales, even though the ban cannot be fully enforced",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Wales has become the first part of the UK to ban wet wipes containing plastic, even though the Welsh government admits it cannot fully enforce the law until the product is banned across the rest of the UK.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Wales has become the first part of the UK to ban wet wipes containing plastic, even though the Welsh government admits it cannot fully enforce the law until the product is banned across the rest of the UK.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "From Friday, the supply of plastic-containing wet wipes to consumers in Wales is prohibited, with exemptions for medical use.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "From Friday, the supply of plastic-containing wet wipes to consumers in Wales is prohibited, with exemptions for medical use.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The ban aims to reduce plastic pollution and the environmental damage caused by disposable products.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The ban aims to reduce plastic pollution and the environmental damage caused by disposable products.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3083,6 +3091,92 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
+    "id": "auto_sports_593961982245425482",
+    "title": "66 goals in 10 games - the most remarkable day in English football history?",
+    "subtitle": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Da...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-25T18:14:26Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 91,
+    "keywords": [
+      "#글로벌스포츠",
+      "#스포츠소식"
+    ],
+    "paragraphs": [
+      {
+        "en": "Graham Leggat scoring one of his four goals in Fulham's 10-1 win over Ipswich",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Graham Leggat scoring one of his four goals in Fulham's 10-1 win over Ipswich",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Why? Well it has a strong case to be described as the most remarkable day in the history of English football.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Well it has a strong case to be described as the most remarkable day in the history of English football.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Across 10 Division One games, 66 goals were scored at an incredible average of 6.6 per match. It's a record that is likely to remain intact for many years to come.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Across 10 Division One games, 66 goals were scored at an incredible average of 6.",
+            "ko": ""
+          },
+          {
+            "en": "6 per match.",
+            "ko": ""
+          },
+          {
+            "en": "It's a record that is likely to remain intact for many years to come.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: 66 goals in 10 games - the most remarkable day in English football history?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "66 goals in 10 games - the most remarkable day in English football history?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "other",
+    "sportPriority": 4
+  },
+  {
     "id": "auto_sports_5679192591513218",
     "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
     "subtitle": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup....",
@@ -3177,65 +3271,70 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_444849416476504572",
-    "title": "Van Gerwen through but seeds tumble at Ally Pally",
-    "subtitle": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are al...",
-    "speaker": "BBC Sports",
-    "date": "2026-12-23",
-    "addedAt": "2026-12-24T04:39:11Z",
-    "category": "sports",
+    "id": "auto_culture_217572089312811841",
+    "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+    "subtitle": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-25T18:14:26Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 87,
+    "wordCount": 95,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "Michael van Gerwen won the last of his three World Championship titles in 2019",
+        "en": "Wham's Last Christmas is the only song to top the Christmas chart on three separate occasions",
         "ko": "",
         "sentences": [
           {
-            "en": "Michael van Gerwen won the last of his three World Championship titles in 2019",
+            "en": "Wham's Last Christmas is the only song to top the Christmas chart on three separate occasions",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Three-time winner Michael van Gerwen produced a clinical display to beat Keane Barry and move into the PDC World Championship third round.",
+        "en": "Wham!'s Last Christmas has become the first ever song to be crowned the UK's Christmas number one on three separate occasions.",
         "ko": "",
         "sentences": [
           {
-            "en": "Three-time winner Michael van Gerwen produced a clinical display to beat Keane Barry and move into the PDC World Championship third round.",
+            "en": "'s Last Christmas has become the first ever song to be crowned the UK's Christmas number one on three separate occasions.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Dutchman has struggled in the past four years after a near-decade of dominance, but has shown glimpses of a return to form in the past few months.",
+        "en": "George Michael and Andrew Ridgeley's festive classic secured the top spot after being streamed 19.8 million times over the last seven days.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Dutchman has struggled in the past four years after a near-decade of dominance, but has shown glimpses of a return to form in the past few months.",
+            "en": "George Michael and Andrew Ridgeley's festive classic secured the top spot after being streamed 19.",
+            "ko": ""
+          },
+          {
+            "en": "8 million times over the last seven days.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "That was the case again here as van Gerwen wrapped up the first set in straight legs thanks to two breaks of throw.",
+        "en": "The charts company said that streams and purchases of Last Christmas were almost 30% ahead of its nearest competition - Elton John's Step Into Christmas, which had been re-released with new vocals from Irish singer CMAT.",
         "ko": "",
         "sentences": [
           {
-            "en": "That was the case again here as van Gerwen wrapped up the first set in straight legs thanks to two breaks of throw.",
+            "en": "The charts company said that streams and purchases of Last Christmas were almost 30% ahead of its nearest competition - Elton John's Step Into Christmas, which had been re-released with new vocals from Irish singer CMAT.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Van Gerwen through but seeds tumble at Ally Pally",
+      "글로벌 최신 소식: Wham's Last Christmas makes history as the 75th Christmas number one",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3243,16 +3342,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Van Gerwen through but seeds tumble at Ally Pally",
+          "Wham's Last Christmas makes history as the 75th Christmas number one",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_629708917027740981",
@@ -3959,83 +4056,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Strictly Come Dancing crowns its latest winner",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_733722246076678622",
-    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-    "subtitle": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-19",
-    "addedAt": "2026-12-19T16:26:30Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 115,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "A dozen former Married at First Sight UK cast members have signed an open letter to the media watchdog, urging it to launch a full independent investigation into the show.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "A dozen former Married at First Sight UK cast members have signed an open letter to the media watchdog, urging it to launch a full independent investigation into the show.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The hit Channel 4 reality TV show was recently axed, six months after BBC Panorama revealed rape allegations from two female cast members on the show, while a third woman alleged a non-consensual sex act - allegations the men involved deny.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The hit Channel 4 reality TV show was recently axed, six months after BBC Panorama revealed rape allegations from two female cast members on the show, while a third woman alleged a non-consensual sex act - allegations the men involved deny.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "But in the letter to Ofcom, seen by BBC News, cast members said cancelling the show was \"not accountability\" and that important questions remained unanswered.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "But in the letter to Ofcom, seen by BBC News, cast members said cancelling the show was \"not accountability\" and that important questions remained unanswered.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Ofcom said it recently strengthened its guidance to broadcasters on protecting the welfare of participants in reality TV shows.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Ofcom said it recently strengthened its guidance to broadcasters on protecting the welfare of participants in reality TV shows.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Married at First Sight UK cast members urge Ofcom to investigate show",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Married at First Sight UK cast members urge Ofcom to investigate show",
           "Historical retrospective",
           "Unrelated general weather"
         ],
