@@ -2941,6 +2941,85 @@ const READPULSE_ARTICLES = [
     "sportPriority": 2
   },
   {
+    "id": "auto_sports_1004768736937284190",
+    "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+    "subtitle": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking...",
+    "speaker": "BBC Premier League",
+    "date": "2026-12-26",
+    "addedAt": "2026-12-26T17:14:35Z",
+    "category": "sports",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 110,
+    "keywords": [
+      "#프리미어리그",
+      "#해외축구",
+      "#EPL속보"
+    ],
+    "paragraphs": [
+      {
+        "en": "It was an own goal worthy of top billing in an old-school Christmas DVD of football bloopers.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It was an own goal worthy of top billing in an old-school Christmas DVD of football bloopers.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Leeds United's Ilia Gruev was the central character, with England goalkeeper James Trafford also playing a part in a moment of comedy which helped earn Aston Villa another three points in a 2-0 win at Villa Park.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Leeds United's Ilia Gruev was the central character, with England goalkeeper James Trafford also playing a part in a moment of comedy which helped earn Aston Villa another three points in a 2-0 win at Villa Park.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Trafford rolled the ball out to Tarik Muharemovic, who played a square pass to Gruev about 25 yards out from his goal.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Trafford rolled the ball out to Tarik Muharemovic, who played a square pass to Gruev about 25 yards out from his goal.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The Bulgaria international - making his first Premier League start of the season - took one touch before firing towards his own goal, without looking, thinking Trafford would be there to play it forward.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The Bulgaria international - making his first Premier League start of the season - took one touch before firing towards his own goal, without looking, thinking Trafford would be there to play it forward.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: 'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ],
+    "sportSubcat": "premier_league",
+    "sportPriority": 3
+  },
+  {
     "id": "auto_sports_149791262859092516",
     "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
     "subtitle": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dra...",
@@ -3028,70 +3107,65 @@ const READPULSE_ARTICLES = [
     "sportPriority": 3
   },
   {
-    "id": "auto_sports_791528259159366502",
-    "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-    "subtitle": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier ...",
-    "speaker": "BBC Premier League",
-    "date": "2026-12-20",
-    "addedAt": "2026-12-21T03:42:32Z",
+    "id": "auto_sports_1046337783716497857",
+    "title": "Why Donnarumma is struggling - and what Man City should do",
+    "subtitle": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma h...",
+    "speaker": "BBC Sports",
+    "date": "2026-12-26",
+    "addedAt": "2026-12-26T17:14:35Z",
     "category": "sports",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 103,
+    "wordCount": 130,
     "keywords": [
-      "#프리미어리그",
-      "#해외축구",
-      "#EPL속보"
+      "#글로벌스포츠",
+      "#스포츠소식"
     ],
     "paragraphs": [
       {
-        "en": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+        "en": "For any manager, putting successful teams together is a bit like a chef finding the right mix of ingredients.",
         "ko": "",
         "sentences": [
           {
-            "en": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+            "en": "For any manager, putting successful teams together is a bit like a chef finding the right mix of ingredients.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas. Video, 00:10:17Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+        "en": "My recipe was always a strong spine down the middle of the pitch with pace out wide, then putting as many players with a winning mentality as I could find into my squad, and getting the right balance between defence and attack.",
         "ko": "",
         "sentences": [
           {
-            "en": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas.",
+            "en": "My recipe was always a strong spine down the middle of the pitch with pace out wide, then putting as many players with a winning mentality as I could find into my squad, and getting the right balance between defence and attack.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Up Next. Man Utd fan: 'Something I never thought I'd say!' Video, 00:01:20Man Utd fan: 'Something I never thought I'd say!'",
+        "en": "Even if I achieved all of the above, however, finding a winning formula was always helped by having two players at each end of the pitch who could win me games in their different ways.",
         "ko": "",
         "sentences": [
           {
-            "en": "Man Utd fan: 'Something I never thought I'd say!",
-            "ko": ""
-          },
-          {
-            "en": "' Video, 00:01:20Man Utd fan: 'Something I never thought I'd say!",
+            "en": "Even if I achieved all of the above, however, finding a winning formula was always helped by having two players at each end of the pitch who could win me games in their different ways.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Fans will start to trust me when Man Utd win games - Pochettino. Video, 00:01:40Fans will start to trust me when Man Utd win games - Pochettino",
+        "en": "Whatever level you are at, if you have a goalscorer who can guarantee you 20 goals a season and a goalkeeper that stops 20 certain goals, you know you are in a good place.",
         "ko": "",
         "sentences": [
           {
-            "en": "Fans will start to trust me when Man Utd win games - Pochettino.",
+            "en": "Whatever level you are at, if you have a goalscorer who can guarantee you 20 goals a season and a goalkeeper that stops 20 certain goals, you know you are in a good place.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+      "글로벌 최신 소식: Why Donnarumma is struggling - and what Man City should do",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3099,7 +3173,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+          "Why Donnarumma is struggling - and what Man City should do",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -3107,8 +3181,8 @@ const READPULSE_ARTICLES = [
         "explanation": "The title directly reflects the main subject."
       }
     ],
-    "sportSubcat": "premier_league",
-    "sportPriority": 3
+    "sportSubcat": "other",
+    "sportPriority": 4
   },
   {
     "id": "auto_sports_593961982245425482",
@@ -3197,81 +3271,66 @@ const READPULSE_ARTICLES = [
     "sportPriority": 4
   },
   {
-    "id": "auto_sports_5679192591513218",
-    "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-    "subtitle": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup....",
-    "speaker": "BBC Sports",
-    "date": "2026-12-24",
-    "addedAt": "2026-12-25T04:20:18Z",
-    "category": "sports",
+    "id": "auto_culture_723212494144303445",
+    "title": "Harry Potter fans and critics give their verdicts on new TV show",
+    "subtitle": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here....",
+    "speaker": "BBC Arts",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-26T17:14:35Z",
+    "category": "culture",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 145,
+    "wordCount": 96,
     "keywords": [
-      "#글로벌스포츠",
-      "#스포츠소식"
+      "#문화예술",
+      "#글로벌트렌드",
+      "#엔터테인먼트"
     ],
     "paragraphs": [
       {
-        "en": "As we prepare to enter 2027, BBC Sport have asked their football reporters to predict who they think will be the big winners - and losers - come the end of the season.",
+        "en": "The show's three main characters - Arabella Stanton as Hermione Granger, Dominic McLaughlin as Harry Potter and Alastair Stout as Ron Weasley",
         "ko": "",
         "sentences": [
           {
-            "en": "As we prepare to enter 2027, BBC Sport have asked their football reporters to predict who they think will be the big winners - and losers - come the end of the season.",
+            "en": "The show's three main characters - Arabella Stanton as Hermione Granger, Dominic McLaughlin as Harry Potter and Alastair Stout as Ron Weasley",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The Premier League winner appears a foregone conclusion if you listen to the experts below, but there are plenty of mixed opinions elsewhere. It is important to note this all comes with the caveat that we don't yet know what Manchester City's punishment is going to be.",
+        "en": "Episodes of the long-awaited Harry Potter TV series have aired for the first time, with fans of the story saying they are a \"wonderful adaptation\" and \"darker and funnier\" than the book.",
         "ko": "",
         "sentences": [
           {
-            "en": "The Premier League winner appears a foregone conclusion if you listen to the experts below, but there are plenty of mixed opinions elsewhere.",
-            "ko": ""
-          },
-          {
-            "en": "It is important to note this all comes with the caveat that we don't yet know what Manchester City's punishment is going to be.",
+            "en": "Episodes of the long-awaited Harry Potter TV series have aired for the first time, with fans of the story saying they are a \"wonderful adaptation\" and \"darker and funnier\" than the book.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Arsenal - Will retain their title based on being the best and most consistent team in the Premier League. They may not even have to be at their best given the flaws of those who would hope to chase them.",
+        "en": "Reaction from TV critics has been mixed, with one saying the series \"just doesn't have the magic of the films\".",
         "ko": "",
         "sentences": [
           {
-            "en": "Arsenal - Will retain their title based on being the best and most consistent team in the Premier League.",
-            "ko": ""
-          },
-          {
-            "en": "They may not even have to be at their best given the flaws of those who would hope to chase them.",
+            "en": "Reaction from TV critics has been mixed, with one saying the series \"just doesn't have the magic of the films\".",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Arsenal - 'Boring, boring, Arsenal!' They don't care. They'll win it by a canter if the likes of Liverpool and Manchester City keep dropping points.",
+        "en": "Two episodes of Harry Potter and the Philosopher's Stone were released simultaneously on HBO Max in multiple time zones around the world.",
         "ko": "",
         "sentences": [
           {
-            "en": "Arsenal - 'Boring, boring, Arsenal!",
-            "ko": ""
-          },
-          {
-            "en": "' They don't care.",
-            "ko": ""
-          },
-          {
-            "en": "They'll win it by a canter if the likes of Liverpool and Manchester City keep dropping points.",
+            "en": "Two episodes of Harry Potter and the Philosopher's Stone were released simultaneously on HBO Max in multiple time zones around the world.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "글로벌 최신 소식: Harry Potter fans and critics give their verdicts on new TV show",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -3279,16 +3338,14 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Who will be football's winners and losers in 2027? BBC Sport predictions",
+          "Harry Potter fans and critics give their verdicts on new TV show",
           "Historical retrospective",
           "Unrelated general weather"
         ],
         "answer": 0,
         "explanation": "The title directly reflects the main subject."
       }
-    ],
-    "sportSubcat": "other",
-    "sportPriority": 4
+    ]
   },
   {
     "id": "auto_culture_217572089312811841",
@@ -3999,83 +4056,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "'Dunesday' helps smash US box office record with $465m weekend",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_culture_1055068863554481445",
-    "title": "Strictly Come Dancing crowns its latest winner",
-    "subtitle": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday....",
-    "speaker": "BBC Arts",
-    "date": "2026-12-19",
-    "addedAt": "2026-12-20T03:21:47Z",
-    "category": "culture",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 81,
-    "keywords": [
-      "#문화예술",
-      "#글로벌트렌드",
-      "#엔터테인먼트"
-    ],
-    "paragraphs": [
-      {
-        "en": "Watch: Moment winners of 2026 Strictly Come Dancing announced",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Watch: Moment winners of 2026 Strictly Come Dancing announced",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Spoiler warning: This story reveals the outcome of the Strictly Come Dancing final",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Spoiler warning: This story reveals the outcome of the Strictly Come Dancing final",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Tabby Stoecker, who started the year by winning a gold medal at the Winter Olympics, has ended it by scooping another major honour - the Strictly Come Dancing glitterball trophy.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Tabby Stoecker, who started the year by winning a gold medal at the Winter Olympics, has ended it by scooping another major honour - the Strictly Come Dancing glitterball trophy.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Skeleton racer Stoecker, 26, was voted the winner of the BBC One contest in Saturday's final, alongside professional dance partner Mark Karmalita in his first year on the show.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Skeleton racer Stoecker, 26, was voted the winner of the BBC One contest in Saturday's final, alongside professional dance partner Mark Karmalita in his first year on the show.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Strictly Come Dancing crowns its latest winner",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Strictly Come Dancing crowns its latest winner",
           "Historical retrospective",
           "Unrelated general weather"
         ],
