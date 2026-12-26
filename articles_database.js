@@ -1,6 +1,99 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_931408665197947216",
+    "title": "German voice actors who fear being dubbed out of existence by AI",
+    "subtitle": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-26",
+    "addedAt": "2026-12-26T04:18:24Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 155,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "The voices of Natascha Geisler (L), Claudia Urbschat-Mingues (C) and Patrick Winczewski (R) are well known to German film and TV audiences",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The voices of Natascha Geisler (L), Claudia Urbschat-Mingues (C) and Patrick Winczewski (R) are well known to German film and TV audiences",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "At the beginning of this year, hundreds of German dubbing actors stopped working for Netflix. The streaming giant had introduced new AI contracts and the actors feared that, if they were signed, their voices would eventually end up being replaced by an AI version of themselves.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "At the beginning of this year, hundreds of German dubbing actors stopped working for Netflix.",
+            "ko": ""
+          },
+          {
+            "en": "The streaming giant had introduced new AI contracts and the actors feared that, if they were signed, their voices would eventually end up being replaced by an AI version of themselves.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "In Germany, nearly all international movies, films and series are dubbed, so the role of the dubbing artist - or Synchronsprecher - is central to the audience's experience. Each foreign actor tends to have the same German voice throughout their career.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "In Germany, nearly all international movies, films and series are dubbed, so the role of the dubbing artist - or Synchronsprecher - is central to the audience's experience.",
+            "ko": ""
+          },
+          {
+            "en": "Each foreign actor tends to have the same German voice throughout their career.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "What amounted to a boycott at the start has since lost some of its impetus. Some voice actors struggled with the loss of work. Then, last month, German film and TV actors' union BFFS negotiated a new contract with Netflix to add further protection for them.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "What amounted to a boycott at the start has since lost some of its impetus.",
+            "ko": ""
+          },
+          {
+            "en": "Some voice actors struggled with the loss of work.",
+            "ko": ""
+          },
+          {
+            "en": "Then, last month, German film and TV actors' union BFFS negotiated a new contract with Netflix to add further protection for them.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: German voice actors who fear being dubbed out of existence by AI",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "German voice actors who fear being dubbed out of existence by AI",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_1027727564642294778",
     "title": "Sale of Meta smart glasses banned in Netherlands",
     "subtitle": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections....",
@@ -726,70 +819,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_209399350501918241",
-    "title": "007 will return - James Bond game sequel revealed to be in the works",
-    "subtitle": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\"....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-19T03:38:11Z",
-    "category": "tech",
+    "id": "auto_science_836036607738323720",
+    "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "subtitle": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far....",
+    "speaker": "BBC Science",
+    "date": "2026-12-25",
+    "addedAt": "2026-12-26T04:18:24Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 122,
+    "wordCount": 107,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.",
+        "en": "Winter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.",
         "ko": "",
         "sentences": [
           {
-            "en": "IO Interactive has announced it is developing a sequel to its James Bond video game 007 First Light, in collaboration with Amazon MGM Studios.",
+            "en": "Winter storms threatened Christmas celebrations across the US as gusty winds, snow and rain left hundreds of thousands without power and disrupted travel plans.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Hakan Abrak, chief executive of the Danish studio, told the BBC it had been a \"great honour\" to work on the first game and that the team were \"very excited\" to work on the sequel.",
+        "en": "About 150,000 customers, mainly on the East Coast, were still without power as of 16:00 EST (21:00 GMT), according to Poweroutage.us, a monitoring website.",
         "ko": "",
         "sentences": [
           {
-            "en": "Hakan Abrak, chief executive of the Danish studio, told the BBC it had been a \"great honour\" to work on the first game and that the team were \"very excited\" to work on the sequel.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story. It was a hit, selling five million copies since its launch in May.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "007 First Light starred Patrick Gibson as a young James Bond in a standalone origin story.",
+            "en": "About 150,000 customers, mainly on the East Coast, were still without power as of 16:00 EST (21:00 GMT), according to Poweroutage.",
             "ko": ""
           },
           {
-            "en": "It was a hit, selling five million copies since its launch in May.",
+            "en": "us, a monitoring website.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Abrak said the studio \"would love\" to have the actor return and he hoped to have \"crazier and more spectacular\" action set pieces in the new game - which will be another original story.",
+        "en": "More than 2,600 flights originating from or bound for the US had been delayed as of Friday afternoon, and 400 had been cancelled, according to the tracking service FlightAware. On Christmas Eve, nearly 800 flights were cancelled.",
         "ko": "",
         "sentences": [
           {
-            "en": "Abrak said the studio \"would love\" to have the actor return and he hoped to have \"crazier and more spectacular\" action set pieces in the new game - which will be another original story.",
+            "en": "More than 2,600 flights originating from or bound for the US had been delayed as of Friday afternoon, and 400 had been cancelled, according to the tracking service FlightAware.",
+            "ko": ""
+          },
+          {
+            "en": "On Christmas Eve, nearly 800 flights were cancelled.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The National Weather Service (NWS) said the Great Lakes and eastern US would continue to be affected by \"strong thunderstorms through Christmas\".",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: 007 will return - James Bond game sequel revealed to be in the works",
+      "글로벌 최신 소식: US storms leave thousands without power and travel disrupted on Christmas Day",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -797,7 +894,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "007 will return - James Bond game sequel revealed to be in the works",
+          "US storms leave thousands without power and travel disrupted on Christmas Day",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1523,83 +1620,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "US braces for storm that could bring Christmas travel disruption",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_645833808549736191",
-    "title": "Eight people die as floods hit Tanzania's main city",
-    "subtitle": "Weather agencies have warned that more rainfall is expected in the country in the coming days....",
-    "speaker": "BBC Science",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-18T17:16:55Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 81,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Homes were submerged as heavy rainfall hit parts of Dar es Salaam this week",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Homes were submerged as heavy rainfall hit parts of Dar es Salaam this week",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Eight people have died after days of heavy rainfall and flooding this week in parts of Tanzania, authorities say.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Eight people have died after days of heavy rainfall and flooding this week in parts of Tanzania, authorities say.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The floods affected several parts of the country's main city Dar es Salaam as well as the neighbouring Coast Region and disrupted transport and business activities.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The floods affected several parts of the country's main city Dar es Salaam as well as the neighbouring Coast Region and disrupted transport and business activities.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Dar es Salaam Regional Commissioner Albert Chalamila reported five deaths in a statement on Wednesday, while police confirmed three more on Friday.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Dar es Salaam Regional Commissioner Albert Chalamila reported five deaths in a statement on Wednesday, while police confirmed three more on Friday.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Eight people die as floods hit Tanzania's main city",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Eight people die as floods hit Tanzania's main city",
           "Historical retrospective",
           "Unrelated general weather"
         ],
