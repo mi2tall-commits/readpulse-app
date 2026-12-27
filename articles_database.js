@@ -819,6 +819,87 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_1104987435045454502",
+    "title": "US storm continues to disrupt holiday travel",
+    "subtitle": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning....",
+    "speaker": "BBC Science",
+    "date": "2026-12-26",
+    "addedAt": "2026-12-27T03:57:45Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 108,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "Parts of the US will see calmer weather into the weekend after a Christmas storm brought gusty winds, snow and rain, leading to cancelled and delayed flights",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Parts of the US will see calmer weather into the weekend after a Christmas storm brought gusty winds, snow and rain, leading to cancelled and delayed flights",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "At one point on Christmas Day, some 200,000 customers, mainly on the East Coast, were without power, according to tracker PowerOutage. On Saturday, outages were concentrated mostly in Washington state.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "At one point on Christmas Day, some 200,000 customers, mainly on the East Coast, were without power, according to tracker PowerOutage.",
+            "ko": ""
+          },
+          {
+            "en": "On Saturday, outages were concentrated mostly in Washington state.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "More than 1,800 flights to or from the US had been delayed as of Saturday morning and some 685 were cancelled, according to flight tracker FlightAware.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "More than 1,800 flights to or from the US had been delayed as of Saturday morning and some 685 were cancelled, according to flight tracker FlightAware.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The National Weather Service (NWS) on Saturday said the Great Lakes and eastern US would continue to be affected by cold air following the storms.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The National Weather Service (NWS) on Saturday said the Great Lakes and eastern US would continue to be affected by cold air following the storms.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: US storm continues to disrupt holiday travel",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "US storm continues to disrupt holiday travel",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_836036607738323720",
     "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
     "subtitle": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far....",
@@ -1552,66 +1633,70 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_science_888699036841681450",
-    "title": "US braces for storm that could bring Christmas travel disruption",
-    "subtitle": "Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas....",
-    "speaker": "BBC Science",
-    "date": "2026-12-21",
-    "addedAt": "2026-12-21T03:42:31Z",
-    "category": "science",
+    "id": "auto_economy_760639465844161171",
+    "title": "Boxing Day sales footfall down 11% year on year",
+    "subtitle": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level....",
+    "speaker": "BBC Business",
+    "date": "2026-12-26",
+    "addedAt": "2026-12-27T03:57:46Z",
+    "category": "economy",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 89,
+    "wordCount": 111,
     "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
+      "#세계경제",
+      "#금융시장",
+      "#비즈니스"
     ],
     "paragraphs": [
       {
-        "en": "Watch: Storm to cause 'problems with Christmas travel' in the US",
+        "en": "The Boxing Day sales have seen 11% less footfall than 2025, with high streets hit the hardest, according to figures.",
         "ko": "",
         "sentences": [
           {
-            "en": "Watch: Storm to cause 'problems with Christmas travel' in the US",
+            "en": "The Boxing Day sales have seen 11% less footfall than 2025, with high streets hit the hardest, according to figures.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "People in the US travelling over the Christmas holidays could face disruption with a powerful winter storm on the horizon, forecasters warn.",
+        "en": "Data released by MRI Software showed footfall at all UK retail destinations by 17:00 GMT on Saturday was down, after preliminary midday figures suggested sales were off to a steady start.",
         "ko": "",
         "sentences": [
           {
-            "en": "People in the US travelling over the Christmas holidays could face disruption with a powerful winter storm on the horizon, forecasters warn.",
+            "en": "Data released by MRI Software showed footfall at all UK retail destinations by 17:00 GMT on Saturday was down, after preliminary midday figures suggested sales were off to a steady start.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and is expected to last until Friday, Christmas Day.",
+        "en": "High streets saw the sharpest decline with a 15.5% fall since 2025, followed by retail parks at 10.8%.",
         "ko": "",
         "sentences": [
           {
-            "en": "The system, caused by a meeting of cold Arctic air and warm tropical air, will start rearing its head on Tuesday and is expected to last until Friday, Christmas Day.",
+            "en": "High streets saw the sharpest decline with a 15.",
+            "ko": ""
+          },
+          {
+            "en": "5% fall since 2025, followed by retail parks at 10.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"This warmth will help foster the severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook.",
+        "en": "MRI said that although the figures suggest \"a more subdued Boxing Day than last year\", unsettled weather may have had an impact - adding that the post-Christmas period is \"far from over\" with retailers hoping for more visits before the New Year.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"This warmth will help foster the severe weather and excessive rainfall threats this upcoming holiday week,\" the National Weather Service (NWS) said in its latest outlook.",
+            "en": "MRI said that although the figures suggest \"a more subdued Boxing Day than last year\", unsettled weather may have had an impact - adding that the post-Christmas period is \"far from over\" with retailers hoping for more visits before the New Year.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: US braces for storm that could bring Christmas travel disruption",
+      "글로벌 최신 소식: Boxing Day sales footfall down 11% year on year",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -1619,7 +1704,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "US braces for storm that could bring Christmas travel disruption",
+          "Boxing Day sales footfall down 11% year on year",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -2333,83 +2418,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "I asked an AI bot to make my phone calls. Here's what happened",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_economy_927067606797419358",
-    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-    "subtitle": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found....",
-    "speaker": "BBC Business",
-    "date": "2026-12-18",
-    "addedAt": "2026-12-18T17:16:56Z",
-    "category": "economy",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 99,
-    "keywords": [
-      "#세계경제",
-      "#금융시장",
-      "#비즈니스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, according to provisional findings by the competition regulator.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Taxpayers have been overcharged for public projects including hospitals and schools costing millions of pounds due to an illegal cartel operating in the construction sector, according to provisional findings by the competition regulator.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Competition and Markets Authority (CMA) said an investigation found bids were rigged \"on a massive scale\", affecting more than 1,100 tenders, including work on care homes, universities, shopping centres and housing.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Competition and Markets Authority (CMA) said an investigation found bids were rigged \"on a massive scale\", affecting more than 1,100 tenders, including work on care homes, universities, shopping centres and housing.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Contractors bolstered their illegal network using trips abroad, sports events and steakhouse lunches, the CMA said.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The firms went to \"significant lengths\" to conceal activities, it added, using encrypted messaging services and burner phones.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The firms went to \"significant lengths\" to conceal activities, it added, using encrypted messaging services and burner phones.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Cartel of building firms overcharged for schools and hospitals, regulator says",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Cartel of building firms overcharged for schools and hospitals, regulator says",
           "Historical retrospective",
           "Unrelated general weather"
         ],
