@@ -1,6 +1,91 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_132576679435256601",
+    "title": "Indian courts have more than 50 million pending cases - can AI help?",
+    "subtitle": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-28",
+    "addedAt": "2026-12-28T04:25:55Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 133,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "For millions of litigants in India, a lifetime of waiting for justice isn't that uncommon.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "For millions of litigants in India, a lifetime of waiting for justice isn't that uncommon.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The country's overburdened courts have more than 50 million pending cases that could take human judges an estimated 300 years to work through at the current pace. Moreover, the delays have a massive cost - more than three out of every four prisoners are still awaiting trial so are languishing in jails despite not yet being convicted in court.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The country's overburdened courts have more than 50 million pending cases that could take human judges an estimated 300 years to work through at the current pace.",
+            "ko": ""
+          },
+          {
+            "en": "Moreover, the delays have a massive cost - more than three out of every four prisoners are still awaiting trial so are languishing in jails despite not yet being convicted in court.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The crisis is a result of many factors - a crippling shortage of judges, endless case adjournments and glaring administrative inefficiencies.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The crisis is a result of many factors - a crippling shortage of judges, endless case adjournments and glaring administrative inefficiencies.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Substituting judges may be hard, but could artificial intelligence be used to automate mountains of paperwork and bring more efficiency to India's courts? That's the challenge that a handful of government-funded and private start-ups have begun to explore.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Substituting judges may be hard, but could artificial intelligence be used to automate mountains of paperwork and bring more efficiency to India's courts?",
+            "ko": ""
+          },
+          {
+            "en": "That's the challenge that a handful of government-funded and private start-ups have begun to explore.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Indian courts have more than 50 million pending cases - can AI help?",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Indian courts have more than 50 million pending cases - can AI help?",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_931408665197947216",
     "title": "German voice actors who fear being dubbed out of existence by AI",
     "subtitle": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI....",
@@ -742,66 +827,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_258721750006006956",
-    "title": "I asked an AI bot to make my phone calls. Here's what happened",
-    "subtitle": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-20",
-    "addedAt": "2026-12-20T03:21:43Z",
-    "category": "tech",
+    "id": "auto_science_391010664168449978",
+    "title": "US northeast braces for another powerful winter storm",
+    "subtitle": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sw...",
+    "speaker": "BBC Science",
+    "date": "2026-12-27",
+    "addedAt": "2026-12-28T04:25:55Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 100,
+    "wordCount": 111,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years.",
+        "en": "The latest storm comes as the region recovers from an earlier weather system that flooded roads and grounded flights on Christmas Day.",
         "ko": "",
         "sentences": [
           {
-            "en": "This has been the stock recorded message greeting frustrated people on customer service phone lines for years.",
+            "en": "The latest storm comes as the region recovers from an earlier weather system that flooded roads and grounded flights on Christmas Day.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.",
+        "en": "A powerful storm is forecast to hit the northeastern regions of the US and Canada late on Sunday, potentially bringing more headaches to busy holiday travel.",
         "ko": "",
         "sentences": [
           {
-            "en": "But now AI firms large and small have bots to make those calls on our behalf - and millions have started using them.",
+            "en": "A powerful storm is forecast to hit the northeastern regions of the US and Canada late on Sunday, potentially bringing more headaches to busy holiday travel.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "All a human has to do is type out a few instructions, and the AI gets to work.",
+        "en": "A nor'easter is expected to pelt the Atlantic coast from North Carolina to Maine with snow and rain, along with winds of up to 60mph (96 km/h) that could knock down power lines.",
         "ko": "",
         "sentences": [
           {
-            "en": "All a human has to do is type out a few instructions, and the AI gets to work.",
+            "en": "A nor'easter is expected to pelt the Atlantic coast from North Carolina to Maine with snow and rain, along with winds of up to 60mph (96 km/h) that could knock down power lines.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.",
+        "en": "More than 60 million people are under flood alerts, which have been issued for the region's most populated cities, including New York and Washington DC, due to potential excessive rainfall.",
         "ko": "",
         "sentences": [
           {
-            "en": "It dials the number and makes the phone call for you, using a synthetic voice, and figures out how to respond by rapidly analysing what the real person says on the end of the line - all guided by your initial instructions.",
+            "en": "More than 60 million people are under flood alerts, which have been issued for the region's most populated cities, including New York and Washington DC, due to potential excessive rainfall.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: I asked an AI bot to make my phone calls. Here's what happened",
+      "글로벌 최신 소식: US northeast braces for another powerful winter storm",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -809,7 +894,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "I asked an AI bot to make my phone calls. Here's what happened",
+          "US northeast braces for another powerful winter storm",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1539,91 +1624,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Festive 1p supermarket veg sale causes farmer fury",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_937074304531722813",
-    "title": "How to spot the peak of the Ursid meteor shower this week",
-    "subtitle": "The peak of the last meteor shower of the year is set to light up the night sky this week....",
-    "speaker": "BBC Science",
-    "date": "2026-12-21",
-    "addedAt": "2026-12-21T20:43:08Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 103,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "If you're fascinated by the night sky, then a pre-Christmas treat might be on the cards as the annual Ursid meteor shower makes an appearance.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "If you're fascinated by the night sky, then a pre-Christmas treat might be on the cards as the annual Ursid meteor shower makes an appearance.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Often overlooked in the bustle of the festive season, the Ursids are the last major meteor shower to peak this year. They are active between 17 and 26 December, with peak activity expected on 22 December.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Often overlooked in the bustle of the festive season, the Ursids are the last major meteor shower to peak this year.",
-            "ko": ""
-          },
-          {
-            "en": "They are active between 17 and 26 December, with peak activity expected on 22 December.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The Ursids originate from dust left behind by Comet 8P/Tuttle, which takes roughly 13.5 years to orbit the Sun.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The Ursids originate from dust left behind by Comet 8P/Tuttle, which takes roughly 13.",
-            "ko": ""
-          },
-          {
-            "en": "5 years to orbit the Sun.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Unlike some other meteor showers that have been observed for centuries, the Ursids were only identified around the turn of the 20th century.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Unlike some other meteor showers that have been observed for centuries, the Ursids were only identified around the turn of the 20th century.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: How to spot the peak of the Ursid meteor shower this week",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "How to spot the peak of the Ursid meteor shower this week",
           "Historical retrospective",
           "Unrelated general weather"
         ],
