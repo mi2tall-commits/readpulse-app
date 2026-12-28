@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_524228509170120270",
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "subtitle": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-28",
+    "addedAt": "2026-12-28T21:54:57Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 104,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Megaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia's chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Megaspeed was a little-known firm based in Singapore until October, when it emerged that Nvidia's chief executive Jensen Huang had an affair with a former Megaspeed executive, a suspected Chinese government spy.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "On Monday, Megaspeed was handed two charges related to the movement of Nvidia chips under an anti-corruption law - making it the first country in the world to bring charges against the company.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "On Monday, Megaspeed was handed two charges related to the movement of Nvidia chips under an anti-corruption law - making it the first country in the world to bring charges against the company.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_132576679435256601",
     "title": "Indian courts have more than 50 million pending cases - can AI help?",
     "subtitle": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?...",
@@ -741,83 +818,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_290272656387481184",
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "subtitle": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-21",
-    "addedAt": "2026-12-21T20:43:08Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 104,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Nvidia boss Jensen Huang had an extramarital affair with a suspected Chinese spy",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "China says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "China says it will take \"resolute measures\" as US Congress votes on new laws to restrict Beijing's access to advanced AI chips, following the scandal at semiconductor giant Nvidia.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Concern in the US that advanced chips have been illegally diverted to China deepened when it emerged that Nvidia chief executive, Jensen Huang, had an affair with a businesswoman suspected of being a Chinese spy.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: China vows measures against US laws to restrict AI chip exports",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "China vows measures against US laws to restrict AI chip exports",
           "Historical retrospective",
           "Unrelated general weather"
         ],
