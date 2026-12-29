@@ -1,6 +1,83 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_419977612283483260",
+    "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+    "subtitle": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next bi...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-29",
+    "addedAt": "2026-12-29T19:32:13Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 89,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Andrew Bosworth, head of Reality Labs at Meta, using the firm's upcoming VR glasses",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Andrew Bosworth, head of Reality Labs at Meta, using the firm's upcoming VR glasses",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "From smart glasses to game consoles, 2027 is shaping up to be another bumper year for gadget fans.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "From smart glasses to game consoles, 2027 is shaping up to be another bumper year for gadget fans.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "In January, the Consumer Electronics Show (CES) - the Las Vegas industry event where companies big and small debut their new tech - will once again kick off the year with some exciting showcases.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "In January, the Consumer Electronics Show (CES) - the Las Vegas industry event where companies big and small debut their new tech - will once again kick off the year with some exciting showcases.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "But there's plenty to get excited about later on too, though rising hardware and component costs may well mean some delays and setbacks.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "But there's plenty to get excited about later on too, though rising hardware and component costs may well mean some delays and setbacks.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_524228509170120270",
     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
     "subtitle": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang....",
@@ -750,66 +827,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_9385259403549088",
-    "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-    "subtitle": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-21",
-    "addedAt": "2026-12-22T05:16:01Z",
-    "category": "tech",
+    "id": "auto_science_870553993810786619",
+    "title": "Cushendun teenager joins project to save hometown coastline",
+    "subtitle": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun....",
+    "speaker": "BBC Science",
+    "date": "2026-12-29",
+    "addedAt": "2026-12-29T19:32:13Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 111,
+    "wordCount": 82,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
+        "en": "Cushendun teenager joins project to save hometown coastline. Video, 00:01:02Cushendun teenager joins project to save hometown coastline",
         "ko": "",
         "sentences": [
           {
-            "en": "OpenAI has halted an experiment after agents it created engaged in unexpected behaviours including building a virtual world for a group wedding and inviting a real-world employee.",
+            "en": "Cushendun teenager joins project to save hometown coastline.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".",
+        "en": "Up Next. Hawaii volcano breaks record with 59th eruption since 2024. Video, 00:00:16Hawaii volcano breaks record with 59th eruption since 2024",
         "ko": "",
         "sentences": [
           {
-            "en": "The project, designed only to be used internally at the firm, involved the creation of AI agents - software which can carry out tasks on behalf of humans - along with a shared message board for them to \"coordinate their work\".",
+            "en": "Hawaii volcano breaks record with 59th eruption since 2024.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+        "en": "Finland's president tells BBC how Putin apologised for downed Russian missile. Video, 00:01:47Finland's president tells BBC how Putin apologised for downed Russian missile",
         "ko": "",
         "sentences": [
           {
-            "en": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+            "en": "Finland's president tells BBC how Putin apologised for downed Russian missile.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.",
+        "en": "How we got here: 7 moments that explain US-Cuba relations. Video, 00:09:54How we got here: 7 moments that explain US-Cuba relations",
         "ko": "",
         "sentences": [
           {
-            "en": "\"An employee misconfigured the team of agents in a way that bypassed some of our safety measures,\" OpenAI's preliminary report about the incident said.",
+            "en": "How we got here: 7 moments that explain US-Cuba relations.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "글로벌 최신 소식: Cushendun teenager joins project to save hometown coastline",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -817,7 +894,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "Cushendun teenager joins project to save hometown coastline",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1547,83 +1624,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "SpaceX completes first full recovery of Starship rocket",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_1131624745881292349",
-    "title": "Festive 1p supermarket veg sale causes farmer fury",
-    "subtitle": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs....",
-    "speaker": "BBC Science",
-    "date": "2026-12-22",
-    "addedAt": "2026-12-22T18:39:44Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 104,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Farmer Russel Abbott said it was the worst year for sales he has ever experienced",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Festive 1p supermarket veg sale causes farmer fury",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Festive 1p supermarket veg sale causes farmer fury",
           "Historical retrospective",
           "Unrelated general weather"
         ],
