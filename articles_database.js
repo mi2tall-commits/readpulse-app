@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_887625186714982289",
+    "title": "Google says cutting-edge AI code stolen in Christmas hack",
+    "subtitle": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-30",
+    "addedAt": "2026-12-30T18:58:00Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 119,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Google said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Google said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\". The FBI declined to comment.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\".",
+            "ko": ""
+          },
+          {
+            "en": "The FBI declined to comment.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Google says cutting-edge AI code stolen in Christmas hack",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Google says cutting-edge AI code stolen in Christmas hack",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_419977612283483260",
     "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
     "subtitle": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next bi...",
@@ -746,70 +827,74 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_519677254795447638",
-    "title": "Major Xbox outage stops some gamers from logging in and playing games",
-    "subtitle": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\"....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-22",
-    "addedAt": "2026-12-22T18:39:44Z",
-    "category": "tech",
+    "id": "auto_science_323089955152501626",
+    "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+    "subtitle": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather....",
+    "speaker": "BBC Science",
+    "date": "2026-12-30",
+    "addedAt": "2026-12-30T18:58:00Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 117,
+    "wordCount": 112,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "A major Xbox outage which left some gamers unable to sign in to their Xbox Live account and play digital games has now been resolved.",
+        "en": "At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow.",
         "ko": "",
         "sentences": [
           {
-            "en": "A major Xbox outage which left some gamers unable to sign in to their Xbox Live account and play digital games has now been resolved.",
+            "en": "At least six people have died in recent incidents linked to a powerful storm that has pummelled the US East Coast with wind, rain and snow.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "According to outage tracker Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with launching games and logging in.",
+        "en": "The fatalities have been reported by authorities in the states of Virginia, West Virginia and New York. Each incident took place on the roads, and some were blamed on falling trees.",
         "ko": "",
         "sentences": [
           {
-            "en": "According to outage tracker Downdetector, thousands of people reported problems with the service from 1030 GMT on Tuesday - particularly with launching games and logging in.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "\"Sign-in and other online services have now recovered. Thank you for your patience today, and we're sorry for the disruption,\" said Xbox support said in its latest update on X, external.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "\"Sign-in and other online services have now recovered.",
+            "en": "The fatalities have been reported by authorities in the states of Virginia, West Virginia and New York.",
             "ko": ""
           },
           {
-            "en": "Thank you for your patience today, and we're sorry for the disruption,\" said Xbox support said in its latest update on X, external.",
+            "en": "Each incident took place on the roads, and some were blamed on falling trees.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"Any chance you can let us play the games we own offline,\" one gamer, external posted after the initial disruption, highlighting how such issues can leave players locked out of digital-only titles like GTA 6.",
+        "en": "The storm, known as a nor'easter, temporarily left as many as 600,000 customers without power.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"Any chance you can let us play the games we own offline,\" one gamer, external posted after the initial disruption, highlighting how such issues can leave players locked out of digital-only titles like GTA 6.",
+            "en": "The storm, known as a nor'easter, temporarily left as many as 600,000 customers without power.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The West Coast is now bracing for its own severe conditions. The National Weather Service (NWS) is warning of relentless rain and snow that are expected to impact the region for days - including during celebrations for the new year.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The West Coast is now bracing for its own severe conditions.",
+            "ko": ""
+          },
+          {
+            "en": "The National Weather Service (NWS) is warning of relentless rain and snow that are expected to impact the region for days - including during celebrations for the new year.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Major Xbox outage stops some gamers from logging in and playing games",
+      "글로벌 최신 소식: Six dead during US East Coast storm as West Coast braces for own disruption",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -817,7 +902,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Major Xbox outage stops some gamers from logging in and playing games",
+          "Six dead during US East Coast storm as West Coast braces for own disruption",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1539,87 +1624,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Final and biggest supermoon of 2026 brightens night sky around the world",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_685473677146561024",
-    "title": "Severe weather threatens busy US holiday travel",
-    "subtitle": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas....",
-    "speaker": "BBC Science",
-    "date": "2026-12-23",
-    "addedAt": "2026-12-23T18:34:41Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 101,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "BBC forecaster Sarah Keith-Lucas looks at the storm in detail",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "BBC forecaster Sarah Keith-Lucas looks at the storm in detail",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Stormy weather is sweeping across the US, disrupting Christmas travel arrangements for millions of Americans - with Wednesday expected to be one of the year's busiest travel days.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Stormy weather is sweeping across the US, disrupting Christmas travel arrangements for millions of Americans - with Wednesday expected to be one of the year's busiest travel days.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Days of snow and rain have already left many people without power on the West Coast - a number that earlier peaked at hundreds of thousands.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Days of snow and rain have already left many people without power on the West Coast - a number that earlier peaked at hundreds of thousands.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "The severe weather includes thunderstorms and tornadoes - one of which killed at least one person in Texas - in the Southeast and Midwest. It also includes blizzard conditions in the central US, affecting states including Minnesota.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The severe weather includes thunderstorms and tornadoes - one of which killed at least one person in Texas - in the Southeast and Midwest.",
-            "ko": ""
-          },
-          {
-            "en": "It also includes blizzard conditions in the central US, affecting states including Minnesota.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Severe weather threatens busy US holiday travel",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Severe weather threatens busy US holiday travel",
           "Historical retrospective",
           "Unrelated general weather"
         ],
