@@ -827,6 +827,87 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
+    "id": "auto_science_438202402597916399",
+    "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+    "subtitle": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads wi...",
+    "speaker": "BBC Science",
+    "date": "2026-12-30",
+    "addedAt": "2026-12-30T04:41:35Z",
+    "category": "science",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 119,
+    "keywords": [
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
+    ],
+    "paragraphs": [
+      {
+        "en": "At least four people have died after a powerful nor'easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "At least four people have died after a powerful nor'easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "In Virginia and West Virginia, three people were killed by falling trees. A fourth person died near New York City after a tree fell on a vehicle, causing a crash.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "In Virginia and West Virginia, three people were killed by falling trees.",
+            "ko": ""
+          },
+          {
+            "en": "A fourth person died near New York City after a tree fell on a vehicle, causing a crash.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The weather left 600,000 temporarily without power - a number that has dropped as the storm weakened through Tuesday - and had millions under adverse weather warnings.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The weather left 600,000 temporarily without power - a number that has dropped as the storm weakened through Tuesday - and had millions under adverse weather warnings.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The US West Coast was gearing up its own storms, with the National Weather Service (NWS) warning of relentless rain and snow that will impact the region for days - including during celebrations for the new year.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The US West Coast was gearing up its own storms, with the National Weather Service (NWS) warning of relentless rain and snow that will impact the region for days - including during celebrations for the new year.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Four dead after storms in US northeast as West Coast braces for severe weather",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Four dead after storms in US northeast as West Coast braces for severe weather",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_science_870553993810786619",
     "title": "Cushendun teenager joins project to save hometown coastline",
     "subtitle": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun....",
@@ -1539,91 +1620,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Severe weather threatens busy US holiday travel",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_817817760846178793",
-    "title": "SpaceX completes first full recovery of Starship rocket",
-    "subtitle": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered....",
-    "speaker": "BBC Science",
-    "date": "2026-12-23",
-    "addedAt": "2026-12-23T04:32:24Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 101,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "SpaceX has completed its first-ever double catch after successfully catching Starship Flight 16’s upper stage on Tuesday afternoon. SpaceX recovered the Super Heavy booster minutes after liftoff on Monday. Tuesday's catch marks the first time both stages of an orbital rocket have been recovered.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "SpaceX has completed its first-ever double catch after successfully catching Starship Flight 16’s upper stage on Tuesday afternoon.",
-            "ko": ""
-          },
-          {
-            "en": "SpaceX recovered the Super Heavy booster minutes after liftoff on Monday.",
-            "ko": ""
-          },
-          {
-            "en": "Tuesday's catch marks the first time both stages of an orbital rocket have been recovered.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "In previous launches, SpaceX has caught the Super Heavy booster and the upper stage, but never both from the same launch.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "In previous launches, SpaceX has caught the Super Heavy booster and the upper stage, but never both from the same launch.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "SpaceX completes first full recovery of Starship rocket. Video, 00:00:28SpaceX completes first full recovery of Starship rocket",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "SpaceX completes first full recovery of Starship rocket.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Up Next. SpaceX makes historic double catch of Starship rocket. Video, 00:01:09SpaceX makes historic double catch of Starship rocket",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "SpaceX makes historic double catch of Starship rocket.",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: SpaceX completes first full recovery of Starship rocket",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "SpaceX completes first full recovery of Starship rocket",
           "Historical retrospective",
           "Unrelated general weather"
         ],
