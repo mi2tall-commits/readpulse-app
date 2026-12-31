@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_421836856259371893",
+    "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "subtitle": "The firm said it would introduce features such as daily screen-time limits to teens in some US states....",
+    "speaker": "BBC Technology",
+    "date": "2026-12-30",
+    "addedAt": "2026-12-31T04:47:19Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 106,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m, external to settle allegations its platform was deliberately designed to be addictive to young users.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": ", the parent company of Snapchat, has agreed to pay up to $500m, external to settle allegations its platform was deliberately designed to be addictive to young users.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The agreement follows an investigation involving 38 US attorneys general into the social media platform's impact on children, including mental health risks and online exploitation.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The agreement follows an investigation involving 38 US attorneys general into the social media platform's impact on children, including mental health risks and online exploitation.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The firm expects to pay $350m initially, with the figure potentially rising to $500m if additional states join. Payments will be spread over eight years.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The firm expects to pay $350m initially, with the figure potentially rising to $500m if additional states join.",
+            "ko": ""
+          },
+          {
+            "en": "Payments will be spread over eight years.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Under the agreement, Snapchat said it would introduce features such as daily screen-time limits, nighttime restrictions and stronger parental controls for some teenage users in the US.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Under the agreement, Snapchat said it would introduce features such as daily screen-time limits, nighttime restrictions and stronger parental controls for some teenage users in the US.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_887625186714982289",
     "title": "Google says cutting-edge AI code stolen in Christmas hack",
     "subtitle": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems....",
@@ -726,90 +807,66 @@ const READPULSE_ARTICLES = [
     ]
   },
   {
-    "id": "auto_tech_903878209071334036",
-    "title": "Why TV prices are beating inflation",
-    "subtitle": "When most things are getting more expensive, televisions have become better value. Why is that?...",
-    "speaker": "BBC Technology",
-    "date": "2026-12-23",
-    "addedAt": "2026-12-23T04:32:24Z",
-    "category": "tech",
+    "id": "auto_science_13645212665052708",
+    "title": "California's Rose Parade postponed for first time ever over relentless storm",
+    "subtitle": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year h...",
+    "speaker": "BBC Science",
+    "date": "2026-12-31",
+    "addedAt": "2026-12-31T04:47:19Z",
+    "category": "science",
     "isLive": true,
     "level": "B2",
     "readTime": "2 min",
-    "wordCount": 114,
+    "wordCount": 102,
     "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
+      "#최신과학",
+      "#우주환경",
+      "#과학뉴스"
     ],
     "paragraphs": [
       {
-        "en": "Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, \"Appliances – Electronics – Mattresses.\" Televisions are just one of many diverse products jostling for your attention here.",
+        "en": "Powerful storm hits California, flooding streets and submerging vehicles",
         "ko": "",
         "sentences": [
           {
-            "en": "Pull up in front of Don's TV & Appliance in Tyler, Texas, and you'll see lettering on the front of the building that reads, \"Appliances – Electronics – Mattresses.",
-            "ko": ""
-          },
-          {
-            "en": "\" Televisions are just one of many diverse products jostling for your attention here.",
+            "en": "Powerful storm hits California, flooding streets and submerging vehicles",
             "ko": ""
           }
         ]
       },
       {
-        "en": "Manager Tony Ray has sold TVs for 30 years. He remembers chunky, cathode-ray tube models. Plasma screens. And, more recently, the emergence of truly gigantic TVs.",
+        "en": "The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history.",
         "ko": "",
         "sentences": [
           {
-            "en": "Manager Tony Ray has sold TVs for 30 years.",
-            "ko": ""
-          },
-          {
-            "en": "He remembers chunky, cathode-ray tube models.",
-            "ko": ""
-          },
-          {
-            "en": "Plasma screens.",
-            "ko": ""
-          },
-          {
-            "en": "And, more recently, the emergence of truly gigantic TVs.",
+            "en": "The Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, has been postponed due to severe weather for the first time in its 137-year history.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"Ten years ago… most people couldn't afford a 100-inch TV,\" says Ray. But now? \"The average person, if they have the space for a larger screen, they can get the larger screen.\"",
+        "en": "The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"Ten years ago… most people couldn't afford a 100-inch TV,\" says Ray.",
-            "ko": ""
-          },
-          {
-            "en": "\"The average person, if they have the space for a larger screen, they can get the larger screen.",
+            "en": "The parade in the city of Pasadena, east of Los Angeles, is known for its large flower-covered floats and marching bands from across the country.",
             "ko": ""
           }
         ]
       },
       {
-        "en": "\"I've sold TVs for a long time,\" he adds. \"It's never been like this.\"",
+        "en": "Organisers told the BBC it will be moved to a later date, as a powerful storm that has been hitting the state with relentless rain and strong winds is forecast to go on for days.",
         "ko": "",
         "sentences": [
           {
-            "en": "\"I've sold TVs for a long time,\" he adds.",
-            "ko": ""
-          },
-          {
-            "en": "\"It's never been like this.",
+            "en": "Organisers told the BBC it will be moved to a later date, as a powerful storm that has been hitting the state with relentless rain and strong winds is forecast to go on for days.",
             "ko": ""
           }
         ]
       }
     ],
     "takeaways": [
-      "글로벌 최신 소식: Why TV prices are beating inflation",
+      "글로벌 최신 소식: California's Rose Parade postponed for first time ever over relentless storm",
       "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
       "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
     ],
@@ -817,7 +874,7 @@ const READPULSE_ARTICLES = [
       {
         "question": "What is the primary topic of this report?",
         "options": [
-          "Why TV prices are beating inflation",
+          "California's Rose Parade postponed for first time ever over relentless storm",
           "Historical retrospective",
           "Unrelated general weather"
         ],
@@ -1547,83 +1604,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_science_447365086743231915",
-    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "subtitle": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018....",
-    "speaker": "BBC Science",
-    "date": "2026-12-24",
-    "addedAt": "2026-12-24T04:39:09Z",
-    "category": "science",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 87,
-    "keywords": [
-      "#최신과학",
-      "#우주환경",
-      "#과학뉴스"
-    ],
-    "paragraphs": [
-      {
-        "en": "The last and biggest supermoon of the year has lit up the night sky around the world as it approached its nearest point to Earth.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "The last and biggest supermoon of the year has lit up the night sky around the world as it approached its nearest point to Earth.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "December's full Moon, also known as the Cold Moon, reached peak fullness in the early hours of Christmas Eve in the UK on Thursday.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "December's full Moon, also known as the Cold Moon, reached peak fullness in the early hours of Christmas Eve in the UK on Thursday.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "It appeared larger and brighter than other supermoons as it came closer to Earth than during any other full Moon in 2026.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "It appeared larger and brighter than other supermoons as it came closer to Earth than during any other full Moon in 2026.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "An aircraft passes in front of the full moon as it approaches Heathrow Airport in London",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "An aircraft passes in front of the full moon as it approaches Heathrow Airport in London",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Final and biggest supermoon of 2026 brightens night sky around the world",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Final and biggest supermoon of 2026 brightens night sky around the world",
           "Historical retrospective",
           "Unrelated general weather"
         ],
