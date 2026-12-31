@@ -1,6 +1,87 @@
 // ReadPulse AI - Comprehensive English Reading & Speeches Database
 const READPULSE_ARTICLES = [
   {
+    "id": "auto_tech_163934758556557529",
+    "title": "Trump signs legislation to ban Chinese cars from US market",
+    "subtitle": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs...",
+    "speaker": "BBC Technology",
+    "date": "2026-12-31",
+    "addedAt": "2026-12-31T19:25:48Z",
+    "category": "tech",
+    "isLive": true,
+    "level": "B2",
+    "readTime": "2 min",
+    "wordCount": 115,
+    "keywords": [
+      "#IT기술",
+      "#최신테크",
+      "#글로벌IT"
+    ],
+    "paragraphs": [
+      {
+        "en": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "US President Donald Trump has signed legislation to ban Chinese cars from being sold in America until at least 2042, the White House has said.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "It comes after lawmakers raised concerns about national security and jobs despite existing high tariffs on Chinese cars already effectively blocking its cars from the US market.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "The measure, one of the most significant motor industry actions by Washington in decades, will allow the Commerce Department to extend the ban indefinitely.",
+            "ko": ""
+          }
+        ]
+      },
+      {
+        "en": "Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US. From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.",
+        "ko": "",
+        "sentences": [
+          {
+            "en": "Also on Wednesday, Trump signed a proclamation to impose tariffs on copper imports to the US.",
+            "ko": ""
+          },
+          {
+            "en": "From 1 January imports of refined copper, including copper alloys, will be subject to tariffs of 15%, doubling to 30% a year later.",
+            "ko": ""
+          }
+        ]
+      }
+    ],
+    "takeaways": [
+      "글로벌 최신 소식: Trump signs legislation to ban Chinese cars from US market",
+      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
+      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
+    ],
+    "quiz": [
+      {
+        "question": "What is the primary topic of this report?",
+        "options": [
+          "Trump signs legislation to ban Chinese cars from US market",
+          "Historical retrospective",
+          "Unrelated general weather"
+        ],
+        "answer": 0,
+        "explanation": "The title directly reflects the main subject."
+      }
+    ]
+  },
+  {
     "id": "auto_tech_421836856259371893",
     "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
     "subtitle": "The firm said it would introduce features such as daily screen-time limits to teens in some US states....",
@@ -721,83 +802,6 @@ const READPULSE_ARTICLES = [
         "question": "What is the primary topic of this report?",
         "options": [
           "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-          "Historical retrospective",
-          "Unrelated general weather"
-        ],
-        "answer": 0,
-        "explanation": "The title directly reflects the main subject."
-      }
-    ]
-  },
-  {
-    "id": "auto_tech_994051789042077697",
-    "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-    "subtitle": "Co-founder Sam McCandlish said on X that it was building stronger controls to stop rogue internal agents....",
-    "speaker": "BBC Technology",
-    "date": "2026-12-23",
-    "addedAt": "2026-12-23T18:34:41Z",
-    "category": "tech",
-    "isLive": true,
-    "level": "B2",
-    "readTime": "2 min",
-    "wordCount": 107,
-    "keywords": [
-      "#IT기술",
-      "#최신테크",
-      "#글로벌IT"
-    ],
-    "paragraphs": [
-      {
-        "en": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded.",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded.",
-            "ko": ""
-          }
-        ]
-      },
-      {
-        "en": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\".",
-        "ko": "",
-        "sentences": [
-          {
-            "en": "When asked for a response, Anthropic noted comments by co-founder Sam McCandlish on X, external, who acknowledged its controls weren't made to be \"fully robust\" against agents determined to evade them, but that it was \"building stronger ones\".",
-            "ko": ""
-          }
-        ]
-      }
-    ],
-    "takeaways": [
-      "글로벌 최신 소식: Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
-      "실시간 RSS 자동 업데이트 엔진을 통해 갱신되었습니다.",
-      "단어를 탭하여 사전을 확인하고 문장을 따라 읽어보세요."
-    ],
-    "quiz": [
-      {
-        "question": "What is the primary topic of this report?",
-        "options": [
-          "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
           "Historical retrospective",
           "Unrelated general weather"
         ],
